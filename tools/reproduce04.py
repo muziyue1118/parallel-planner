@@ -1,6 +1,6 @@
 """Run the published v0.4 replay into a new directory, predicting all groups before reading observations."""
 
-import argparse, hashlib, sys, subprocess
+import argparse, hashlib, json, sys, subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,10 +36,13 @@ def run():
         name = prefix + "predictions.json"
         forecast = (out / group / name).read_bytes()
         digest = hashlib.sha256(forecast).hexdigest()
-        archive = (ROOT / "reports" / group / name).read_bytes()
+        archive = (ROOT / "reports" / "replay041" / group / name).read_bytes()
+        frozen = (ROOT / "reports" / group / name).read_bytes()
+        same_rows = json.loads(forecast)["rows"] == json.loads(frozen)["rows"]
+        print(group, script, "same rows as pre-disclosure v0.4.0", same_rows, flush=True)
         identical = forecast == archive
         print(group, script, "byte-identical to release", identical, flush=True)
-        if not identical and a.check_archive:
+        if a.check_archive and not (identical and same_rows):
             raise ValueError("Forecast differs, check engine, inputs, Python version and platform")
         sets.append(cmd + ["--score-only", option, digest])
     for cmd in sets:

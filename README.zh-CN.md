@@ -1,11 +1,11 @@
-# Parallel Planner v0.4.0 · 大模型预训练并行规划器
+# Parallel Planner v0.4.1 · 大模型预训练并行规划器
 
-[English](README.md) · [下载](https://github.com/muziyue1118/parallel-planner/releases/tag/v0.4.0) · [离线看板](overview.html) · [计算方法](docs/v04.md) · [Blackwell 误差复盘](reports/analysis04.md) · [显存核查](docs/memory-audit04.md)
+[English](README.md) · [下载](https://github.com/muziyue1118/parallel-planner/releases/tag/v0.4.1) · [离线看板](overview.html) · [计算方法](docs/v04.md) · [Blackwell 误差复盘](reports/analysis04.md) · [显存核查](docs/memory-audit04.md)
 
 给一个模型和一组机器，先估计一步要多久、每张卡能处理多少 token、哪个阶段最容易 OOM，再把候选并行方式和跨层张量传递排进一条时间线。适合新模型立项、集群选型前的粗筛和实测前缩小搜索范围。
 
 ```bash
-python -m pip install https://github.com/muziyue1118/parallel-planner/releases/download/v0.4.0/parallel_planner-0.4.0-py3-none-any.whl
+python -m pip install https://github.com/muziyue1118/parallel-planner/releases/download/v0.4.1/parallel_planner-0.4.1-py3-none-any.whl
 parallel-planner estimate --hf Qwen/Qwen2.5-1.5B --gpu H100 --gpus 8 --seq 4096 --batch 64 -o results/qwen
 ```
 

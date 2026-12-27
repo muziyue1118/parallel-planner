@@ -603,7 +603,11 @@ class Step:
                 group = self.groups[kind]
                 size = (2 / self.grad_bytes) * x[kind + "_bytes"] * (group - 1) / group
                 ready = self.collective(r, m, [ready], size, group, kind, "ZeRO-3 gather " + name)
-            if len(g.tasks) > first and self.c.get("training", {}).get("routing"):
+            if len(g.tasks) == first:
+                # A prefetch token only releases communication. With nothing
+                # to gather, the operation still needs its activation or dX.
+                ready = start
+            elif self.c.get("training", {}).get("routing"):
                 volume = sum(
                     2 / self.grad_bytes * x[kind + "_bytes"] for kind, n in self.groups.items() if n > 1
                 )

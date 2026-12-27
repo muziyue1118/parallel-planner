@@ -34,6 +34,23 @@ def test_explicit_cache_traversal():
             assert traffic(a, b, 32, 128, 64, sm, 2, 2**40, "n") == 64 * (a + b)
 
 
+@pytest.mark.parametrize(
+    "pp,tp,ep,mbs,recompute", [(2, 4, 4, 1, "none"), (8, 1, 1, 2, "full"), (4, 2, 2, 2, "full")]
+)
+def test_prefetch_never_bypasses_activations_with_singleton_shards(pp, tp, ep, mbs, recompute):
+    # Both DP and EDP have width one, so no layer ever gathers a parameter.
+    c = case()
+    c["model"].update(layers=12, experts=8)
+    c["hardware"].update(gpus=8)
+    c["training"].update(global_batch=16)
+    c["strategy"].update(tp=tp, pp=pp, ep=ep, mbs=mbs, recompute=recompute)
+    r = replay(c)
+    c["training"]["runtime"].update(prefetch="demand")
+    on_demand = replay(c)
+    assert r["checks"]["dependencies"] and r["time"] == pytest.approx(on_demand["time"])
+    assert r["stage_peaks"] == on_demand["stage_peaks"]
+
+
 def test_barrier_and_prefetch():
     a = case(expert_dispatch_syncs=3, expert_return_syncs=1, host_sync_us=10, clip_norm=True)
     r = replay(a)

@@ -1,6 +1,6 @@
 # Parallel Planner
 
-[简体中文](README.zh-CN.md) · [Download v0.4.0](https://github.com/muziyue1118/parallel-planner/releases/tag/v0.4.0) · [Validation](reports/analysis04.md) · [MIT](LICENSE)
+[简体中文](README.zh-CN.md) · [Download v0.4.1](https://github.com/muziyue1118/parallel-planner/releases/tag/v0.4.1) · [Validation](reports/analysis04.md) · [MIT](LICENSE)
 
 Plan distributed Transformer pretraining on a CPU before reserving GPUs. Start with a model configuration and a target cluster to estimate step time, tokens per second and peak memory per GPU. No training weights or CUDA installation are needed for the built-in examples.
 
@@ -13,7 +13,7 @@ Use the planner to compare data, tensor, pipeline, context and expert parallelis
 Install from the public release with Python 3.10 or newer.
 
 ```bash
-python -m pip install https://github.com/muziyue1118/parallel-planner/releases/download/v0.4.0/parallel_planner-0.4.0-py3-none-any.whl
+python -m pip install https://github.com/muziyue1118/parallel-planner/releases/download/v0.4.1/parallel_planner-0.4.1-py3-none-any.whl
 parallel-planner estimate demo-moe --gpu B300 --gpus 8 --seq 4096 --batch 64 -o results/demo
 ```
 
@@ -84,7 +84,7 @@ With the skill installed in Codex, try this prompt.
 
 > Use $parallel-planner to compare the baseline and best feasible layouts for examples/indexer.yaml. Keep the batch and precision fixed, explain the cross-layer transfers, and identify assumptions I should check on real hardware.
 
-For a self-contained skill directory, extract the skill ZIP from [Releases](https://github.com/muziyue1118/parallel-planner/releases/tag/v0.4.0) under `.agents/skills/` in your project. Install PyYAML and SciPy in the Python environment used by the launcher.
+For a self-contained skill directory, extract the skill ZIP from [Releases](https://github.com/muziyue1118/parallel-planner/releases/tag/v0.4.1) under `.agents/skills/` in your project. Install PyYAML and SciPy in the Python environment used by the launcher.
 
 Original code is MIT licensed. [Third-party notices](NOTICE.md) cover data and optional benchmarks. The optional noncommercial ScalePlan table is excluded from this release.
 

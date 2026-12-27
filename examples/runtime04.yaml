@@ -1,0 +1,30 @@
+# Analytical sensitivity case. No measured host or loader delays are supplied.
+name: "Mixtral-like BF16 • FSDP2 on B300"
+model: {hidden: 4096, layers: 32, heads: 32, kv_heads: 8, head_dim: 128, ffn: 14336, attention: gqa, vocab: 32000, tied: false, moe_ffn: 14336, experts: 8, topk: 2}
+hardware: {gpu: B300, gpus: 8, per_node: 8, use_curves: false, pcie_gbps: 64, nic_gbps: 100}
+training:
+  seq: 8192
+  global_batch: 16
+  precision: bf16
+  grad_bytes: 2
+  master_bytes: 2
+  routing: {mode: uniform, pad_multiple: 256, pad_before_dispatch: true, fused_mlp: true, count_exchange: alltoall_int32}
+  runtime:
+    execution: eager
+    tile_order: n
+    tile_policy: shape
+    fsdp_staging: true
+    prefetch: automatic
+    expert_dispatch_syncs: 3
+    expert_return_syncs: 1
+    local_permute: true
+    clip_norm: true
+    per_parameter_clip: true
+    post_backward_replica: true
+    eager_glu: false
+    data_workers: 1
+    batch_bytes_per_token: 16
+    host_sync_us: 0
+    host_enqueue_us: 0
+    data_tokens_per_s: 0
+strategy: {zero: 3, mbs: 2, ep: 1, dense_shard_size: 8, replica_per_tensor: true, shard_order: ep_first}

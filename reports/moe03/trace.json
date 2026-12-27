@@ -1,0 +1,8074 @@
+{
+  "traceEvents": [
+    {
+      "name": "F pre L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 0.0,
+      "dur": 5715.617716600436,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L0-5",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 5715.617716600436,
+      "dur": 25.92651497070487,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 3584.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 5715.617716600436,
+      "dur": 199.14936792375573,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 5914.767084524192,
+      "dur": 470.86077690460144,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 6385.627861428793,
+      "dur": 1544.2459270144882,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 7929.873788443281,
+      "dur": 462.63878531021226,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 8392.512573753495,
+      "dur": 197.22888533333338,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 8589.741459086827,
+      "dur": 972.8476415999995,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 0,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "F pre L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 8589.741459086827,
+      "dur": 5787.680504867105,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 9562.589100686826,
+      "dur": 4391.114210028611,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L6-11",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 13953.703310715437,
+      "dur": 38.889772456057734,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 13953.703310715437,
+      "dur": 298.7240518856332,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 14252.42736260107,
+      "dur": 706.2911653569013,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L0-5",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 14377.421963953931,
+      "dur": 25.926514970705735,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 3584.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 14377.421963953931,
+      "dur": 199.14936792375659,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 14576.571331877689,
+      "dur": 470.86077690460144,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 14958.718527957972,
+      "dur": 2318.2522274848816,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 15047.43210878229,
+      "dur": 1544.2459270144873,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 16591.678035796776,
+      "dur": 462.63878531021055,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 17054.31682110699,
+      "dur": 197.22888533333165,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 17251.54570644032,
+      "dur": 917.3309873627724,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 1,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "F 1/1 combine L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 17276.970755442853,
+      "dur": 693.9581779653175,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 17970.92893340817,
+      "dur": 310.50612506628926,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 18281.43505847446,
+      "dur": 972.8476416000012,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 0,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "F pre L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 18281.43505847446,
+      "dur": 4463.176998295279,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 19254.282700074462,
+      "dur": 4391.114210028611,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L6-11",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 22744.61205676974,
+      "dur": 38.88977245605427,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 22744.61205676974,
+      "dur": 298.7240518856314,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 23043.33610865537,
+      "dur": 706.291165356903,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L12-17",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 23645.39691010307,
+      "dur": 38.88977245605427,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 23645.39691010307,
+      "dur": 298.7240518856314,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 23749.627274012273,
+      "dur": 2316.368890521732,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 23944.120961988705,
+      "dur": 706.291165356903,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 24650.412127345608,
+      "dur": 2316.368890521732,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 26065.996164534004,
+      "dur": 693.9581779653175,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 26759.954342499324,
+      "dur": 295.8433279999992,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 26966.78101786734,
+      "dur": 693.9581779653175,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 27055.797670499323,
+      "dur": 924.4523195733323,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 1,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "F unpermute L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 27660.739195832655,
+      "dur": 319.5107942399987,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L18-23",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 27980.249990072654,
+      "dur": 972.8476416000012,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 0,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "F pre L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 27980.249990072654,
+      "dur": 4463.176998295279,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 28953.097631672656,
+      "dur": 4391.114210028607,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L12-17",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 32443.426988367934,
+      "dur": 38.889772456057734,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 32443.426988367934,
+      "dur": 298.7240518856349,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 32742.151040253568,
+      "dur": 706.2911653568996,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L18-23",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 33344.21184170126,
+      "dur": 38.889772456057734,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 33344.21184170126,
+      "dur": 298.7240518856349,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 33448.44220561047,
+      "dur": 2316.368890521732,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 33642.935893586895,
+      "dur": 706.2911653568996,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 34349.2270589438,
+      "dur": 2316.368890521732,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 35764.8110961322,
+      "dur": 693.9581779653175,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 36458.76927409752,
+      "dur": 295.8433279999992,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 36665.59594946553,
+      "dur": 693.9581779653175,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L18-23",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 36754.61260209751,
+      "dur": 972.8476416000012,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 1,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "F pre L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 36754.61260209751,
+      "dur": 5787.680504867103,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 37359.55412743085,
+      "dur": 319.51079424000216,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F post L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 37679.06492167085,
+      "dur": 1751.8279019968843,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pre L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 39430.89282366773,
+      "dur": 1712.611702701844,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 41143.50452636958,
+      "dur": 368.95219199999804,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 41512.456718369576,
+      "dur": 844.0031894172764,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 41512.456718369576,
+      "dur": 4592.1351487124975,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L0-5",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 42542.29310696462,
+      "dur": 25.92651497070053,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 3584.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 42542.29310696462,
+      "dur": 199.14936792375659,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 42741.442474888376,
+      "dur": 470.86077690459973,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 43212.303251792975,
+      "dur": 1544.2459270144857,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 44756.549178807465,
+      "dur": 462.638785310214,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 45219.18796411768,
+      "dur": 197.2288853333351,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 45416.41684945101,
+      "dur": 975.72836548563,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 2,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "F pre L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 45416.41684945101,
+      "dur": 5787.893891821591,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L18-23",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 46104.591867082076,
+      "dur": 41.7704963416865,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 46104.591867082076,
+      "dur": 2451.075931442101,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 48555.66779852418,
+      "dur": 770.2572903298677,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 48555.66779852418,
+      "dur": 359.8094529729742,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 49325.92508885404,
+      "dur": 859.0027686773069,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 49325.92508885404,
+      "dur": 448.7256389189148,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 49774.650727772954,
+      "dur": 6710.875014265698,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L0-5",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 51204.3107412726,
+      "dur": 25.92651497070053,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 3584.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 51204.3107412726,
+      "dur": 199.14936792375659,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 51403.460109196356,
+      "dur": 470.86077690459973,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 51874.320886100955,
+      "dur": 1544.2459270144857,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 53418.566813115445,
+      "dur": 462.638785310214,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 53881.20559842566,
+      "dur": 197.2288853333351,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 54078.434483758996,
+      "dur": 972.8476416000012,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 3,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "dX → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 56485.525742038655,
+      "dur": 972.8476416000012,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 0,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "F 1/1 experts L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 56485.525742038655,
+      "dur": 2388.4316787883968,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 57458.37338363865,
+      "dur": 368.95219199999804,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 57827.32557563866,
+      "dur": 693.9581779653175,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 58521.28375360397,
+      "dur": 2427.108346521732,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 58873.95742082705,
+      "dur": 844.0031894172764,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L18-23",
+      "cat": "W",
+      "ph": "X",
+      "ts": 58873.95742082705,
+      "dur": 6446.4428754007,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 60948.392100125704,
+      "dur": 706.2911653568996,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 61654.6832654826,
+      "dur": 368.95219199999804,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 62023.635457482604,
+      "dur": 6565.874069597549,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 65320.40029622775,
+      "dur": 295.8433280000061,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F post L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 65616.24362422776,
+      "dur": 1748.243063328242,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pre L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 67364.486687556,
+      "dur": 1751.6188117560616,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 68589.50952708015,
+      "dur": 982.4138682282546,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 0,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "W L12-17",
+      "cat": "W",
+      "ph": "X",
+      "ts": 68589.50952708015,
+      "dur": 4857.040894795231,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 69116.10549931206,
+      "dur": 398.46836736000256,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 69514.57386667206,
+      "dur": 847.54269326974,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 69514.57386667206,
+      "dur": 4544.698725333015,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L6-11",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 74059.27259200507,
+      "dur": 38.889772456057734,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 74059.27259200507,
+      "dur": 2429.9890704073678,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 76489.26166241245,
+      "dur": 770.2572903298816,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 76489.26166241245,
+      "dur": 359.80945297298115,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 77259.51895274234,
+      "dur": 859.0027686773138,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 77259.51895274234,
+      "dur": 448.72563891892867,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 77708.24459166126,
+      "dur": 6638.812225999033,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 84347.0568176603,
+      "dur": 972.8476416000082,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 1,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "F 1/1 experts L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 84347.0568176603,
+      "dur": 2388.431678788411,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 85319.9044592603,
+      "dur": 368.95219200000497,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 85688.8566512603,
+      "dur": 693.9581779653175,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 86382.81482922562,
+      "dur": 2427.1083465217393,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 86735.4884964487,
+      "dur": 844.0031894172834,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L18-23",
+      "cat": "W",
+      "ph": "X",
+      "ts": 86735.4884964487,
+      "dur": 6446.442875400707,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 88809.92317574736,
+      "dur": 706.2911653569065,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 89516.21434110426,
+      "dur": 368.95219200000497,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 89885.16653310428,
+      "dur": 6646.4546982859665,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 93181.93137184941,
+      "dur": 295.8433280000061,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 93477.77469984941,
+      "dur": 1087.8384872936992,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 2,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "B pack L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 93477.77469984941,
+      "dur": 398.46836736000256,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 93876.24306720942,
+      "dur": 886.5498023239437,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 93876.24306720942,
+      "dur": 4655.768622653905,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 96531.62123139024,
+      "dur": 972.8476416000082,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 1,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "F pre L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 96531.62123139024,
+      "dur": 4463.176998295266,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L6-11",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 98532.01168986333,
+      "dur": 38.889772456057734,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 98532.01168986333,
+      "dur": 2429.9890704073678,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 100962.00076027069,
+      "dur": 770.2572903298816,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 100962.00076027069,
+      "dur": 359.80945297298115,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L12-17",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 100994.7982296855,
+      "dur": 38.889772456057734,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 100994.7982296855,
+      "dur": 298.7240518856349,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 101293.52228157113,
+      "dur": 859.0027686773138,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L12-17",
+      "cat": "W",
+      "ph": "X",
+      "ts": 101293.52228157113,
+      "dur": 4936.981100469112,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 101732.25805060058,
+      "dur": 859.0027686773138,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 101732.25805060058,
+      "dur": 448.72563891892867,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 102180.9836895195,
+      "dur": 6638.812225999033,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 106230.50338204025,
+      "dur": 2316.368890521739,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 108546.87227256199,
+      "dur": 693.9581779653175,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L0-5",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 108819.79591551854,
+      "dur": 972.8476416000082,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 0,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "F 1/1 experts L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 108819.79591551854,
+      "dur": 2460.494467055069,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 109240.83045052731,
+      "dur": 319.51079424000216,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L18-23",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 109792.64355711854,
+      "dur": 972.8476416000082,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 2,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "B pre L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 109792.64355711854,
+      "dur": 0.0,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 109792.64355711854,
+      "dur": 265.64557823999246,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 110058.28913535853,
+      "dur": 462.6387853102071,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 110520.92792066874,
+      "dur": 1636.188029388544,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 111280.2903825736,
+      "dur": 844.0031894172834,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L6-11",
+      "cat": "W",
+      "ph": "X",
+      "ts": 111280.2903825736,
+      "dur": 4934.314508600657,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 112157.11595005728,
+      "dur": 470.86077690459973,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 112627.97672696189,
+      "dur": 245.96812799999867,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 112873.94485496188,
+      "dur": 7976.877909121605,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 116214.60489117425,
+      "dur": 295.8433280000061,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 116510.44821917427,
+      "dur": 1087.8384872936992,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 3,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "B pack L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 116510.44821917427,
+      "dur": 398.46836736000256,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 116908.91658653427,
+      "dur": 886.5498023239437,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 116908.91658653427,
+      "dur": 4583.705834387233,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 120850.82276408348,
+      "dur": 4391.114210028607,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L18-23",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 121492.6224209215,
+      "dur": 38.889772456057734,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 121492.6224209215,
+      "dur": 2429.9890704073678,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 123922.61149132886,
+      "dur": 770.2572903298816,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 123922.61149132886,
+      "dur": 359.80945297298115,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 124692.86878165875,
+      "dur": 859.0027686773138,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 124692.86878165875,
+      "dur": 448.72563891892867,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 125141.59442057768,
+      "dur": 6638.812225999047,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L12-17",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 125241.93697411209,
+      "dur": 38.889772456057734,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 125241.93697411209,
+      "dur": 298.7240518856349,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 125540.66102599773,
+      "dur": 859.0027686773138,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L0-5",
+      "cat": "W",
+      "ph": "X",
+      "ts": 125540.66102599773,
+      "dur": 5383.467910580669,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 130924.1289365784,
+      "dur": 2388.431678788411,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L0-5",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 131780.40664657674,
+      "dur": 972.8476415999943,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 1,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "F 1/1 experts L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 131780.40664657674,
+      "dur": 2388.431678788383,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 133312.56061536682,
+      "dur": 693.9581779653037,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 134006.5187933321,
+      "dur": 295.8433280000061,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 134168.8383253651,
+      "dur": 890.7369450753266,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L6-11",
+      "cat": "W",
+      "ph": "X",
+      "ts": 134168.8383253651,
+      "dur": 5007.713130122188,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L18-23",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 134302.36212133212,
+      "dur": 1117.1888382655038,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 3,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "B pre L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 134302.36212133212,
+      "dur": 0.0,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 134302.36212133212,
+      "dur": 265.6455782400202,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 134568.00769957213,
+      "dur": 599.6798957696725,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 134568.00769957213,
+      "dur": 5871.3153725603315,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 139176.5514554873,
+      "dur": 295.8433280000061,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F post L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 139472.3947834873,
+      "dur": 1748.243063328242,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L0-5",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 140439.32307213248,
+      "dur": 25.926514970714408,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 3584.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 140439.32307213248,
+      "dur": 1619.992713604884,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pre L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 141220.63784681555,
+      "dur": 1712.611702701844,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 142059.31578573736,
+      "dur": 513.504860219921,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 142059.31578573736,
+      "dur": 239.8729686486356,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 142572.82064595728,
+      "dur": 572.6685124515518,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 142572.82064595728,
+      "dur": 299.15042594597094,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 142871.97107190324,
+      "dur": 7944.922718034153,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 142933.24954951738,
+      "dur": 368.95219200000497,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 143302.2017415174,
+      "dur": 844.0031894172695,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 143302.2017415174,
+      "dur": 4541.159221480545,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L18-23",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 147843.36096299795,
+      "dur": 38.889772456057734,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 147843.36096299795,
+      "dur": 2429.9890704073678,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 150273.3500334053,
+      "dur": 770.2572903298677,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 150273.3500334053,
+      "dur": 359.80945297298115,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 150816.8937899374,
+      "dur": 1544.2459270144925,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 151043.60732373517,
+      "dur": 859.0027686773138,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 151043.60732373517,
+      "dur": 448.72563891892867,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 151492.3329626541,
+      "dur": 6658.171447716882,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 152361.1397169519,
+      "dur": 562.6687929448648,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L0-5",
+      "cat": "W",
+      "ph": "X",
+      "ts": 152361.1397169519,
+      "dur": 5330.786314894892,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 157691.9260318468,
+      "dur": 197.22888533332815,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 157889.1549171801,
+      "dur": 972.8476415999943,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 4,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "F pre L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 157889.1549171801,
+      "dur": 5859.74329313374,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 158150.50441037098,
+      "dur": 2441.135245337206,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 158862.0025587801,
+      "dur": 972.8476415999943,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 2,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "F 1/1 combine L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 160591.6396557082,
+      "dur": 844.0031894172695,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L18-23",
+      "cat": "W",
+      "ph": "X",
+      "ts": 160591.6396557082,
+      "dur": 6446.44287540072,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L0-5",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 163748.89821031384,
+      "dur": 25.926514970714408,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 3584.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 163748.89821031384,
+      "dur": 370.8726745904334,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 164119.77088490428,
+      "dur": 736.6022612806112,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 164119.77088490428,
+      "dur": 239.8729686486356,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 164856.3731461849,
+      "dur": 572.6685124515518,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 164856.3731461849,
+      "dur": 2528.9160820686775,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 167038.0825311089,
+      "dur": 295.8433280000061,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F post L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 167333.92585910892,
+      "dur": 1748.243063328242,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 167385.28922825356,
+      "dur": 859.0027686773138,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 167385.28922825356,
+      "dur": 1696.957530334886,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pre L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 169082.16892243715,
+      "dur": 1712.611702701844,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 169082.24675858847,
+      "dur": 562.6687929448648,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 169082.24675858847,
+      "dur": 448.72563891892867,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 169530.9723975074,
+      "dur": 6586.13063031327,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 170794.780625139,
+      "dur": 368.95219200000497,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 171163.732817139,
+      "dur": 844.0031894172695,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 171163.732817139,
+      "dur": 4541.159221480545,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L6-11",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 175704.89203861955,
+      "dur": 38.889772456057734,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 175704.89203861955,
+      "dur": 2574.1146469407117,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 176117.10302782065,
+      "dur": 972.8476415999943,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 2,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "F unpermute L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 176117.10302782065,
+      "dur": 213.0071961599922,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L12-17",
+      "cat": "W",
+      "ph": "X",
+      "ts": 176330.11022398065,
+      "dur": 4912.616762855343,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 177089.95066942065,
+      "dur": 972.8476415999943,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 5,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 178279.00668556028,
+      "dur": 770.2572903298677,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 178279.00668556028,
+      "dur": 359.80945297298115,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 179049.26397589012,
+      "dur": 859.0027686773138,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 179049.26397589012,
+      "dur": 448.72563891892867,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 179497.98961480905,
+      "dur": 6638.812225999047,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 186136.8018408081,
+      "dur": 972.8476415999943,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 3,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "F 1/1 experts L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 186136.8018408081,
+      "dur": 2388.431678788383,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 187109.6494824081,
+      "dur": 368.95219200000497,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 187478.6016744081,
+      "dur": 693.9581779653037,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 188172.5598523734,
+      "dur": 2427.1083465217393,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 188525.23351959648,
+      "dur": 844.0031894172695,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L18-23",
+      "cat": "W",
+      "ph": "X",
+      "ts": 188525.23351959648,
+      "dur": 6446.44287540072,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 190599.66819889515,
+      "dur": 706.2911653568926,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 191305.95936425205,
+      "dur": 368.95219200000497,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 191674.91155625205,
+      "dur": 6646.454698285981,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 194971.67639499722,
+      "dur": 295.8433280000061,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 195267.5197229972,
+      "dur": 1087.8384872936854,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 4,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "B pack L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 195267.5197229972,
+      "dur": 398.46836736001643,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 195665.98809035725,
+      "dur": 886.5498023239437,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 195665.98809035725,
+      "dur": 4655.768622653905,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 198321.36625453804,
+      "dur": 972.8476415999943,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 3,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "F pre L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 198321.36625453804,
+      "dur": 4463.176998295293,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L6-11",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 200321.75671301113,
+      "dur": 38.889772456057734,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 200321.75671301113,
+      "dur": 2429.9890704073678,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 202751.7457834185,
+      "dur": 770.2572903298677,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 202751.7457834185,
+      "dur": 359.80945297298115,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L12-17",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 202784.54325283333,
+      "dur": 38.889772456057734,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 202784.54325283333,
+      "dur": 298.7240518856349,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 203083.26730471896,
+      "dur": 859.0027686773138,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L12-17",
+      "cat": "W",
+      "ph": "X",
+      "ts": 203083.26730471896,
+      "dur": 4936.981100469112,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 203522.00307374838,
+      "dur": 859.0027686773138,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 203522.00307374838,
+      "dur": 448.72563891892867,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 203970.7287126673,
+      "dur": 6638.812225999047,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 208020.24840518806,
+      "dur": 2316.368890521725,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 210336.6172957098,
+      "dur": 693.9581779653037,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L0-5",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 210609.54093866635,
+      "dur": 972.8476415999943,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 2,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "F 1/1 experts L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 210609.54093866635,
+      "dur": 2460.494467055069,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 211030.5754736751,
+      "dur": 319.51079424000216,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L18-23",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 211582.38858026636,
+      "dur": 972.8476415999943,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 4,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "B pre L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 211582.38858026636,
+      "dur": 0.0,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 211582.38858026636,
+      "dur": 265.6455782400202,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 211848.03415850637,
+      "dur": 462.63878531022095,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 212310.67294381658,
+      "dur": 1636.1880293885301,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 213070.03540572143,
+      "dur": 844.0031894172695,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L6-11",
+      "cat": "W",
+      "ph": "X",
+      "ts": 213070.03540572143,
+      "dur": 4934.314508600657,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 213946.86097320513,
+      "dur": 470.8607769046136,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 2,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 214417.72175010972,
+      "dur": 245.96812800001254,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 214663.68987810976,
+      "dur": 7976.877909121605,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 218004.34991432208,
+      "dur": 295.8433280000061,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 218300.19324232207,
+      "dur": 1087.8384872936854,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 5,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "B pack L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 218300.19324232207,
+      "dur": 398.46836736001643,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 218698.6616096821,
+      "dur": 886.5498023239437,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 218698.6616096821,
+      "dur": 4583.7058343872195,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 222640.56778723135,
+      "dur": 4391.114210028607,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L18-23",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 223282.36744406933,
+      "dur": 38.889772456057734,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 223282.36744406933,
+      "dur": 2429.9890704073678,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 225712.35651447668,
+      "dur": 770.2572903298677,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 225712.35651447668,
+      "dur": 359.80945297298115,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 226482.61380480655,
+      "dur": 859.0027686773138,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 226482.61380480655,
+      "dur": 448.72563891892867,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 226931.33944372548,
+      "dur": 6638.812225999047,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L12-17",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 227031.68199725996,
+      "dur": 38.889772456057734,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 227031.68199725996,
+      "dur": 298.7240518856349,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 227330.4060491456,
+      "dur": 859.0027686773138,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L0-5",
+      "cat": "W",
+      "ph": "X",
+      "ts": 227330.4060491456,
+      "dur": 5383.467910580669,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 2,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 232713.87395972625,
+      "dur": 2388.431678788411,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L0-5",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 233570.15166972452,
+      "dur": 972.8476415999943,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 3,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "F 1/1 experts L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 233570.15166972452,
+      "dur": 2388.431678788383,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 235102.30563851466,
+      "dur": 693.9581779653037,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 235796.26381647997,
+      "dur": 295.8433280000061,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 235958.5833485129,
+      "dur": 890.7369450753266,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L6-11",
+      "cat": "W",
+      "ph": "X",
+      "ts": 235958.5833485129,
+      "dur": 5007.713130122215,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L18-23",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 236092.10714448,
+      "dur": 1117.1888382655038,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 5,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "B pre L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 236092.10714448,
+      "dur": 0.0,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 236092.10714448,
+      "dur": 265.6455782400202,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 236357.75272272,
+      "dur": 599.6798957696725,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 236357.75272272,
+      "dur": 5871.3153725603315,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 240966.29647863514,
+      "dur": 295.8433280000061,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F post L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 241262.13980663512,
+      "dur": 1748.243063328242,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L0-5",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 242229.06809528032,
+      "dur": 25.926514970714408,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 3584.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 242229.06809528032,
+      "dur": 1619.992713604884,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pre L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 243010.3828699634,
+      "dur": 1712.611702701844,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 243849.0608088852,
+      "dur": 513.504860219921,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 3,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 243849.0608088852,
+      "dur": 239.8729686486356,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 244362.56566910513,
+      "dur": 572.6685124515518,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 244362.56566910513,
+      "dur": 299.15042594597094,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 244661.71609505112,
+      "dur": 7944.922718034209,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 244722.99457266522,
+      "dur": 368.95219200000497,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 245091.94676466522,
+      "dur": 844.0031894172695,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 245091.94676466522,
+      "dur": 4541.159221480573,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L18-23",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 249633.1059861458,
+      "dur": 38.889772456057734,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 249633.1059861458,
+      "dur": 2429.9890704073678,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 252063.09505655317,
+      "dur": 770.2572903298677,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 252063.09505655317,
+      "dur": 359.80945297292567,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 252606.63881308533,
+      "dur": 1544.2459270144648,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 252833.35234688304,
+      "dur": 859.0027686773416,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 252833.35234688304,
+      "dur": 448.7256389189009,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 253282.07798580194,
+      "dur": 6658.17144771691,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 254150.88474009978,
+      "dur": 562.6687929448648,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L0-5",
+      "cat": "W",
+      "ph": "X",
+      "ts": 254150.88474009978,
+      "dur": 5330.7863148948645,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 3,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 259481.67105499466,
+      "dur": 197.22888533335592,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 259678.899940328,
+      "dur": 972.8476415999943,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 6,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "F pre L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 259678.899940328,
+      "dur": 5859.7432931338235,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 259940.24943351885,
+      "dur": 2441.1352453372338,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 260651.747581928,
+      "dur": 972.8476415999943,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 4,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "F 1/1 combine L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 262381.38467885606,
+      "dur": 844.0031894172417,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L18-23",
+      "cat": "W",
+      "ph": "X",
+      "ts": 262381.38467885606,
+      "dur": 6446.442875400693,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L0-5",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 265538.64323346183,
+      "dur": 25.926514970686654,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 3584.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 265538.64323346183,
+      "dur": 370.87267459046114,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 265909.5159080523,
+      "dur": 736.6022612805833,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 265909.5159080523,
+      "dur": 239.8729686486911,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 266646.11816933285,
+      "dur": 572.6685124515795,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 266646.11816933285,
+      "dur": 2528.916082068622,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 268827.8275542568,
+      "dur": 295.8433279999784,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F post L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 269123.67088225676,
+      "dur": 1748.2430633282142,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 269175.0342514015,
+      "dur": 859.0027686773416,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 269175.0342514015,
+      "dur": 1696.957530334886,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pre L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 270871.91394558497,
+      "dur": 1712.6117027018718,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 270871.9917817364,
+      "dur": 562.6687929448648,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 270871.9917817364,
+      "dur": 448.7256389189009,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 271320.7174206553,
+      "dur": 6586.13063031327,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 272584.52564828686,
+      "dur": 368.95219200000497,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 272953.47784028685,
+      "dur": 844.0031894172417,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 272953.47784028685,
+      "dur": 4541.159221480573,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L6-11",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 277494.6370617674,
+      "dur": 38.889772456085495,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 277494.6370617674,
+      "dur": 2574.1146469407395,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 277906.84805096855,
+      "dur": 972.8476415999943,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 4,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "F unpermute L0-5",
+      "cat": "F",
+      "ph": "X",
+      "ts": 277906.84805096855,
+      "dur": 213.00719616001996,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L12-17",
+      "cat": "W",
+      "ph": "X",
+      "ts": 278119.8552471286,
+      "dur": 4912.616762855426,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 278879.69569256855,
+      "dur": 972.8476415999943,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 7,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 280068.7517087082,
+      "dur": 770.2572903298677,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 280068.7517087082,
+      "dur": 359.80945297292567,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 280839.008999038,
+      "dur": 859.0027686773416,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 280839.008999038,
+      "dur": 448.7256389189009,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 281287.73463795695,
+      "dur": 6638.812225999047,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 287926.54686395597,
+      "dur": 972.8476415999943,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 5,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "F 1/1 experts L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 287926.54686395597,
+      "dur": 2388.431678788383,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 288899.394505556,
+      "dur": 368.95219200000497,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 289268.346697556,
+      "dur": 693.9581779653037,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 289962.3048755213,
+      "dur": 2427.108346521711,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 290314.97854274436,
+      "dur": 844.0031894172417,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L18-23",
+      "cat": "W",
+      "ph": "X",
+      "ts": 290314.97854274436,
+      "dur": 6446.442875400693,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 292389.41322204296,
+      "dur": 706.2911653569204,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 293095.7043873999,
+      "dur": 368.95219200000497,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 293464.6565793999,
+      "dur": 6646.454698285953,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 296761.42141814507,
+      "dur": 295.8433279999784,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 297057.264746145,
+      "dur": 1087.8384872936574,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 6,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "B pack L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 297057.264746145,
+      "dur": 398.46836736001643,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 297455.73311350506,
+      "dur": 886.5498023239437,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 297455.73311350506,
+      "dur": 4655.768622653933,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 300111.11127768585,
+      "dur": 972.8476415999943,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 5,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "F pre L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 300111.11127768585,
+      "dur": 4463.176998295293,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L6-11",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 302111.50173615897,
+      "dur": 38.889772456085495,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 302111.50173615897,
+      "dur": 2429.9890704073678,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 304541.4908065663,
+      "dur": 770.2572903298677,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 304541.4908065663,
+      "dur": 359.80945297292567,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L12-17",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 304574.28827598115,
+      "dur": 38.889772456085495,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 304574.28827598115,
+      "dur": 298.7240518856349,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 304873.0123278668,
+      "dur": 859.0027686773416,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L12-17",
+      "cat": "W",
+      "ph": "X",
+      "ts": 304873.0123278668,
+      "dur": 4936.98110046914,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 305311.7480968962,
+      "dur": 859.0027686773416,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 305311.7480968962,
+      "dur": 448.7256389189009,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 305760.4737358151,
+      "dur": 6638.812225999047,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 309809.99342833593,
+      "dur": 2316.368890521725,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 312126.36231885763,
+      "dur": 693.9581779653037,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L0-5",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 312399.28596181417,
+      "dur": 972.8476415999943,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 4,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "F 1/1 experts L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 312399.28596181417,
+      "dur": 2460.4944670550412,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 312820.32049682294,
+      "dur": 319.5107942399744,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L18-23",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 313372.1336034142,
+      "dur": 972.8476415999943,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 6,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "B pre L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 313372.1336034142,
+      "dur": 0.0,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 313372.1336034142,
+      "dur": 265.64557823999246,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 313637.77918165416,
+      "dur": 462.63878531022095,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 314100.41796696436,
+      "dur": 1636.1880293885856,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 314859.7804288692,
+      "dur": 844.0031894172417,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L6-11",
+      "cat": "W",
+      "ph": "X",
+      "ts": 314859.7804288692,
+      "dur": 4934.314508600657,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 315736.60599635297,
+      "dur": 470.8607769046136,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 4,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 316207.46677325753,
+      "dur": 245.9681279999848,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 316453.43490125757,
+      "dur": 7976.877909121605,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L6-11",
+      "cat": "F",
+      "ph": "X",
+      "ts": 319794.09493746987,
+      "dur": 295.8433279999784,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 320089.93826546986,
+      "dur": 1087.8384872936574,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 7,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "B pack L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 320089.93826546986,
+      "dur": 398.46836736001643,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 320488.40663282986,
+      "dur": 886.5498023239437,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 320488.40663282986,
+      "dur": 4583.705834387275,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 324430.31281037914,
+      "dur": 4391.114210028635,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L18-23",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 325072.11246721714,
+      "dur": 38.889772456085495,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 325072.11246721714,
+      "dur": 2429.9890704073678,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 327502.1015376245,
+      "dur": 770.2572903298677,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 327502.1015376245,
+      "dur": 359.80945297292567,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 328272.35882795433,
+      "dur": 859.0027686773416,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 328272.35882795433,
+      "dur": 448.7256389189009,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 328721.08446687326,
+      "dur": 6638.812225999047,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L12-17",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 328821.4270204078,
+      "dur": 38.889772456085495,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 328821.4270204078,
+      "dur": 298.7240518856349,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 329120.1510722934,
+      "dur": 859.0027686773416,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L0-5",
+      "cat": "W",
+      "ph": "X",
+      "ts": 329120.1510722934,
+      "dur": 5383.467910580642,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 4,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 experts L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 334503.6189828741,
+      "dur": 2388.431678788383,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L0-5",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 335359.8966928723,
+      "dur": 972.8476415999943,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 5,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "F 1/1 experts L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 335359.8966928723,
+      "dur": 2388.431678788383,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 336892.0506616624,
+      "dur": 693.9581779653037,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L12-17",
+      "cat": "F",
+      "ph": "X",
+      "ts": 337586.0088396277,
+      "dur": 295.8433279999784,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 337748.32837166067,
+      "dur": 890.7369450752989,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L6-11",
+      "cat": "W",
+      "ph": "X",
+      "ts": 337748.32837166067,
+      "dur": 5006.377296867315,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "activation → L18-23",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 337881.8521676277,
+      "dur": 1099.155089324455,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 7,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "B pre L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 337881.8521676277,
+      "dur": 0.0,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 337881.8521676277,
+      "dur": 265.64557823999246,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 338147.4977458677,
+      "dur": 462.63878531022095,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 338610.13653117797,
+      "dur": 1645.5441366274304,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 340255.68066780537,
+      "dur": 470.8607769046136,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 5,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 340726.54144471,
+      "dur": 245.9681279999848,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 340972.50957270997,
+      "dur": 7896.297280433173,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 342754.705668528,
+      "dur": 295.8433279999784,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F post L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 343050.54899652797,
+      "dur": 1748.2430633282142,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pre L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 344798.7920598562,
+      "dur": 1712.6117027018718,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 346511.40376255807,
+      "dur": 368.95219200000497,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 346880.35595455806,
+      "dur": 844.0031894172417,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pre L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 346880.35595455806,
+      "dur": 4541.159221480573,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L0-5",
+      "cat": "W",
+      "ph": "X",
+      "ts": 348868.80685314315,
+      "dur": 5230.756307260221,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 5,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F splits L18-23",
+      "cat": "ep_meta",
+      "ph": "X",
+      "ts": 351421.51517603867,
+      "dur": 38.889772456085495,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 5376.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 351421.51517603867,
+      "dur": 2429.9890704073678,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 353851.504246446,
+      "dur": 770.2572903298677,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F pack L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 353851.504246446,
+      "dur": 359.80945297292567,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 dispatch L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 354621.76153677586,
+      "dur": 859.0027686773416,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 354621.76153677586,
+      "dur": 448.7256389189009,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 355070.4871756948,
+      "dur": 6638.812225999047,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 361709.2994016938,
+      "dur": 972.8476415999943,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 6,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "F 1/1 experts L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 361709.2994016938,
+      "dur": 2388.431678788383,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 362682.1470432938,
+      "dur": 368.95219200000497,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 363051.0992352938,
+      "dur": 693.9581779653037,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 363745.0574132591,
+      "dur": 2427.108346521711,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F 1/1 combine L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 364097.7310804822,
+      "dur": 844.0031894172417,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L18-23",
+      "cat": "W",
+      "ph": "X",
+      "ts": 364097.7310804822,
+      "dur": 6446.442875400693,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 366172.16575978085,
+      "dur": 706.2911653569204,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 366878.4569251378,
+      "dur": 368.95219200000497,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 367247.4091171378,
+      "dur": 6565.874069597521,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F unpermute L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 370544.1739558829,
+      "dur": 295.8433279999784,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F post L18-23",
+      "cat": "F",
+      "ph": "X",
+      "ts": 370840.0172838829,
+      "dur": 1748.2430633282142,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pre L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 372588.2603472111,
+      "dur": 1751.6188117560062,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 373813.2831867353,
+      "dur": 972.8476415999943,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 6,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "W L12-17",
+      "cat": "W",
+      "ph": "X",
+      "ts": 373813.2831867353,
+      "dur": 4856.332285415377,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 374339.8791589671,
+      "dur": 398.46836736001643,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 374738.3475263271,
+      "dur": 693.9581779653037,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 375432.30570429243,
+      "dur": 2427.108346521711,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L18-23",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 377859.4140508141,
+      "dur": 706.2911653569204,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 378565.70521617105,
+      "dur": 368.95219200000497,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L18-23",
+      "cat": "B",
+      "ph": "X",
+      "ts": 378934.65740817104,
+      "dur": 6565.874069597521,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L12-17",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 385500.53147776856,
+      "dur": 972.8476415999943,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 7,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "W L18-23",
+      "cat": "W",
+      "ph": "X",
+      "ts": 385500.53147776856,
+      "dur": 6368.460652215413,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 386473.37911936856,
+      "dur": 368.95219200000497,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 386842.33131136856,
+      "dur": 693.9581779653037,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 387536.28948933387,
+      "dur": 2427.108346521711,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L12-17",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 389963.3978358556,
+      "dur": 706.2911653569204,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 390669.68900121254,
+      "dur": 368.95219200000497,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L12-17",
+      "cat": "B",
+      "ph": "X",
+      "ts": 391038.64119321253,
+      "dur": 6565.874069597521,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "reduce-scatter L18-23",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 391868.992129984,
+      "dur": 8915.576954934279,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 2518241280.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 391868.992129984,
+      "dur": 398.46836736001643,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 392267.46049734403,
+      "dur": 693.9581779653037,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 392961.41867530934,
+      "dur": 2621.277014243473,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 395582.6956895528,
+      "dur": 706.2911653569204,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 396288.9868549097,
+      "dur": 398.46836736001643,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 396687.45522226975,
+      "dur": 7091.143995165306,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L12-17",
+      "cat": "W",
+      "ph": "X",
+      "ts": 397604.51526281005,
+      "dur": 4856.332285415377,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L6-11",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 400784.5690849183,
+      "dur": 972.8476415999943,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": 7,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 1
+      }
+    },
+    {
+      "name": "reduce-scatter L18-23",
+      "cat": "edp",
+      "ph": "X",
+      "ts": 401757.41672651825,
+      "dur": 17314.99760133426,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 603979776.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "reduce-scatter L12-17",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 402460.8475482254,
+      "dur": 5017.428764444443,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 1511608320.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L6-11",
+      "cat": "W",
+      "ph": "X",
+      "ts": 403778.59921743505,
+      "dur": 5167.011056920634,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "reduce-scatter L12-17",
+      "cat": "edp",
+      "ph": "X",
+      "ts": 407478.27631266986,
+      "dur": 16136.127359999975,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 603979776.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 408945.6102743557,
+      "dur": 398.46836736001643,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 409344.0786417157,
+      "dur": 693.9581779653037,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 405169766.4,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 410038.036819681,
+      "dur": 2621.277014243473,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L6-11",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 412659.3138339245,
+      "dur": 706.2911653569204,
+      "pid": 2,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 405367603.2,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 413365.60499928135,
+      "dur": 398.46836736001643,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L6-11",
+      "cat": "B",
+      "ph": "X",
+      "ts": 413764.0733666414,
+      "dur": 6959.084511168723,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L6-11",
+      "cat": "W",
+      "ph": "X",
+      "ts": 420723.1578778101,
+      "dur": 4928.395073682035,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "dX → L0-5",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 423614.40367266984,
+      "dur": 972.8476415999943,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 6,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "dX → L0-5",
+      "cat": "pp",
+      "ph": "X",
+      "ts": 424587.25131426984,
+      "dur": 972.8476415999943,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": 7,
+        "bytes": 33554432.0,
+        "link": "nic",
+        "peer": 0
+      }
+    },
+    {
+      "name": "B pre L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 424587.25131426984,
+      "dur": 0.0,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 424587.25131426984,
+      "dur": 265.64557823999246,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 424852.89689250983,
+      "dur": 462.63878531022095,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 425315.53567782004,
+      "dur": 1636.1880293885856,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "reduce-scatter L6-11",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 425651.55295149214,
+      "dur": 5017.428764444443,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 1511608320.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 426951.72370720864,
+      "dur": 470.8607769046136,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 6,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 427422.58448411326,
+      "dur": 245.9681279999848,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 427668.55261211324,
+      "dur": 7896.297280433173,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "reduce-scatter L6-11",
+      "cat": "edp",
+      "ph": "X",
+      "ts": 430668.9817159366,
+      "dur": 16136.127359999975,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 603979776.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L0-5",
+      "cat": "W",
+      "ph": "X",
+      "ts": 435564.8498925464,
+      "dur": 5230.756307260221,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 6,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pre L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 440795.6061998066,
+      "dur": 0.0,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B pack L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 440795.6061998066,
+      "dur": 245.9681279999848,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 combine grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 441041.5743278066,
+      "dur": 462.63878531022095,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 270113177.6,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 experts L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 441504.2131131168,
+      "dur": 1618.0722310145113,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B 1/1 dispatch grad L0-5",
+      "cat": "ep",
+      "ph": "X",
+      "ts": 443122.28534413135,
+      "dur": 470.8607769046136,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 7,
+        "bytes": 270245068.8,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B unpermute L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 443593.14612103597,
+      "dur": 245.9681279999848,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B post L0-5",
+      "cat": "B",
+      "ph": "X",
+      "ts": 443839.11424903595,
+      "dur": 7896.297280433173,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "AdamW",
+      "cat": "optimizer",
+      "ph": "X",
+      "ts": 446805.10907593655,
+      "dur": 1845.7702399999887,
+      "pid": 2,
+      "tid": 1,
+      "args": {
+        "microbatch": -1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "weight all-gather L6-11",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 448650.87931593653,
+      "dur": 2508.7143822222215,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 755804160.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "weight all-gather L6-11",
+      "cat": "edp",
+      "ph": "X",
+      "ts": 451159.5936981588,
+      "dur": 8071.06367999999,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 301989888.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L0-5",
+      "cat": "W",
+      "ph": "X",
+      "ts": 451735.41152946913,
+      "dur": 5230.756307260221,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 7,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "reduce-scatter L0-5",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 456966.1678367293,
+      "dur": 11107.121730370372,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 3343503360.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "weight all-gather L18-23",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 459230.65737815876,
+      "dur": 4179.443010370376,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 1259120640.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "weight all-gather L18-23",
+      "cat": "edp",
+      "ph": "X",
+      "ts": 463410.1003885291,
+      "dur": 8071.06367999999,
+      "pid": 2,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 301989888.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "reduce-scatter L0-5",
+      "cat": "edp",
+      "ph": "X",
+      "ts": 468073.2895670997,
+      "dur": 10761.418239999986,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 402653184.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "AdamW",
+      "cat": "optimizer",
+      "ph": "X",
+      "ts": 478834.7078070997,
+      "dur": 1662.883840000018,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": -1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "weight all-gather L0-5",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 480497.5916470997,
+      "dur": 5563.560865185169,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 1671751680.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "weight all-gather L0-5",
+      "cat": "edp",
+      "ph": "X",
+      "ts": 486061.15251228487,
+      "dur": 5380.709119999993,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 201326592.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "weight all-gather L12-17",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 491441.8616322849,
+      "dur": 2508.7143822222215,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 755804160.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "weight all-gather L12-17",
+      "cat": "edp",
+      "ph": "X",
+      "ts": 493950.5760145071,
+      "dur": 8071.06367999999,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 301989888.0,
+        "link": "nic",
+        "peer": -1
+      }
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "traceEvents": [
+    {
+      "name": "TP issue F L0-15",
+      "cat": "host_issue",
+      "ph": "X",
+      "ts": 0.0,
+      "dur": 478.309420289855,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F L0-15",
+      "cat": "F",
+      "ph": "X",
+      "ts": 478.309420289855,
+      "dur": 120098.16668516796,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F L0-15 tail",
+      "cat": "F",
+      "ph": "X",
+      "ts": 120576.47610545781,
+      "dur": 9026.455732757662,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "TP F L0-15",
+      "cat": "tp",
+      "ph": "X",
+      "ts": 120576.47610545781,
+      "dur": 13268.676266666655,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 4429578240.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "TP issue B L0-15",
+      "cat": "host_issue",
+      "ph": "X",
+      "ts": 133845.15237212446,
+      "dur": 460.78636363636184,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B L0-15",
+      "cat": "B",
+      "ph": "X",
+      "ts": 134305.93873576084,
+      "dur": 121242.52754867967,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B L0-15 tail",
+      "cat": "B",
+      "ph": "X",
+      "ts": 255548.4662844405,
+      "dur": 17785.203404754757,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "TP B L0-15",
+      "cat": "tp",
+      "ph": "X",
+      "ts": 255548.4662844405,
+      "dur": 19883.26677333335,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 0,
+        "bytes": 6643777536.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L0-15",
+      "cat": "W",
+      "ph": "X",
+      "ts": 275431.73305777385,
+      "dur": 61595.53560765918,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "TP issue F L0-15",
+      "cat": "host_issue",
+      "ph": "X",
+      "ts": 337027.26866543305,
+      "dur": 478.30942028986857,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F L0-15",
+      "cat": "F",
+      "ph": "X",
+      "ts": 337505.5780857229,
+      "dur": 120098.16668516793,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F L0-15 tail",
+      "cat": "F",
+      "ph": "X",
+      "ts": 457603.74477089086,
+      "dur": 9026.455732757677,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "TP F L0-15",
+      "cat": "tp",
+      "ph": "X",
+      "ts": 457603.74477089086,
+      "dur": 13268.676266666667,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 4429578240.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "TP issue B L0-15",
+      "cat": "host_issue",
+      "ph": "X",
+      "ts": 470872.4210375575,
+      "dur": 460.7863636363896,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B L0-15",
+      "cat": "B",
+      "ph": "X",
+      "ts": 471333.2074011939,
+      "dur": 121242.5275486797,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B L0-15 tail",
+      "cat": "B",
+      "ph": "X",
+      "ts": 592575.7349498736,
+      "dur": 17785.20340475487,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "TP B L0-15",
+      "cat": "tp",
+      "ph": "X",
+      "ts": 592575.7349498736,
+      "dur": 19883.266773333296,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": 1,
+        "bytes": 6643777536.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L0-15",
+      "cat": "W",
+      "ph": "X",
+      "ts": 612459.0017232068,
+      "dur": 61595.53560765918,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "all-reduce L0-15",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 674054.5373308661,
+      "dur": 173449.40734880653,
+      "pid": 1,
+      "tid": 3,
+      "args": {
+        "microbatch": -1,
+        "bytes": 5033656320.0,
+        "link": "nic",
+        "peer": -1
+      }
+    },
+    {
+      "name": "AdamW",
+      "cat": "optimizer",
+      "ph": "X",
+      "ts": 847503.9446796726,
+      "dur": 8013.781205970183,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": -1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    }
+  ]
+}

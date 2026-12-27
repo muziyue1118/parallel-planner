@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>并行规划器 · 误差审计</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#162f36;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102e36;color:#eef6f4}main,.top{max-width:1190px;margin:auto;padding:26px 34px}header a{color:#bdeddf}.nav,.line{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:space-between}a{color:#086c60;text-underline-offset:4px}nav a{margin-left:18px}h1{font-size:33px;letter-spacing:.5px;margin:19px 0 6px}p{margin:6px 0 12px}header p{color:#bdd0d2}strong{font-weight:650}.label{letter-spacing:2px;font:600 13px monospace;color:#8ad3be}.metrics{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #446067;padding-top:18px;margin-top:21px;gap:14px}.metrics b{font:600 30px/1.45 system-ui;display:block}.a{color:#6ad7bc}.b{color:#f8bd83}small,.note{font-size:13px;color:#5d7479}header small{color:#aec7cb}section{background:white;border:1px solid #dde4e2;border-radius:10px;margin-bottom:20px;padding:24px 27px}h2{margin:0;font-size:21px}h3{font-size:16px;margin:0 0 10px}.no{font:600 16px monospace;color:#148477;margin-right:12px}button,select{cursor:pointer;font:inherit;font-size:14px;border:1px solid #cfdad9;padding:6px 11px;border-radius:6px;background:white;color:#16383e}button[aria-pressed=true]{background:#194a50;color:white}button:hover{border-color:#188778}.side{display:grid;grid-template-columns:1.4fr 1fr;gap:30px}.chart{display:grid;grid-template-columns:58px auto 70px 75px;row-gap:8px;column-gap:8px;align-items:center;font-size:14px}.chart span{text-align:right}.chart small{text-align:right}.chart div i{height:9px;border-radius:1px 4px 4px 1px;display:block;background:#afc0c1;margin:3px 0;min-width:1px}.chart div i+i{background:#178476}.focus{background:#eff6f4;color:#244a48;padding:19px;border-radius:7px;font-size:14px}.focus div{font-weight:650}.focus b{font-size:27px;color:#0e6f65;margin-right:8px}table{width:100%;border-collapse:collapse;text-align:right;font-size:14px;white-space:nowrap}td,th{padding:8px 10px;border-bottom:1px solid #e8eeed}th{color:#597178;font-weight:500;background:#f8fafa}td:first-child,th:first-child{text-align:left}td:first-child{font-weight:550}.scroll{overflow:auto}.warn{color:#af4c18}.ok{color:#087165}.pill{display:inline-block;padding:1px 9px;border-radius:5px;background:#fff2e4;color:#a14111}.good{background:#e5f4ef;color:#147565}.badge{font-size:12px;border:1px solid #6f8a90;padding:3px 8px;border-radius:4px}summary{cursor:pointer;margin:14px 0 7px;color:#0c7169}footer{font-size:14px;padding-bottom:16px}#summary{font-size:14px}#bars{padding-right:8px}.end{margin-top:17px;border-top:1px solid #edf0f0;padding-top:13px}#mode{max-width:100%}
+@media(max-width:800px){.side{grid-template-columns:1fr;gap:16px}main,.top{padding:16px}.metrics{grid-template-columns:1fr 1fr}section{padding:17px}.chart{grid-template-columns:44px auto 58px 56px;font-size:12px}h1{font-size:25px}.metrics b{font-size:24px}nav a{margin:0 10px 0 0}h2{font-size:19px}}
+</style>
+<header><div class="top">
+<div class="nav"><span class="label">PARALLEL PLANNER　 /　 V0.2</span><nav><a href="reports/analysis.md">分析全文</a><a href="reports/high_tp/report.html">TP8 时间线</a><a href="reports/indexer/report.html">跨层规划</a></nav></div>
+<h1>并行策略预测的误差从哪里来？</h1>
+<p>固定历史任务，逐项拆开通信、调度与显存开销。新模型和新平台单独评分。</p>
+<div class="metrics"><div>H100 · 固定 833 条<b>60.4 → 31.5%</b><small>吞吐误差中位数，v0.1 → v0.2</small></div><div>历史 OOM 漏报<b>18 → 3 <span style="font-size:18px">/ 99</span></b><small>保守准入额外误拒 1 条</small></div><div>留出 Dense · 11 条<b class="a">7.85%</b><small>A100　目标 ≤10%</small></div><div>留出 MoE · 6 条<b class="b">39.89%</b><small>GB200 / GB300　目标 ≤15%</small></div></div>
+</div></header>
+<main>
+<section>
+<div class="line"><h2><span class="no">01</span>高 TP 与微批量</h2><div><label>微批量 <select id="mb"><option value="0">全部</option></select></label> <select id="mode" aria-label="情景"><option value="new">v0.2 主模型</option><option value="device">仅设备</option><option value="no_checks">关闭调试检查</option><option value="blocking">主机与设备串行</option><option value="even">改为均分层</option><option value="analytic">关闭内核曲线</option></select></div></div>
+<p class="note">每行是吞吐绝对相对误差的中位数，横条采用同一线性尺度。灰色为 v0.1，绿色为所选情景。</p>
+<div class="side"><div class="chart" id="bars"></div><div class="focus" id="focus"></div></div>
+<div class="note end">固定 833 条含 1 个误拒点，仅评价其时间估计。剔除误拒点后，832 条准入样本误差为 31.63%。调试参数来自本地 CPU 实验，未测量远端主机。<a href="docs/high_tp_evidence.md">查看依据</a></div>
+</section>
+<section>
+<div class="line"><h2><span class="no">02</span>外部留出检验</h2><div id="buttons"><button data-s="all" aria-pressed="true">全部 17</button> <button data-s="dense">Dense 11</button> <button data-s="bridge">MoE 6</button></div></div>
+<p id="summary"></p>
+<div class="scroll"><table><thead><tr><th>模型与平台</th><th>卡数</th><th>TP / PP / EP</th><th>实测</th><th>预测</th><th>有符号偏差</th><th>条件上界</th></tr></thead><tbody id="external"></tbody></table></div>
+<p class="note">吞吐按 tokens/s/GPU 展示。Selene 从含重算的 TFLOP/s 折算，BLOOM 从单次步时折算。<a href="reports/holdout/holdout.md">原始单位与假设</a></p>
+</section>
+<section><h2><span class="no">03</span>显存与容量判定</h2><p class="note">显存峰值取所有已建模阶段和窗口的最大值。误拒是把实测成功的任务排除。</p>
+<div class="scroll"><table><thead><tr><th>数据与策略</th><th>正确拦截</th><th>漏报</th><th>正确放行</th><th>误拒</th><th>漏报率</th></tr></thead><tbody id="oom"></tbody></table></div>
+<p>外部 BLOOM 的两个快照峰值误差中位数为 <strong class="warn">25.4%</strong>，逐段为 20.5%。外部已知 OOM 仅 5 条。<a href="reports/memory_holdout/memory_holdout.md">逐段核对</a></p>
+<details><summary>仍然漏报的三条记录</summary>14113494 的损失计算申请 8 GiB 失败，14311334 的行投影申请 128 MiB 失败，14113511 的原始日志缺失。最后一条也是 23 组中唯一被首选的 OOM。<a href="reports/peaks/summary.md">复查 18 条</a></details></section>
+<section><h2><span class="no">04</span>在已测试的候选中选择</h2><p>历史 23 组 Spearman 中位数从 0.706 增至 <strong>0.943</strong>，首选损失中位数从 8.41% 降至 <strong>0.24%</strong>。21 组首选距实测最快不超过 10%。每个外部负载只有一个测点，无法独立评价排名。</p>
+<div class="line"><a href="reports/audit/validation.md">23 组选择与公开报告</a><a href="reports/indexer/study.md">跨两层的 Indexer</a><a href="reports/moe/report.html">MoE 搜索时间线</a><a href="docs/v02.md">复现步骤</a></div></section>
+<footer>全部预测由 CPU 模拟生成。条件界依赖训练语义和硬件峰值。有限搜索的最优性仅适用于当前候选与代价模型。</footer>
+</main>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id), pct=x=>(x*100).toFixed(1)+'%',fmt=x=>x.toLocaleString('zh-CN',{maximumFractionDigits:1}),median=v=>{let a=v.sort((a,b)=>a-b);return (a[Math.floor((a.length-1)/2)]+a[Math.floor(a.length/2)])/2};
+for(const n of [1,2,4,8,16,32,64])el('mb').add(new Option(n,n));
+function draw(){
+const m=+el('mb').value,k=el('mode').value;
+const rows=Object.entries(data.by_tp).map(([tp,r])=>[tp,m?data.cells[tp][m]:r]).filter(x=>x[1]);
+let max=Math.max(...rows.map(([tp,r])=>Math.max(r.old.ape,r[k].ape)));
+el('bars').innerHTML='<small>并行度</small><small style="text-align:left">误差 / 样本数</small><small>v0.1</small><small>所选情景</small>'+rows.map(([tp,r])=>'<strong>TP'+tp+'</strong><div title="'+r.n+' 个样本"><i style="width:'+r.old.ape/max*100+'%"></i><i style="width:'+r[k].ape/max*100+'%"></i></div><span>'+pct(r.old.ape)+'</span><span class="ok">'+pct(r[k].ape)+'</span>').join('');
+let [tp,z]=rows.find(x=>x[0]=='8')||rows.at(-1);
+el('focus').innerHTML='<div>TP'+tp+'　/　'+(m?'微批量 '+m:'全部微批量')+'　/　'+z.n+' 条</div><b>'+z.old.ratio.toFixed(2)+'× → '+z[k].ratio.toFixed(2)+'×</b><p>预测吞吐与实测吞吐之比的中位数。大于 1 表示高估。选中情景的 P90 误差为 '+pct(z[k].p90)+'。</p>把微批量切换到 1 和 16，可以观察固定通信开销如何影响小批次。每层相同激活的收集与分散从 8 次修正到 10 次。';
+}
+el('mb').onchange=el('mode').onchange=draw;draw();
+function show(s){
+let r=data.holdout.filter(x=>s==='all'||(s==='dense'?x.series!=='bridge':x.series===s));
+el('summary').textContent='吞吐误差中位数 '+pct(median(r.map(x=>x.throughput_ape)))+'　·　步时误差中位数 '+pct(median(r.map(x=>x.step_ape)))+'　·　公开值超过条件界 '+r.filter(x=>x.over_ceiling).length+' / '+r.length;
+el('external').innerHTML=r.map(x=>'<tr><td>'+x.id.replace('selene-','GPT ').replace('bloom-jeanzay','BLOOM 176B').replace('oss120-','GPT-OSS 120B · ').replace('qwen30-','Qwen3 30B · ').replace('qwen235-','Qwen3 235B · ')+(x.gpu=='A100'?' · A100':'')+'</td><td>'+x.gpus+'</td><td>'+[x.strategy.tp,x.strategy.pp,x.strategy.ep].join(' / ')+'</td><td>'+fmt(x.observed)+'</td><td>'+fmt(x.predicted)+'</td><td><span class="pill '+(x.throughput_ape<=(x.series==='bridge'?.15:.1)?'good':'')+'">'+(x.relative_error>0?'+':'')+pct(x.relative_error)+'</span></td><td>'+fmt(x.ceiling)+'</td></tr>').join('');
+document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s));
+}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>show(b.dataset.s));show('all');
+el('oom').innerHTML=[data.oom[0],...data.oom.slice(2),{tp:5,fn:[],tn:4,fp:[]}].map((x,i)=>'<tr><td>'+['历史 H100 · v0.1','历史 H100 · 名义','历史 H100 · 保守','外部 A100 / V100'][i]+'</td><td>'+x.tp+'</td><td>'+x.fn.length+'</td><td>'+x.tn+'</td><td>'+x.fp.length+'</td><td>'+pct(x.fn.length/(x.tp+x.fn.length))+'</td></tr>').join('');
+</script></html>

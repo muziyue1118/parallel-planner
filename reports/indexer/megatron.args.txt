@@ -1,0 +1,9 @@
+# Megatron Core 0.21.0 | Research
+# No native argument fragment. Resolve the following incompatibilities first.
+# Custom model or cross-layer contract required
+# Auxiliary P2P / custom backward or score kernel required
+# Custom scheduler; no stock Megatron flags
+# 需要目标框架之外的流水线调度器。
+# 需要逐层模型适配，检查辅助张量及反向传播路径。
+# 稀疏、索引或滑窗注意力需要模型专用的内核和掩码配方。
+# 存在逐层异构维度或注意力，单组 GPT 参数不能描述。

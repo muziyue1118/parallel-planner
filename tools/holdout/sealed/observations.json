@@ -1,0 +1,19 @@
+{
+  "oss120-GB300": 19200,
+  "oss120-GB200": 16640,
+  "qwen30-GB300": 31744,
+  "qwen30-GB200": 26112,
+  "qwen235-GB300": 6944,
+  "qwen235-GB200": 5680,
+  "selene-1.7B": 137,
+  "selene-3.6B": 138,
+  "selene-7.5B": 142,
+  "selene-18.4B": 135,
+  "selene-39.1B": 138,
+  "selene-76.1B": 140,
+  "selene-145.6B": 148,
+  "selene-310.1B": 155,
+  "selene-529.6B": 163,
+  "selene-1008B": 163,
+  "bloom-jeanzay": 104.7
+}

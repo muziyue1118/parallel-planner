@@ -1,0 +1,17 @@
+name: Fork-join tensor graph
+training: {seq: 128, global_batch: 8}
+hardware: {gpu: H100, gpus: 2}
+model:
+  graph:
+    nodes:
+      - {id: first, params: 65536, fwd_flops: 16777216, activation_bytes: 65536, output_bytes: 65536}
+      - {id: left, params: 65536, fwd_flops: 16777216, activation_bytes: 65536, output_bytes: 65536}
+      - {id: right, params: 65536, fwd_flops: 16777216, activation_bytes: 65536, output_bytes: 65536}
+      - {id: join, params: 0, fwd_flops: 32768, activation_bytes: 65536, output_bytes: 65536}
+    edges:
+      - {src: first, dst: left}
+      - {src: first, dst: right}
+      - {src: left, dst: join}
+      - {src: right, dst: join}
+strategy: {pp: 2, lengths: [1, 3]}
+search: {grid: {pp: [1,2], mbs: [1,2], cross: [direct, relay, offload]}}

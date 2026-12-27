@@ -1,0 +1,869 @@
+{
+  "scope": "Post-disclosure replay. Primary budget includes unchanged reserve. Raw capacity is diagnostic only.",
+  "primary": {
+    "total": 10,
+    "actual_oom": 4,
+    "old": {
+      "missed": 1,
+      "false_rejection": 1,
+      "missed_without_reserve": 1,
+      "false_rejection_without_reserve": 1,
+      "paired": 2,
+      "median_peak_ape": 0.30001222562320234
+    },
+    "plain": {
+      "missed": 1,
+      "false_rejection": 1,
+      "missed_without_reserve": 1,
+      "false_rejection_without_reserve": 1,
+      "paired": 2,
+      "median_peak_ape": 0.30001222562320234
+    },
+    "profile": {
+      "missed": 0,
+      "false_rejection": 1,
+      "missed_without_reserve": 0,
+      "false_rejection_without_reserve": 0,
+      "paired": 2,
+      "median_peak_ape": 0.09514965047668228
+    }
+  },
+  "supplement": {
+    "total": 2,
+    "actual_oom": 1,
+    "old": {
+      "missed": 1,
+      "false_rejection": 1,
+      "missed_without_reserve": 1,
+      "false_rejection_without_reserve": 1,
+      "paired": 0,
+      "median_peak_ape": null
+    },
+    "plain": {
+      "missed": 1,
+      "false_rejection": 1,
+      "missed_without_reserve": 1,
+      "false_rejection_without_reserve": 1,
+      "paired": 0,
+      "median_peak_ape": null
+    },
+    "profile": {
+      "missed": 0,
+      "false_rejection": 1,
+      "missed_without_reserve": 1,
+      "false_rejection_without_reserve": 1,
+      "paired": 0,
+      "median_peak_ape": null
+    }
+  },
+  "rows": [
+    {
+      "id": "qw1_8",
+      "profile_input": {
+        "layout": "native",
+        "qkv_bias": true,
+        "update": "foreach"
+      },
+      "grad_bytes": 4,
+      "plain": {
+        "allocated_gib": 31.166351318359375,
+        "total_gib": 33.96031904220581,
+        "over_raw_capacity": false,
+        "budget_reject": false,
+        "detail": null
+      },
+      "profile": {
+        "allocated_gib": 17.106800079345703,
+        "total_gib": 19.90076780319214,
+        "over_raw_capacity": false,
+        "budget_reject": false,
+        "detail": {
+          "layout": "native",
+          "policy": "nominal",
+          "parameters": 1836828672,
+          "sharded_parameters": 1836828672,
+          "components": {
+            "weights": 3673657344,
+            "master": 0,
+            "grads": 3673657344,
+            "moments": 7347314688,
+            "buckets": 0,
+            "reduce_temporary": 0,
+            "all_tapes": 50331648,
+            "head_cast": 0,
+            "head_tape": 4196352,
+            "logits": 155582464,
+            "ce_forward": 622329856,
+            "ce_backward": 933494784,
+            "head_gather": 0,
+            "prefetch": 0,
+            "optimizer_temporary": 3673657344,
+            "gradient_convert": 0
+          },
+          "first_layer_tape": {
+            "norm": 8388608,
+            "norm_statistics": 4096,
+            "linear_inputs": 4194304,
+            "attention": 8388608,
+            "ffn": 22544384,
+            "logsumexp": 32768
+          },
+          "rows": 512,
+          "loss_rows": 512,
+          "phases": {
+            "embedding": 14696726528,
+            "loss": 15527069696,
+            "loss_backward": 15838234624,
+            "output_projection": 15682652160,
+            "gradient_conversion": 14694629376,
+            "update": 18368286720,
+            "decoder_forward": 14788513792,
+            "decoder_backward": 14811058176,
+            "gradients_ready": 14694629376
+          },
+          "binding": "update",
+          "resident_bytes": 11020972032,
+          "steady_state_bytes": 14694629376,
+          "peak_allocated_bytes": 18368286720,
+          "reserve_bytes": 3000000000,
+          "optimistic_bytes": 21368286720,
+          "conservative_bytes": 21368286720,
+          "generic_peak_bytes": 18097823232.0,
+          "over_allocated_capacity": false,
+          "reserve_only_rejection": false,
+          "policy_only_rejection": false
+        }
+      },
+      "observed_oom": false,
+      "observed_gib": null,
+      "primary": true,
+      "old": {
+        "allocated_gib": 31.166351318359375,
+        "budget_reject": false,
+        "over_raw_capacity": false
+      }
+    },
+    {
+      "id": "qw7",
+      "profile_input": {
+        "layout": "native",
+        "qkv_bias": true,
+        "update": "foreach"
+      },
+      "grad_bytes": 4,
+      "plain": {
+        "allocated_gib": 129.92681884765625,
+        "total_gib": 132.72078657150269,
+        "over_raw_capacity": true,
+        "budget_reject": true,
+        "detail": null
+      },
+      "profile": {
+        "allocated_gib": 71.91043853759766,
+        "total_gib": 74.70440626144409,
+        "over_raw_capacity": false,
+        "budget_reject": true,
+        "detail": {
+          "layout": "native",
+          "policy": "nominal",
+          "parameters": 7721324544,
+          "sharded_parameters": 7721324544,
+          "components": {
+            "weights": 15442649088,
+            "master": 0,
+            "grads": 15442649088,
+            "moments": 30885298176,
+            "buckets": 0,
+            "reduce_temporary": 0,
+            "all_tapes": 134217728,
+            "head_cast": 0,
+            "head_tape": 8390656,
+            "logits": 155582464,
+            "ce_forward": 622329856,
+            "ce_backward": 933494784,
+            "head_gather": 0,
+            "prefetch": 0,
+            "optimizer_temporary": 15442649088,
+            "gradient_convert": 0
+          },
+          "first_layer_tape": {
+            "norm": 16777216,
+            "norm_statistics": 4096,
+            "linear_inputs": 8388608,
+            "attention": 16777216,
+            "ffn": 45088768,
+            "logsumexp": 65536
+          },
+          "rows": 512,
+          "loss_rows": 512,
+          "phases": {
+            "embedding": 61774790656,
+            "loss": 62691117056,
+            "loss_backward": 63002281984,
+            "output_projection": 63469029376,
+            "gradient_conversion": 61770596352,
+            "update": 77213245440,
+            "decoder_forward": 61991915520,
+            "decoder_backward": 62082093056,
+            "gradients_ready": 61770596352
+          },
+          "binding": "update",
+          "resident_bytes": 46327947264,
+          "steady_state_bytes": 61770596352,
+          "peak_allocated_bytes": 77213245440,
+          "reserve_bytes": 3000000000,
+          "optimistic_bytes": 80213245440,
+          "conservative_bytes": 80213245440,
+          "generic_peak_bytes": 65298587136.0,
+          "over_allocated_capacity": false,
+          "reserve_only_rejection": true,
+          "policy_only_rejection": false
+        }
+      },
+      "observed_oom": false,
+      "observed_gib": null,
+      "primary": true,
+      "old": {
+        "allocated_gib": 129.92681884765625,
+        "budget_reject": true,
+        "over_raw_capacity": true
+      }
+    },
+    {
+      "id": "qw14",
+      "profile_input": {
+        "layout": "native",
+        "qkv_bias": true,
+        "update": "foreach"
+      },
+      "grad_bytes": 4,
+      "plain": {
+        "allocated_gib": 238.07225036621094,
+        "total_gib": 240.86621809005737,
+        "over_raw_capacity": true,
+        "budget_reject": true,
+        "detail": null
+      },
+      "profile": {
+        "allocated_gib": 131.94317817687988,
+        "total_gib": 134.73714590072632,
+        "over_raw_capacity": true,
+        "budget_reject": true,
+        "detail": {
+          "layout": "native",
+          "policy": "nominal",
+          "parameters": 14167290880,
+          "sharded_parameters": 14167290880,
+          "components": {
+            "weights": 28334581760,
+            "master": 0,
+            "grads": 28334581760,
+            "moments": 56669163520,
+            "buckets": 0,
+            "reduce_temporary": 0,
+            "all_tapes": 209715200,
+            "head_cast": 0,
+            "head_tape": 10487808,
+            "logits": 155713536,
+            "ce_forward": 622854144,
+            "ce_backward": 934281216,
+            "head_gather": 0,
+            "prefetch": 0,
+            "optimizer_temporary": 28334581760,
+            "gradient_convert": 0
+          },
+          "first_layer_tape": {
+            "norm": 20971520,
+            "norm_statistics": 4096,
+            "linear_inputs": 10485760,
+            "attention": 20971520,
+            "ffn": 56098816,
+            "logsumexp": 81920
+          },
+          "rows": 512,
+          "loss_rows": 512,
+          "phases": {
+            "embedding": 113343569920,
+            "loss": 114337097728,
+            "loss_backward": 114648524800,
+            "output_projection": 115427092480,
+            "gradient_conversion": 113338327040,
+            "update": 141672908800,
+            "decoder_forward": 113656655872,
+            "decoder_backward": 113796902912,
+            "gradients_ready": 113338327040
+          },
+          "binding": "update",
+          "resident_bytes": 85003745280,
+          "steady_state_bytes": 113338327040,
+          "peak_allocated_bytes": 141672908800,
+          "reserve_bytes": 3000000000,
+          "optimistic_bytes": 144672908800,
+          "conservative_bytes": 144672908800,
+          "generic_peak_bytes": 116961418752.0,
+          "over_allocated_capacity": true,
+          "reserve_only_rejection": false,
+          "policy_only_rejection": false
+        }
+      },
+      "observed_oom": true,
+      "observed_gib": null,
+      "primary": true,
+      "old": {
+        "allocated_gib": 238.07225036621094,
+        "budget_reject": true,
+        "over_raw_capacity": true
+      }
+    },
+    {
+      "id": "qw72",
+      "profile_input": {
+        "layout": "native",
+        "qkv_bias": true,
+        "update": "foreach"
+      },
+      "grad_bytes": 4,
+      "plain": {
+        "allocated_gib": 1212.8746337890625,
+        "total_gib": 1215.668601512909,
+        "over_raw_capacity": true,
+        "budget_reject": true,
+        "detail": null
+      },
+      "profile": {
+        "allocated_gib": 673.2337188720703,
+        "total_gib": 676.0276865959167,
+        "over_raw_capacity": true,
+        "budget_reject": true,
+        "detail": {
+          "layout": "native",
+          "policy": "nominal",
+          "parameters": 72287920128,
+          "sharded_parameters": 72287920128,
+          "components": {
+            "weights": 144575840256,
+            "master": 0,
+            "grads": 144575840256,
+            "moments": 289151680512,
+            "buckets": 0,
+            "reduce_temporary": 0,
+            "all_tapes": 671088640,
+            "head_cast": 0,
+            "head_tape": 16779264,
+            "logits": 155713536,
+            "ce_forward": 622854144,
+            "ce_backward": 934281216,
+            "head_gather": 0,
+            "prefetch": 0,
+            "optimizer_temporary": 144575840256,
+            "gradient_convert": 0
+          },
+          "first_layer_tape": {
+            "norm": 33554432,
+            "norm_statistics": 4096,
+            "linear_inputs": 16777216,
+            "attention": 33554432,
+            "ffn": 100663296,
+            "logsumexp": 131072
+          },
+          "rows": 512,
+          "loss_rows": 512,
+          "phases": {
+            "embedding": 578311749632,
+            "loss": 579769796608,
+            "loss_backward": 580081223680,
+            "output_projection": 581794072576,
+            "gradient_conversion": 578303361024,
+            "update": 722879201280,
+            "decoder_forward": 579159134208,
+            "decoder_backward": 579561787392,
+            "gradients_ready": 578303361024
+          },
+          "binding": "update",
+          "resident_bytes": 433727520768,
+          "steady_state_bytes": 578303361024,
+          "peak_allocated_bytes": 722879201280,
+          "reserve_bytes": 3000000000,
+          "optimistic_bytes": 725879201280,
+          "conservative_bytes": 725879201280,
+          "generic_peak_bytes": 582454763008.0,
+          "over_allocated_capacity": true,
+          "reserve_only_rejection": false,
+          "policy_only_rejection": false
+        }
+      },
+      "observed_oom": true,
+      "observed_gib": null,
+      "primary": true,
+      "old": {
+        "allocated_gib": 1212.8746337890625,
+        "budget_reject": true,
+        "over_raw_capacity": true
+      }
+    },
+    {
+      "id": "seis4",
+      "profile_input": {
+        "layout": "autocast",
+        "cold": true,
+        "ddp_bucket_copy": true,
+        "expand_kv": true
+      },
+      "grad_bytes": 4,
+      "plain": {
+        "allocated_gib": 7.8090057373046875,
+        "total_gib": 10.602973461151123,
+        "over_raw_capacity": false,
+        "budget_reject": false,
+        "detail": null
+      },
+      "profile": {
+        "allocated_gib": 15.013921737670898,
+        "total_gib": 17.807889461517334,
+        "over_raw_capacity": false,
+        "budget_reject": false,
+        "detail": {
+          "layout": "autocast",
+          "policy": "nominal",
+          "parameters": 113271552,
+          "sharded_parameters": 56635776,
+          "components": {
+            "weights": 453086208,
+            "master": 0,
+            "grads": 453086208,
+            "moments": 906172416,
+            "buckets": 453086208,
+            "reduce_temporary": 0,
+            "all_tapes": 11356078080,
+            "head_cast": 25165824,
+            "head_tape": 75563008,
+            "logits": 536870912,
+            "ce_forward": 2147483648,
+            "ce_backward": 3221225472,
+            "head_gather": 0,
+            "prefetch": 0,
+            "optimizer_temporary": 0,
+            "gradient_convert": 0
+          },
+          "first_layer_tape": {
+            "norm": 201326592,
+            "norm_statistics": 131072,
+            "linear_inputs": 125829120,
+            "attention": 100663296,
+            "ffn": 268435456,
+            "logsumexp": 786432,
+            "matrix_casts": 12582912
+          },
+          "rows": 16384,
+          "loss_rows": 16384,
+          "phases": {
+            "embedding": 956504064,
+            "loss": 15047333888,
+            "loss_backward": 16121075712,
+            "output_projection": 13461886976,
+            "gradient_conversion": 2265431040,
+            "update": 2265431040,
+            "decoder_forward": 12312582144,
+            "decoder_backward": 12366062592,
+            "gradients_ready": 1359258624
+          },
+          "binding": "loss_backward",
+          "resident_bytes": 906172416,
+          "steady_state_bytes": 2265431040,
+          "peak_allocated_bytes": 16121075712,
+          "reserve_bytes": 3000000000,
+          "optimistic_bytes": 19121075712,
+          "conservative_bytes": 19121075712,
+          "generic_peak_bytes": 10931772928.0,
+          "over_allocated_capacity": false,
+          "reserve_only_rejection": false,
+          "policy_only_rejection": false
+        }
+      },
+      "observed_oom": false,
+      "observed_gib": 14.156103134155273,
+      "primary": true,
+      "old": {
+        "allocated_gib": 7.8090057373046875,
+        "budget_reject": false,
+        "over_raw_capacity": false
+      }
+    },
+    {
+      "id": "seis8",
+      "profile_input": {
+        "layout": "autocast",
+        "cold": true,
+        "ddp_bucket_copy": true,
+        "expand_kv": true
+      },
+      "grad_bytes": 4,
+      "plain": {
+        "allocated_gib": 13.719161987304688,
+        "total_gib": 16.513129711151123,
+        "over_raw_capacity": false,
+        "budget_reject": false,
+        "detail": null
+      },
+      "profile": {
+        "allocated_gib": 28.97296714782715,
+        "total_gib": 31.766934871673584,
+        "over_raw_capacity": true,
+        "budget_reject": true,
+        "detail": {
+          "layout": "autocast",
+          "policy": "nominal",
+          "parameters": 113271552,
+          "sharded_parameters": 56635776,
+          "components": {
+            "weights": 453086208,
+            "master": 0,
+            "grads": 453086208,
+            "moments": 906172416,
+            "buckets": 453086208,
+            "reduce_temporary": 0,
+            "all_tapes": 22510829568,
+            "head_cast": 25165824,
+            "head_tape": 151126016,
+            "logits": 1073741824,
+            "ce_forward": 4294967296,
+            "ce_backward": 6442450944,
+            "head_gather": 0,
+            "prefetch": 0,
+            "optimizer_temporary": 0,
+            "gradient_convert": 0
+          },
+          "first_layer_tape": {
+            "norm": 402653184,
+            "norm_statistics": 262144,
+            "linear_inputs": 251658240,
+            "attention": 201326592,
+            "ffn": 536870912,
+            "logsumexp": 1572864,
+            "matrix_casts": 12582912
+          },
+          "rows": 32768,
+          "loss_rows": 32768,
+          "phases": {
+            "embedding": 1006835712,
+            "loss": 28962002944,
+            "loss_backward": 31109486592,
+            "output_projection": 25765943296,
+            "gradient_conversion": 2265431040,
+            "update": 2265431040,
+            "decoder_forward": 23517665280,
+            "decoder_backward": 23571145728,
+            "gradients_ready": 1359258624
+          },
+          "binding": "loss_backward",
+          "resident_bytes": 906172416,
+          "steady_state_bytes": 2265431040,
+          "peak_allocated_bytes": 31109486592,
+          "reserve_bytes": 3000000000,
+          "optimistic_bytes": 34109486592,
+          "conservative_bytes": 34109486592,
+          "generic_peak_bytes": 17277754880.0,
+          "over_allocated_capacity": true,
+          "reserve_only_rejection": false,
+          "policy_only_rejection": false
+        }
+      },
+      "observed_oom": true,
+      "observed_gib": null,
+      "primary": true,
+      "old": {
+        "allocated_gib": 13.719161987304688,
+        "budget_reject": false,
+        "over_raw_capacity": false
+      }
+    },
+    {
+      "id": "ds-eager",
+      "profile_input": {
+        "layout": "mixed",
+        "update": "foreach",
+        "subgroup_elements": 100000000,
+        "prefetch_elements": 50000000,
+        "reduce_bucket_elements": 500000000,
+        "overlap_buckets": 1
+      },
+      "grad_bytes": 2,
+      "plain": {
+        "allocated_gib": 11.200393676757812,
+        "total_gib": 13.994361400604248,
+        "over_raw_capacity": false,
+        "budget_reject": false,
+        "detail": null
+      },
+      "profile": {
+        "allocated_gib": 11.490292310714722,
+        "total_gib": 14.284260034561157,
+        "over_raw_capacity": false,
+        "budget_reject": false,
+        "detail": {
+          "layout": "mixed",
+          "policy": "nominal",
+          "parameters": 1235814400,
+          "sharded_parameters": 617907200,
+          "components": {
+            "weights": 1235814400,
+            "master": 2471628800,
+            "grads": 1235814400,
+            "moments": 4943257600,
+            "buckets": 1000000000,
+            "reduce_temporary": 981544960,
+            "all_tapes": 33554432,
+            "head_cast": 0,
+            "head_tape": 4196352,
+            "logits": 131334144,
+            "ce_forward": 525336576,
+            "ce_backward": 788004864,
+            "head_gather": 525336576,
+            "prefetch": 100000000,
+            "optimizer_temporary": 525336576,
+            "gradient_convert": 525336576
+          },
+          "first_layer_tape": {
+            "norm": 8388608,
+            "norm_statistics": 4096,
+            "linear_inputs": 4194304,
+            "attention": 5242880,
+            "ffn": 33554432,
+            "attention_scores": 41943040
+          },
+          "rows": 512,
+          "loss_rows": 512,
+          "phases": {
+            "embedding": 11513948928,
+            "loss": 11580936704,
+            "loss_backward": 11843604992,
+            "output_projection": 12337607424,
+            "gradient_conversion": 11674520064,
+            "update": 11937188352,
+            "decoder_forward": 11235040000,
+            "decoder_backward": 11268594432,
+            "gradients_ready": 11411851776,
+            "reduce_scatter": 11868060160
+          },
+          "binding": "output_projection",
+          "resident_bytes": 9650700800,
+          "steady_state_bytes": 10886515200,
+          "peak_allocated_bytes": 12337607424,
+          "reserve_bytes": 3000000000,
+          "optimistic_bytes": 15237607424,
+          "conservative_bytes": 16319152384,
+          "generic_peak_bytes": 13790518784.0,
+          "over_allocated_capacity": false,
+          "reserve_only_rejection": false,
+          "policy_only_rejection": false
+        }
+      },
+      "observed_oom": false,
+      "observed_gib": 13.20271348953247,
+      "primary": true,
+      "old": {
+        "allocated_gib": 11.200393676757812,
+        "budget_reject": false,
+        "over_raw_capacity": false
+      }
+    },
+    {
+      "id": "ds-deepcompile",
+      "profile_input": {
+        "layout": "mixed",
+        "update": "foreach",
+        "subgroup_elements": 100000000,
+        "prefetch_elements": 50000000,
+        "reduce_bucket_elements": 500000000,
+        "overlap_buckets": 3
+      },
+      "grad_bytes": 2,
+      "plain": {
+        "allocated_gib": 11.200393676757812,
+        "total_gib": 13.994361400604248,
+        "over_raw_capacity": false,
+        "budget_reject": false,
+        "detail": null
+      },
+      "profile": {
+        "allocated_gib": 13.352937459945679,
+        "total_gib": 16.146905183792114,
+        "over_raw_capacity": false,
+        "budget_reject": true,
+        "detail": {
+          "layout": "mixed",
+          "policy": "nominal",
+          "parameters": 1235814400,
+          "sharded_parameters": 617907200,
+          "components": {
+            "weights": 1235814400,
+            "master": 2471628800,
+            "grads": 1235814400,
+            "moments": 4943257600,
+            "buckets": 3000000000,
+            "reduce_temporary": 981544960,
+            "all_tapes": 33554432,
+            "head_cast": 0,
+            "head_tape": 4196352,
+            "logits": 131334144,
+            "ce_forward": 525336576,
+            "ce_backward": 788004864,
+            "head_gather": 525336576,
+            "prefetch": 100000000,
+            "optimizer_temporary": 525336576,
+            "gradient_convert": 525336576
+          },
+          "first_layer_tape": {
+            "norm": 8388608,
+            "norm_statistics": 4096,
+            "linear_inputs": 4194304,
+            "attention": 5242880,
+            "ffn": 33554432,
+            "attention_scores": 41943040
+          },
+          "rows": 512,
+          "loss_rows": 512,
+          "phases": {
+            "embedding": 13513948928,
+            "loss": 13580936704,
+            "loss_backward": 13843604992,
+            "output_projection": 14337607424,
+            "gradient_conversion": 13674520064,
+            "update": 13937188352,
+            "decoder_forward": 13235040000,
+            "decoder_backward": 13268594432,
+            "gradients_ready": 13411851776,
+            "reduce_scatter": 13868060160
+          },
+          "binding": "output_projection",
+          "resident_bytes": 11650700800,
+          "steady_state_bytes": 12886515200,
+          "peak_allocated_bytes": 14337607424,
+          "reserve_bytes": 3000000000,
+          "optimistic_bytes": 17237607424,
+          "conservative_bytes": 18319152384,
+          "generic_peak_bytes": 13790518784.0,
+          "over_allocated_capacity": false,
+          "reserve_only_rejection": true,
+          "policy_only_rejection": false
+        }
+      },
+      "observed_oom": true,
+      "observed_gib": null,
+      "primary": false,
+      "old": {
+        "allocated_gib": 11.200393676757812,
+        "budget_reject": false,
+        "over_raw_capacity": false
+      }
+    },
+    {
+      "id": "mxmi300x",
+      "profile_input": null,
+      "grad_bytes": 4,
+      "plain": {
+        "allocated_gib": 69.34147644042969,
+        "total_gib": 72.13544416427612,
+        "over_raw_capacity": false,
+        "budget_reject": false,
+        "detail": null
+      },
+      "profile": {
+        "allocated_gib": 69.34147644042969,
+        "total_gib": 72.13544416427612,
+        "over_raw_capacity": false,
+        "budget_reject": false,
+        "detail": null
+      },
+      "observed_oom": false,
+      "observed_gib": null,
+      "primary": true,
+      "old": {
+        "allocated_gib": 72.8929214477539,
+        "budget_reject": false,
+        "over_raw_capacity": false
+      }
+    },
+    {
+      "id": "mxmi350-class",
+      "profile_input": null,
+      "grad_bytes": 4,
+      "plain": {
+        "allocated_gib": 69.34147644042969,
+        "total_gib": 72.13544416427612,
+        "over_raw_capacity": false,
+        "budget_reject": false,
+        "detail": null
+      },
+      "profile": {
+        "allocated_gib": 69.34147644042969,
+        "total_gib": 72.13544416427612,
+        "over_raw_capacity": false,
+        "budget_reject": false,
+        "detail": null
+      },
+      "observed_oom": false,
+      "observed_gib": null,
+      "primary": true,
+      "old": {
+        "allocated_gib": 72.8929214477539,
+        "budget_reject": false,
+        "over_raw_capacity": false
+      }
+    },
+    {
+      "id": "bridge-direct",
+      "profile_input": null,
+      "grad_bytes": 4,
+      "plain": {
+        "allocated_gib": 373.440699787212,
+        "total_gib": 376.23466751105843,
+        "over_raw_capacity": true,
+        "budget_reject": true,
+        "detail": null
+      },
+      "profile": {
+        "allocated_gib": 373.440699787212,
+        "total_gib": 376.23466751105843,
+        "over_raw_capacity": true,
+        "budget_reject": true,
+        "detail": null
+      },
+      "observed_oom": true,
+      "observed_gib": null,
+      "primary": true,
+      "old": {
+        "allocated_gib": 373.440699787212,
+        "budget_reject": true,
+        "over_raw_capacity": true
+      }
+    },
+    {
+      "id": "bridge-environment",
+      "profile_input": null,
+      "grad_bytes": 4,
+      "plain": {
+        "allocated_gib": 373.440699787212,
+        "total_gib": 376.23466751105843,
+        "over_raw_capacity": true,
+        "budget_reject": true,
+        "detail": null
+      },
+      "profile": {
+        "allocated_gib": 373.440699787212,
+        "total_gib": 376.23466751105843,
+        "over_raw_capacity": true,
+        "budget_reject": true,
+        "detail": null
+      },
+      "observed_oom": false,
+      "observed_gib": null,
+      "primary": false,
+      "old": {
+        "allocated_gib": 373.440699787212,
+        "budget_reject": true,
+        "over_raw_capacity": true
+      }
+    }
+  ]
+}

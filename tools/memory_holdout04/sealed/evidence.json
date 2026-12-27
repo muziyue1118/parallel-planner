@@ -1,0 +1,18 @@
+{
+  "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/benchmarks-cuda.json": "3744a1c3680cb5949ca887279ae3eed8aec105c717974cb179f9939fc885130d",
+  "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/benchmarks.json": "0112cd98a4e083d1d85c2a9f79bea315be7ae49fb5e15e1d35cfafb9771340d2",
+  "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/scaling-5090x8.json": "5288cf5bf7d18191463b0592619f1647eae8a787474fba72202c2ba30dcfe8b0",
+  "https://raw.githubusercontent.com/daoyuanli2816/can-i-finetune-this/5f697fb3db26a0aef74239b35b67d36ba356942d/benchmarks/multigpu-0.5.0/a100/a100__qwen25-14b_full_s1024_b1_adamw_oomprobe.json": "b0acf18fc6be221b995e1affd3215274e36978ed6bcf20aeae9454c5175e3710",
+  "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct/raw/main/config.json": "0f2085dbbe2ee251bd6a6a0797d84a6ce34436044d629aa3cba793b43d311a9e",
+  "https://raw.githubusercontent.com/daoyuanli2816/can-i-finetune-this/5f697fb3db26a0aef74239b35b67d36ba356942d/benchmarks/multigpu-0.5.0/a100/a100__qwen25-3b_full_s1024_b1_adamw_fused.json": "bbdd11933bbfc01348a209e3f5601b7298ff4609266d475e1a02b2a76aa58b26",
+  "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/raw/main/config.json": "eed00b17e22553979d090fa492e587e92885e328914c8e0b0b78f0a0d3576b3b",
+  "https://raw.githubusercontent.com/daoyuanli2816/can-i-finetune-this/5f697fb3db26a0aef74239b35b67d36ba356942d/benchmarks/multigpu-0.5.0/a100/a100__qwen25-7b_full_s1024_b1_adamw_fused.json": "c2d31963455e15ba64533a7c370e0a7d9c1d5329e86df2f9dcfbf277a829344b",
+  "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/raw/main/config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+  "https://raw.githubusercontent.com/daoyuanli2816/can-i-finetune-this/5f697fb3db26a0aef74239b35b67d36ba356942d/benchmarks/multigpu-0.5.0/l4/l4__qwen25-0.5b_full_s1024_b1_adamw_fused.json": "1d831d1ab0bdbd71898a73cb9b6867a751ec42e3692ee49b13be2be0778fc9be",
+  "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/raw/main/config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+  "https://raw.githubusercontent.com/daoyuanli2816/can-i-finetune-this/5f697fb3db26a0aef74239b35b67d36ba356942d/benchmarks/multigpu-0.5.0/l4/l4__qwen25-1.5b_full_s1024_b1_adamw_fused.json": "a2ec2899e0f3d5e7c3945e93306b37e94327209d6d2ad43b187a13afdb59b997",
+  "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/raw/main/config.json": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+  "https://raw.githubusercontent.com/daoyuanli2816/can-i-finetune-this/5f697fb3db26a0aef74239b35b67d36ba356942d/benchmarks/multigpu-0.5.0/l4/l4__qwen25-7b_full_s512_b1_adamw_oomprobe.json": "2ebbf9a4aa4553959056cc1a816223569605679f17e35bfb4174773a4c2ba2f9",
+  "https://raw.githubusercontent.com/daoyuanli2816/can-i-finetune-this/5f697fb3db26a0aef74239b35b67d36ba356942d/benchmarks/v0.6.0-blackwell/moe/a100__olmoe-1b-7b_full_s1024.json": "d9a02ca33647af94a5b6052eae26bfaef26348c21558ae46b25b317951423a80",
+  "https://huggingface.co/allenai/OLMoE-1B-7B-0125-Instruct/raw/main/config.json": "272998dd7ba4846dcc682f0b5a46144f4bcd9dde8e94d2f17bd8e5cf2f23d6ce"
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "bio300-fp8_mx-ep8",
+    "series": "bio300",
+    "prefetch_s": 0.7005845475142609,
+    "on_demand_s": 0.7005845475142609,
+    "observed_s": 1.29,
+    "on_demand_feasible": true,
+    "on_demand_tps": 23386.185233648037,
+    "on_demand_ape": 0.817532076913658
+  },
+  {
+    "id": "bio300-fp8_mx-ep4",
+    "series": "bio300",
+    "prefetch_s": 0.7109723158169754,
+    "on_demand_s": 0.7478516854779076,
+    "observed_s": 1.213,
+    "on_demand_feasible": true,
+    "on_demand_tps": 21908.087282747725,
+    "on_demand_ape": 0.602991679428384
+  },
+  {
+    "id": "bio300-fp8_mx-ep2",
+    "series": "bio300",
+    "prefetch_s": 0.7455363745187009,
+    "on_demand_s": 0.8456093564043602,
+    "observed_s": 1.19,
+    "on_demand_feasible": true,
+    "on_demand_tps": 19375.37691123343,
+    "on_demand_ape": 0.3906105584750901
+  },
+  {
+    "id": "bio300-fp8_mx-ep1",
+    "series": "bio300",
+    "prefetch_s": 0.7032277045969998,
+    "on_demand_s": 0.9385861084091902,
+    "observed_s": 1.25,
+    "on_demand_feasible": true,
+    "on_demand_tps": 17456.043567243123,
+    "on_demand_ape": 0.31912971867627316
+  },
+  {
+    "id": "bio300-bf16-ep8",
+    "series": "bio300",
+    "prefetch_s": 1.0885820184430763,
+    "on_demand_s": 1.0885820184430763,
+    "observed_s": 2.197,
+    "on_demand_feasible": true,
+    "on_demand_tps": 15050.772217818647,
+    "on_demand_ape": 0.9890012181602545
+  },
+  {
+    "id": "bio300-bf16-ep4",
+    "series": "bio300",
+    "prefetch_s": 1.0935423114912899,
+    "on_demand_s": 1.1304216811522207,
+    "observed_s": 2.007,
+    "on_demand_feasible": true,
+    "on_demand_tps": 14493.706439972073,
+    "on_demand_ape": 0.7561742929809854
+  },
+  {
+    "id": "bio300-bf16-ep2",
+    "series": "bio300",
+    "prefetch_s": 1.1197438051754367,
+    "on_demand_s": 1.2198341505997348,
+    "observed_s": 2.013,
+    "on_demand_feasible": true,
+    "on_demand_tps": 13431.334080903343,
+    "on_demand_ape": 0.6280404946549507
+  },
+  {
+    "id": "bio300-bf16-ep1",
+    "series": "bio300",
+    "prefetch_s": 1.061400500074021,
+    "on_demand_s": 1.2970804232235256,
+    "observed_s": 2.043,
+    "on_demand_feasible": true,
+    "on_demand_tps": 12631.44497955047,
+    "on_demand_ape": 0.5569388610317354
+  },
+  {
+    "id": "bio200-fp8_mx-ep8",
+    "series": "bio200",
+    "prefetch_s": 0.23432849810628878,
+    "on_demand_s": 0.23432849810628878,
+    "observed_s": 0.462,
+    "on_demand_feasible": true,
+    "on_demand_tps": 17479.734787281828,
+    "on_demand_ape": 0.9314624074344562
+  },
+  {
+    "id": "bio200-fp8_mx-ep4",
+    "series": "bio200",
+    "prefetch_s": 0.2360184253170309,
+    "on_demand_s": 0.2684605664122857,
+    "observed_s": 0.476,
+    "on_demand_feasible": true,
+    "on_demand_tps": 15257.361834324702,
+    "on_demand_ape": 0.7431008607705589
+  },
+  {
+    "id": "bio200-fp8_mx-ep2",
+    "series": "bio200",
+    "prefetch_s": 0.29122609498624025,
+    "on_demand_s": 0.3890201975668366,
+    "observed_s": 0.505,
+    "on_demand_feasible": true,
+    "on_demand_tps": 10529.016296888483,
+    "on_demand_ape": 0.2746993095506638
+  },
+  {
+    "id": "bio200-fp8_mx-ep1",
+    "series": "bio200",
+    "prefetch_s": 0.4382611288534233,
+    "on_demand_s": 0.5192854840915093,
+    "observed_s": 0.634,
+    "on_demand_feasible": true,
+    "on_demand_tps": 7887.7614057823275,
+    "on_demand_ape": 0.19874793400947222
+  },
+  {
+    "id": "bio200-bf16-ep8",
+    "series": "bio200",
+    "prefetch_s": 0.35053511718882874,
+    "on_demand_s": 0.35053511718882874,
+    "observed_s": 0.676,
+    "on_demand_feasible": true,
+    "on_demand_tps": 11684.991885687556,
+    "on_demand_ape": 0.893839851813218
+  },
+  {
+    "id": "bio200-bf16-ep4",
+    "series": "bio200",
+    "prefetch_s": 0.34577667107384674,
+    "on_demand_s": 0.3803657108355121,
+    "observed_s": 0.69,
+    "on_demand_feasible": true,
+    "on_demand_tps": 10768.583716452036,
+    "on_demand_ape": 0.7819930028879756
+  },
+  {
+    "id": "bio200-bf16-ep2",
+    "series": "bio200",
+    "prefetch_s": 0.40468107144508614,
+    "on_demand_s": 0.49245940652057907,
+    "observed_s": 0.751,
+    "on_demand_feasible": true,
+    "on_demand_tps": 8317.436819696193,
+    "on_demand_ape": 0.4967494726824173
+  },
+  {
+    "id": "bio200-bf16-ep1",
+    "series": "bio200",
+    "prefetch_s": 0.4454560711075032,
+    "on_demand_s": 0.5957857802149368,
+    "observed_s": 0.938,
+    "on_demand_feasible": true,
+    "on_demand_tps": 6874.954280584407,
+    "on_demand_ape": 0.5459757770596823
+  }
+]

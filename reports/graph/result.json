@@ -1,0 +1,1283 @@
+{
+  "result": {
+    "time": 0.00016259859425420486,
+    "peak_bytes": 3003538944.0,
+    "stage_peaks": [
+      3003538944.0
+    ],
+    "host_peaks": [
+      0.0
+    ],
+    "serial_time": 0.00016699317938013078,
+    "zero_time": 0.00015324555271346412,
+    "fixed_order_exposure": {
+      "dp": 8.970903703703711e-06
+    },
+    "fixed_layout_floors": {
+      "scheduled_path": 0.00015782809493568634,
+      "compute_lane": 0.00015324555271346412,
+      "nvlink_lane": 1.3747626666666664e-05,
+      "nic_lane": 0.0,
+      "pcie_lane": 0.0
+    },
+    "link_occupancy_seconds": {
+      "dp": 1.3747626666666664e-05
+    },
+    "traffic": {
+      "dp": 589824.0
+    },
+    "compute_busy": [
+      0.00015362769055050115
+    ],
+    "peak_at": [
+      2.5345295601497756e-05
+    ],
+    "contention_time": [
+      3.821378370370586e-07
+    ],
+    "checks": {
+      "dependencies": true,
+      "exclusive_lanes": true,
+      "tasks": 55
+    },
+    "memory_series": [
+      [
+        [
+          0.0,
+          3002621440.0
+        ],
+        [
+          3.695422596686474e-06,
+          3002621440.0
+        ],
+        [
+          7.764375880432916e-06,
+          3002883584.0
+        ],
+        [
+          1.1086267790059421e-05,
+          3002883584.0
+        ],
+        [
+          1.5528751760865833e-05,
+          3003145728.0
+        ],
+        [
+          1.8477112983432373e-05,
+          3003145728.0
+        ],
+        [
+          2.5345295601497756e-05,
+          3003538944.0
+        ],
+        [
+          2.586795817680532e-05,
+          3003538944.0
+        ],
+        [
+          2.9563380773491793e-05,
+          3003276800.0
+        ],
+        [
+          3.325880337017826e-05,
+          3003276800.0
+        ],
+        [
+          3.6954225966864746e-05,
+          3003276800.0
+        ],
+        [
+          4.0649648563551216e-05,
+          3003145728.0
+        ],
+        [
+          4.4345071160237685e-05,
+          3003145728.0
+        ],
+        [
+          4.804049375692416e-05,
+          3003145728.0
+        ],
+        [
+          5.173591635361064e-05,
+          3003145728.0
+        ],
+        [
+          5.5431338950297115e-05,
+          3002883584.0
+        ],
+        [
+          5.9126761546983585e-05,
+          3002883584.0
+        ],
+        [
+          6.282218414367006e-05,
+          3002752512.0
+        ],
+        [
+          6.651760674035652e-05,
+          3002752512.0
+        ],
+        [
+          7.021302933704301e-05,
+          3002490368.0
+        ],
+        [
+          7.603588680449326e-05,
+          3002621440.0
+        ],
+        [
+          7.760387453041596e-05,
+          3002621440.0
+        ],
+        [
+          8.380026268492617e-05,
+          3002883584.0
+        ],
+        [
+          8.49947197237889e-05,
+          3002883584.0
+        ],
+        [
+          9.156463856535908e-05,
+          3003145728.0
+        ],
+        [
+          9.238556491716184e-05,
+          3003145728.0
+        ],
+        [
+          9.9329014445792e-05,
+          3003276800.0
+        ],
+        [
+          0.000101381182405991,
+          3003538944.0
+        ],
+        [
+          0.00010347183270722128,
+          3003538944.0
+        ],
+        [
+          0.00010716725530390776,
+          3003276800.0
+        ],
+        [
+          0.00011086267790059423,
+          3003276800.0
+        ],
+        [
+          0.0001145581004972807,
+          3003145728.0
+        ],
+        [
+          0.00011825352309396717,
+          3003145728.0
+        ],
+        [
+          0.00012194894569065364,
+          3003145728.0
+        ],
+        [
+          0.0001256443682873401,
+          3003145728.0
+        ],
+        [
+          0.00012933979088402658,
+          3003145728.0
+        ],
+        [
+          0.00013303521348071305,
+          3002883584.0
+        ],
+        [
+          0.00013673063607739955,
+          3002883584.0
+        ],
+        [
+          0.00014042605867408602,
+          3002752512.0
+        ],
+        [
+          0.00014412148127077249,
+          3002752512.0
+        ],
+        [
+          0.00014781690386745898,
+          3002490368.0
+        ],
+        [
+          0.00015151232646414545,
+          3002490368.0
+        ],
+        [
+          0.00015520774906083192,
+          3002359296.0
+        ],
+        [
+          0.0001589031716575184,
+          3002359296.0
+        ]
+      ]
+    ],
+    "memory_at_peak": [
+      {
+        "persistent": 3002359296.0,
+        "activation": 524288.0,
+        "cross gradient": 262144.0,
+        "cross tensor": 393216.0
+      }
+    ],
+    "host_issue_seconds_sum": 0.0,
+    "admission_bytes": 3003538944.0,
+    "feasible": true,
+    "state_bytes": [
+      3002359296.0
+    ],
+    "exposed_time": 9.35304154074074e-06,
+    "overlap_saved": 4.394585125925914e-06,
+    "strategy": {
+      "tp": 1,
+      "pp": 1,
+      "cp": 1,
+      "ep": 1,
+      "etp": 1,
+      "vp": 1,
+      "mbs": 2,
+      "zero": 1,
+      "schedule": "1f1b",
+      "recompute": "none",
+      "cross": "direct",
+      "cp_algo": "ring",
+      "overlap": true,
+      "lengths": [
+        4
+      ],
+      "offload": false,
+      "sp": true,
+      "bucket_mb": 128,
+      "collective": "ring",
+      "placement": "compact",
+      "dp": 2,
+      "edp": 2,
+      "microbatches": 2,
+      "level": "Adapter",
+      "requirements": [
+        "Custom model or cross-layer contract required",
+        "需要逐层模型适配，检查辅助张量及反向传播路径。",
+        "裁剪输入或输出层的模型需要独立的 model provider。"
+      ]
+    },
+    "time_ms": 0.16259859425420486,
+    "tokens_per_second": 6297717.423061417,
+    "tps_gpu": 3148858.7115307087,
+    "mfu": 0.0037583045549345125,
+    "bound": {
+      "seconds": 0.0,
+      "ceiling": null,
+      "terms": {
+        "compute": 0.0,
+        "memory": 0.0,
+        "network": 0.0,
+        "dependency": 0.0
+      },
+      "tokens": 1024,
+      "peak_flops": 1978000000000000.0,
+      "required_flops": 0,
+      "model_flops": 1208745984,
+      "params": 196608,
+      "layer_required": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_sample_flops": [
+        50331648,
+        50331648,
+        50331648,
+        98304
+      ],
+      "binding": null,
+      "lp": null,
+      "additional_assumptions": {},
+      "conditions": [
+        "Fixed conventional dense products, causal attention and training gradients; FMA=2.",
+        "All useful matrix work executes on the declared accelerators at no more than the specified dense peak.",
+        "No algebraic replacement, altered sparsity, skipped gradients or convergence assumptions.",
+        "Zero resource terms mean no universal positive certificate. Additional facts are conditional inputs."
+      ],
+      "omitted_custom": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "host_upper_bytes": 0.0,
+    "peak_gb": 3.003538944,
+    "physical_utilization": null,
+    "rejection": "",
+    "bound_violation": false,
+    "config": {
+      "name": "Fork-join tensor graph",
+      "training": {
+        "precision": "bf16",
+        "valid_fraction": 1.0,
+        "skew": 1.0,
+        "optimizer": "adamw",
+        "framework": "generic",
+        "seq": 128,
+        "global_batch": 8,
+        "attention_kernel": "flash",
+        "grad_bytes": 4
+      },
+      "hardware": {
+        "gpus": 2,
+        "per_node": 8,
+        "nic_gbps": 50,
+        "pcie_gbps": 64,
+        "intra_us": 2.0,
+        "inter_us": 6.0,
+        "oversubscription": 1,
+        "cpu_gbps": 300,
+        "cpu_gb": 1024,
+        "numa_nodes": 2,
+        "reserve_gb": 3,
+        "efficiency": 0.62,
+        "bw_efficiency": 0.75,
+        "mode": "calibrated",
+        "hbm_gb": 80,
+        "hbm_tbps": 3.35,
+        "bf16_tflops": 989,
+        "fp8_tflops": 1979,
+        "nvlink_gbps": 450,
+        "gpu": "H100",
+        "nics": 8,
+        "nvlink_domain_size": 8,
+        "sms": 132,
+        "launch_us": 2.0,
+        "host_forward_us": 0.0,
+        "host_backward_us": 0.0,
+        "collective_check_us": 0.0,
+        "dp_check_us": 0.0,
+        "issue_mode": "pipelined"
+      },
+      "model": {
+        "name": "model",
+        "experts": 1,
+        "topk": 1,
+        "shared_experts": 0,
+        "moe_start": 0,
+        "tied": false,
+        "mtp": 0,
+        "window": 0,
+        "index_k": 0,
+        "explicit_graph": true,
+        "ffn_kind": "swiglu",
+        "hidden": 1,
+        "heads": 1,
+        "include_embeddings": false,
+        "include_head": false,
+        "vocab": 1,
+        "ffn": 4,
+        "kv_heads": 1,
+        "attention": "mha",
+        "head_dim": 1,
+        "value_dim": 1,
+        "moe_ffn": 4,
+        "q_rank": 0,
+        "kv_rank": 0,
+        "rope_dim": 0,
+        "layers": [
+          {
+            "name": "model",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": false,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": true,
+            "ffn_kind": "swiglu",
+            "hidden": 1,
+            "heads": 1,
+            "include_embeddings": false,
+            "include_head": false,
+            "vocab": 1,
+            "ffn": 4,
+            "kv_heads": 1,
+            "attention": "mha",
+            "head_dim": 1,
+            "value_dim": 1,
+            "moe_ffn": 4,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "type": "custom",
+            "id": "first",
+            "params": 65536,
+            "fwd_flops": 16777216,
+            "activation_bytes": 65536,
+            "output_bytes": 65536,
+            "index": 0
+          },
+          {
+            "name": "model",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": false,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": true,
+            "ffn_kind": "swiglu",
+            "hidden": 1,
+            "heads": 1,
+            "include_embeddings": false,
+            "include_head": false,
+            "vocab": 1,
+            "ffn": 4,
+            "kv_heads": 1,
+            "attention": "mha",
+            "head_dim": 1,
+            "value_dim": 1,
+            "moe_ffn": 4,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "type": "custom",
+            "id": "left",
+            "params": 65536,
+            "fwd_flops": 16777216,
+            "activation_bytes": 65536,
+            "output_bytes": 65536,
+            "index": 1
+          },
+          {
+            "name": "model",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": false,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": true,
+            "ffn_kind": "swiglu",
+            "hidden": 1,
+            "heads": 1,
+            "include_embeddings": false,
+            "include_head": false,
+            "vocab": 1,
+            "ffn": 4,
+            "kv_heads": 1,
+            "attention": "mha",
+            "head_dim": 1,
+            "value_dim": 1,
+            "moe_ffn": 4,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "type": "custom",
+            "id": "right",
+            "params": 65536,
+            "fwd_flops": 16777216,
+            "activation_bytes": 65536,
+            "output_bytes": 65536,
+            "index": 2
+          },
+          {
+            "name": "model",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": false,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": true,
+            "ffn_kind": "swiglu",
+            "hidden": 1,
+            "heads": 1,
+            "include_embeddings": false,
+            "include_head": false,
+            "vocab": 1,
+            "ffn": 4,
+            "kv_heads": 1,
+            "attention": "mha",
+            "head_dim": 1,
+            "value_dim": 1,
+            "moe_ffn": 4,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "type": "custom",
+            "id": "join",
+            "params": 0,
+            "fwd_flops": 32768,
+            "activation_bytes": 65536,
+            "output_bytes": 65536,
+            "index": 3
+          }
+        ]
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 1,
+        "mbs": 2,
+        "zero": 1,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cross": "direct",
+        "cp_algo": "ring",
+        "overlap": true,
+        "lengths": [
+          4
+        ],
+        "offload": false,
+        "sp": true,
+        "bucket_mb": 128,
+        "collective": "ring",
+        "placement": "compact",
+        "dp": 2,
+        "edp": 2,
+        "microbatches": 2,
+        "level": "Adapter",
+        "requirements": [
+          "Custom model or cross-layer contract required",
+          "需要逐层模型适配，检查辅助张量及反向传播路径。",
+          "裁剪输入或输出层的模型需要独立的 model provider。"
+        ]
+      },
+      "search": {
+        "grid": {
+          "pp": [
+            1,
+            2
+          ],
+          "mbs": [
+            1,
+            2
+          ],
+          "cross": [
+            "direct",
+            "relay",
+            "offload"
+          ]
+        }
+      },
+      "cross_layer_dependencies": [
+        {
+          "src": 0,
+          "dst": 1,
+          "kind": "custom",
+          "grad": true,
+          "group": "edge0",
+          "source_group": "0:custom:1:1:65536:0",
+          "aggregation": "identity",
+          "k": 0,
+          "heads": 1,
+          "bytes_per_element": 1,
+          "elements": 65536,
+          "weight": 1.0,
+          "allowed_implementations": [],
+          "operator": ""
+        },
+        {
+          "src": 0,
+          "dst": 2,
+          "kind": "custom",
+          "grad": true,
+          "group": "edge1",
+          "source_group": "0:custom:1:1:65536:0",
+          "aggregation": "identity",
+          "k": 0,
+          "heads": 1,
+          "bytes_per_element": 1,
+          "elements": 65536,
+          "weight": 1.0,
+          "allowed_implementations": [],
+          "operator": ""
+        },
+        {
+          "src": 1,
+          "dst": 3,
+          "kind": "custom",
+          "grad": true,
+          "group": "edge2",
+          "source_group": "1:custom:1:1:65536:0",
+          "aggregation": "identity",
+          "k": 0,
+          "heads": 1,
+          "bytes_per_element": 1,
+          "elements": 65536,
+          "weight": 1.0,
+          "allowed_implementations": [],
+          "operator": ""
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "kind": "custom",
+          "grad": true,
+          "group": "edge3",
+          "source_group": "2:custom:1:1:65536:0",
+          "aggregation": "identity",
+          "k": 0,
+          "heads": 1,
+          "bytes_per_element": 1,
+          "elements": 65536,
+          "weight": 1.0,
+          "allowed_implementations": [],
+          "operator": ""
+        }
+      ]
+    },
+    "calibration": [
+      "ScalePlan GEMM bf16"
+    ],
+    "operator_costs": [
+      {
+        "layer": 0,
+        "operators": [],
+        "forward_wire": 0.0,
+        "backward_wire": 0.0
+      },
+      {
+        "layer": 1,
+        "operators": [],
+        "forward_wire": 0.0,
+        "backward_wire": 0.0
+      },
+      {
+        "layer": 2,
+        "operators": [],
+        "forward_wire": 0.0,
+        "backward_wire": 0.0
+      },
+      {
+        "layer": 3,
+        "operators": [],
+        "forward_wire": 0.0,
+        "backward_wire": 0.0
+      }
+    ],
+    "edges": [
+      {
+        "src": 0,
+        "dst": 1,
+        "kind": "custom",
+        "grad": true,
+        "group": "edge0",
+        "source_group": "0:custom:1:1:65536:0",
+        "aggregation": "identity",
+        "k": 0,
+        "heads": 1,
+        "bytes_per_element": 1,
+        "elements": 65536,
+        "weight": 1.0,
+        "allowed_implementations": [],
+        "operator": "",
+        "bytes": 131072.0,
+        "recompute": 5.25755223880597e-08,
+        "inputs": 1024.0,
+        "combine": 0.0,
+        "cp_extra": 0.0,
+        "stream_bytes": 131072.0,
+        "index_bytes": 131072.0
+      },
+      {
+        "src": 0,
+        "dst": 2,
+        "kind": "custom",
+        "grad": true,
+        "group": "edge1",
+        "source_group": "0:custom:1:1:65536:0",
+        "aggregation": "identity",
+        "k": 0,
+        "heads": 1,
+        "bytes_per_element": 1,
+        "elements": 65536,
+        "weight": 1.0,
+        "allowed_implementations": [],
+        "operator": "",
+        "bytes": 131072.0,
+        "recompute": 5.25755223880597e-08,
+        "inputs": 1024.0,
+        "combine": 0.0,
+        "cp_extra": 0.0,
+        "stream_bytes": 131072.0,
+        "index_bytes": 131072.0
+      },
+      {
+        "src": 1,
+        "dst": 3,
+        "kind": "custom",
+        "grad": true,
+        "group": "edge2",
+        "source_group": "1:custom:1:1:65536:0",
+        "aggregation": "identity",
+        "k": 0,
+        "heads": 1,
+        "bytes_per_element": 1,
+        "elements": 65536,
+        "weight": 1.0,
+        "allowed_implementations": [],
+        "operator": "",
+        "bytes": 131072.0,
+        "recompute": 5.25755223880597e-08,
+        "inputs": 1024.0,
+        "combine": 0.0,
+        "cp_extra": 0.0,
+        "stream_bytes": 131072.0,
+        "index_bytes": 131072.0
+      },
+      {
+        "src": 2,
+        "dst": 3,
+        "kind": "custom",
+        "grad": true,
+        "group": "edge3",
+        "source_group": "2:custom:1:1:65536:0",
+        "aggregation": "identity",
+        "k": 0,
+        "heads": 1,
+        "bytes_per_element": 1,
+        "elements": 65536,
+        "weight": 1.0,
+        "allowed_implementations": [],
+        "operator": "",
+        "bytes": 131072.0,
+        "recompute": 5.25755223880597e-08,
+        "inputs": 1024.0,
+        "combine": 0.0,
+        "cp_extra": 0.0,
+        "stream_bytes": 131072.0,
+        "index_bytes": 131072.0
+      }
+    ],
+    "hidden_fraction": 0.319661366465624,
+    "stage_idle": [
+      0.05517208647990335
+    ],
+    "evidence": "simulation"
+  },
+  "search": {
+    "key": "350784e413e965da8974736a43ad566f260e0099479c613b7c22f150e201b307",
+    "cursor": 12,
+    "top": [
+      {
+        "time": 0.00016259859425420486,
+        "tokens_per_second": 6297717.423061417,
+        "tps_gpu": 3148858.7115307087,
+        "mfu": 0.0037583045549345125,
+        "peak_gb": 3.003538944,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 2,
+          "edp": 2,
+          "microbatches": 2,
+          "level": "Adapter",
+          "requirements": [
+            "Custom model or cross-layer contract required",
+            "需要逐层模型适配，检查辅助张量及反向传播路径。",
+            "裁剪输入或输出层的模型需要独立的 model provider。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.00016259859425420486,
+        "tokens_per_second": 6297717.423061417,
+        "tps_gpu": 3148858.7115307087,
+        "mfu": 0.0037583045549345125,
+        "peak_gb": 3.003538944,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "relay",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 2,
+          "edp": 2,
+          "microbatches": 2,
+          "level": "Adapter",
+          "requirements": [
+            "Custom model or cross-layer contract required",
+            "需要逐层模型适配，检查辅助张量及反向传播路径。",
+            "裁剪输入或输出层的模型需要独立的 model provider。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.00019557526609500085,
+        "tokens_per_second": 5235835.90320972,
+        "tps_gpu": 2617917.95160486,
+        "mfu": 0.003124602868313046,
+        "peak_gb": 3.003670016,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "offload",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 2,
+          "edp": 2,
+          "microbatches": 2,
+          "level": "Custom Runtime",
+          "requirements": [
+            "Custom model or cross-layer contract required",
+            "Auxiliary P2P / custom backward or score kernel required",
+            "需要逐层模型适配，检查辅助张量及反向传播路径。",
+            "裁剪输入或输出层的模型需要独立的 model provider。"
+          ]
+        },
+        "feasible": true
+      }
+    ],
+    "native": [
+      {
+        "time": 0.00016259859425420486,
+        "tokens_per_second": 6297717.423061417,
+        "tps_gpu": 3148858.7115307087,
+        "mfu": 0.0037583045549345125,
+        "peak_gb": 3.003538944,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 2,
+          "edp": 2,
+          "microbatches": 2,
+          "level": "Adapter",
+          "requirements": [
+            "Custom model or cross-layer contract required",
+            "需要逐层模型适配，检查辅助张量及反向传播路径。",
+            "裁剪输入或输出层的模型需要独立的 model provider。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.00016259859425420486,
+        "tokens_per_second": 6297717.423061417,
+        "tps_gpu": 3148858.7115307087,
+        "mfu": 0.0037583045549345125,
+        "peak_gb": 3.003538944,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "relay",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 2,
+          "edp": 2,
+          "microbatches": 2,
+          "level": "Adapter",
+          "requirements": [
+            "Custom model or cross-layer contract required",
+            "需要逐层模型适配，检查辅助张量及反向传播路径。",
+            "裁剪输入或输出层的模型需要独立的 model provider。"
+          ]
+        },
+        "feasible": true
+      }
+    ],
+    "rejected": {},
+    "tried": 3,
+    "pruned": 9,
+    "history": [
+      [
+        1,
+        0.00016259859425420486
+      ]
+    ],
+    "elapsed": 0.006861599991680123,
+    "queue": [
+      [
+        0.00015207177359377933,
+        2
+      ],
+      [
+        0.00015207177359377933,
+        6
+      ],
+      [
+        0.00015207177359377933,
+        10
+      ],
+      [
+        0.00018634502111175547,
+        1
+      ],
+      [
+        0.00018634502111175547,
+        5
+      ],
+      [
+        0.00018634502111175547,
+        9
+      ],
+      [
+        0.00029703742647525897,
+        0
+      ],
+      [
+        0.00029703742647525897,
+        4
+      ],
+      [
+        0.00029703742647525897,
+        8
+      ],
+      [
+        0.00036363255828866163,
+        3
+      ],
+      [
+        0.00036363255828866163,
+        7
+      ],
+      [
+        0.00036363255828866163,
+        11
+      ]
+    ],
+    "status": "PROVEN_OPTIMAL",
+    "domain": {
+      "pp": [
+        1,
+        2
+      ],
+      "mbs": [
+        1,
+        2
+      ],
+      "cross": [
+        "direct",
+        "relay",
+        "offload"
+      ]
+    },
+    "count": 12,
+    "backend": "both",
+    "bound": {
+      "seconds": 0.0,
+      "ceiling": null,
+      "terms": {
+        "compute": 0.0,
+        "memory": 0.0,
+        "network": 0.0,
+        "dependency": 0.0
+      },
+      "tokens": 1024,
+      "peak_flops": 1978000000000000.0,
+      "required_flops": 0,
+      "model_flops": 1208745984,
+      "params": 196608,
+      "layer_required": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_sample_flops": [
+        50331648,
+        50331648,
+        50331648,
+        98304
+      ],
+      "binding": null,
+      "lp": null,
+      "additional_assumptions": {},
+      "conditions": [
+        "Fixed conventional dense products, causal attention and training gradients; FMA=2.",
+        "All useful matrix work executes on the declared accelerators at no more than the specified dense peak.",
+        "No algebraic replacement, altered sparsity, skipped gradients or convergence assumptions.",
+        "Zero resource terms mean no universal positive certificate. Additional facts are conditional inputs."
+      ],
+      "omitted_custom": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "engineering": {
+      "time": 0.00016259859425420486,
+      "tokens_per_second": 6297717.423061417,
+      "tps_gpu": 3148858.7115307087,
+      "mfu": 0.0037583045549345125,
+      "peak_gb": 3.003538944,
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 1,
+        "mbs": 2,
+        "zero": 1,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cross": "direct",
+        "cp_algo": "ring",
+        "overlap": true,
+        "lengths": [
+          4
+        ],
+        "offload": false,
+        "sp": true,
+        "bucket_mb": 128,
+        "collective": "ring",
+        "placement": "compact",
+        "dp": 2,
+        "edp": 2,
+        "microbatches": 2,
+        "level": "Adapter",
+        "requirements": [
+          "Custom model or cross-layer contract required",
+          "需要逐层模型适配，检查辅助张量及反向传播路径。",
+          "裁剪输入或输出层的模型需要独立的 model provider。"
+        ]
+      },
+      "feasible": true
+    },
+    "lower_seconds": 0.00016259859425420486,
+    "gap": 0.0,
+    "scope": "Only the listed finite grid, legality rules and fixed deterministic simulator. No hardware optimality claim."
+  },
+  "baseline": {
+    "time": 0.0004419996014494156,
+    "peak_bytes": 3002949120.0,
+    "stage_peaks": [
+      3001441792.0,
+      3002949120.0
+    ],
+    "host_peaks": [
+      0.0,
+      0.0
+    ],
+    "host_issue_seconds_sum": 0.0,
+    "admission_bytes": 3002949120.0,
+    "feasible": true,
+    "strategy": {
+      "tp": 1,
+      "pp": 2,
+      "cp": 1,
+      "ep": 1,
+      "etp": 1,
+      "vp": 1,
+      "mbs": 1,
+      "zero": 1,
+      "schedule": "1f1b",
+      "recompute": "none",
+      "cross": "direct",
+      "cp_algo": "ring",
+      "overlap": true,
+      "lengths": [
+        1,
+        3
+      ],
+      "offload": false,
+      "sp": true,
+      "bucket_mb": 128,
+      "collective": "ring",
+      "placement": "compact",
+      "dp": 1,
+      "edp": 1,
+      "microbatches": 8,
+      "level": "Custom Runtime",
+      "requirements": [
+        "Custom model or cross-layer contract required",
+        "Auxiliary P2P / custom backward or score kernel required",
+        "需要逐层模型适配，检查辅助张量及反向传播路径。",
+        "裁剪输入或输出层的模型需要独立的 model provider。"
+      ]
+    },
+    "time_ms": 0.4419996014494156,
+    "tokens_per_second": 2316744.1704519074,
+    "tps_gpu": 1158372.0852259537,
+    "mfu": 0.0013825692046047313,
+    "bound": {
+      "seconds": 0.0,
+      "ceiling": null,
+      "terms": {
+        "compute": 0.0,
+        "memory": 0.0,
+        "network": 0.0,
+        "dependency": 0.0
+      },
+      "tokens": 1024,
+      "peak_flops": 1978000000000000.0,
+      "required_flops": 0,
+      "model_flops": 1208745984,
+      "params": 196608,
+      "layer_required": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_sample_flops": [
+        50331648,
+        50331648,
+        50331648,
+        98304
+      ],
+      "binding": null,
+      "lp": null,
+      "additional_assumptions": {},
+      "conditions": [
+        "Fixed conventional dense products, causal attention and training gradients; FMA=2.",
+        "All useful matrix work executes on the declared accelerators at no more than the specified dense peak.",
+        "No algebraic replacement, altered sparsity, skipped gradients or convergence assumptions.",
+        "Zero resource terms mean no universal positive certificate. Additional facts are conditional inputs."
+      ],
+      "omitted_custom": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "host_upper_bytes": 0.0,
+    "peak_gb": 3.00294912,
+    "physical_utilization": null,
+    "rejection": "",
+    "bound_violation": false
+  },
+  "scenarios": {
+    "ideal": {
+      "tps_gpu": 145399305.55555555,
+      "peak_gb": 3.003538944,
+      "feasible": true
+    },
+    "calibrated": {
+      "tps_gpu": 3148858.7115307087,
+      "peak_gb": 3.003538944,
+      "feasible": true
+    },
+    "robust": {
+      "tps_gpu": 2835779.8314048047,
+      "peak_gb": 3.003538944,
+      "feasible": true
+    }
+  },
+  "backend": {
+    "level": "Adapter",
+    "requirements": [
+      "Custom model or cross-layer contract required",
+      "需要逐层模型适配，检查辅助张量及反向传播路径。",
+      "裁剪输入或输出层的模型需要独立的 model provider。"
+    ],
+    "args": [],
+    "environment": {},
+    "target": "NVIDIA/Megatron-LM@core_v0.21.0",
+    "notes": [
+      "原生表示可用 0.21.0 的参数表达该映射。未在目标 GPU 上运行训练。",
+      "仅为参数片段，需合并相同模型配方中的分词器、词表、位置编码、归一化、数据、学习率及运行参数。",
+      "通信算法、链路分配及重叠时长为模拟假设，须在目标 NCCL、Transformer Engine 和集群上复核。",
+      "使用 Megatron 分布式优化器作为 ZeRO-1 近似映射，复核真实梯度桶和参数预取。"
+    ],
+    "fragment_only": true
+  }
+}

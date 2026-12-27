@@ -1,0 +1,40 @@
+{
+  "name": "Llama 2 70B / 8×H200",
+  "model": {
+    "name": "Llama 2 70B",
+    "hidden": 8192,
+    "heads": 64,
+    "kv_heads": 8,
+    "ffn": 28672,
+    "layers": 80,
+    "vocab": 32000,
+    "tied": false
+  },
+  "hardware": {
+    "gpu": "H200",
+    "gpus": 8
+  },
+  "training": {
+    "seq": 4096,
+    "global_batch": 128,
+    "precision": "fp8"
+  },
+  "strategy": {
+    "tp": 8,
+    "pp": 1,
+    "cp": 1,
+    "ep": 1,
+    "vp": 1,
+    "mbs": 1,
+    "zero": 3,
+    "schedule": "1f1b",
+    "recompute": "selective"
+  },
+  "evidence": {
+    "category": "scenario",
+    "unit": "tokens/s/GPU",
+    "observed": 1880,
+    "source": "https://developer.nvidia.com/blog/new-nvidia-nemo-framework-features-and-nvidia-h200-supercharge-llm-training-performance-and-versatility/",
+    "note": "NeMo 24.01-alpha 表 1。仅模型、卡数、序长与全局批次明确。以 FP8、TP8、ZeRO-3 和选择性重算作示意，原报告还使用了混合精度优化器。"
+  }
+}

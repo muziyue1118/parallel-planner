@@ -1,0 +1,4 @@
+# Megatron Core 0.21.0 | Adapter
+# No native argument fragment. Resolve the following incompatibilities first.
+# 此显存约定针对 Megatron-DeepSpeed，不能由 Megatron-Core 参数复现。
+# 旧版 Megatron-DeepSpeed 的梯度、优化器分片和激活内存需历史配方。

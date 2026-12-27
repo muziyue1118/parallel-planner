@@ -1,0 +1,14 @@
+{
+  "olmo-none": {
+    "tps_gpu": 54680,
+    "peak_active_gib": 103.03,
+    "windows": 3,
+    "steps_per_window": 10
+  },
+  "olmo-full": {
+    "tps_gpu": 43220,
+    "peak_active_gib": 76.9,
+    "windows": 3,
+    "steps_per_window": 10
+  }
+}

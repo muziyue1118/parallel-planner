@@ -1,0 +1,31 @@
+{
+  "bio": {
+    "distributed_setup.py": "933e342b4bfe3876765f946851c649167179db7c6c28474b600f511160c10b8f",
+    "hydra_config/defaults.yaml": "1c16bbcc4ee8b0040add9b82b96ba2876b45c29add5b1a2cd811a479066fcfd8",
+    "benchmarks/mixtral_8x7b_8xB300.csv": "09a451cb1538ef6d36a7184be155c6955733ab3b5b8a8bb6e2fe5bcd978681f3",
+    "benchmarks/mixtral_8x7b_8xB200.csv": "9351b0586bb84146615733f9733bc2affd1b0c26d45ea1bdf5eb0e18a7983050",
+    "benchmarks/README.md": "62f6b7c4528af3a80dc85ffbae9947779aa955e6772119fef3c630104bd3547a",
+    "benchmarks/benchmark_8xGPU.sh": "8bd077606b47962b610b225d6ce3bd5ded0148fed68a0bd44e01f31b76c64a6b",
+    "hydra_config/L1_8x7B_B200.yaml": "cce4f889b6aad55c540c11e15af17295e9cef60b25fef0d7c65296619250de31",
+    "README.md": "3b1832349b1265561d65a184a818066a1184a7c749aff0215a80978c6f4e9e2c",
+    "train_fsdp2_ep.py": "c5373742257c1e2304806cb591c047e6331890a44daada60fb18566863e68201",
+    "modeling_mixtral_te.py": "46eeea4758c6ad64268af009be77c816983ee7eef1254d94ff693fe0dbcbbeeb",
+    "model_configs/mistralai/Mixtral-8x7B-v0.1/config.json": "a0550360e2acd1d188d21e0b9ddd99d2f72734078f4c55415e2743f91e03d334",
+    "perf_logger.py": "478532c0c1981f7491c73edd8c3109395271d307588c6533a8bf6725d3f1c2a0",
+    "collator.py": "27b63af36059bfdd5bc774cd736d7fc275fb292ea0c108dfb97bb68829431235"
+  },
+  "sources": {
+    "nemo": [
+      "https://docs.nvidia.com/nemo-framework/user-guide/25.11/performance/archive/25.07-performance-summary.html",
+      "d12592386be901be1eb5f9503f2257d64e4d53ff0af3c34c3d8cf74c0e9f15f5"
+    ],
+    "bridge": [
+      "https://docs.nvidia.com/nemo/megatron-bridge/0.8.0/performance-summary-archive.html",
+      "8563f98ba1bfa39afda4b011ed5cb95da9fefdc8dd4791403c1ad83216656082"
+    ],
+    "eos": [
+      "https://arxiv.org/pdf/2504.14960v3",
+      "f1ba803b67c5a237c9e662b7e48ff7329fc3334b27960504823af88323d139d9"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+# Protocols, forecasts and archived engine fingerprints are defined over exact bytes.
+* -text
+*.png binary
+*.zip binary

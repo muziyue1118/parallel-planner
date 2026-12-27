@@ -1,0 +1,163 @@
+{
+  "inputs_sha256": "038463928007929e41b0eee7331f278941b642545b53beef748d4afb9ab0f604",
+  "engine_sha256": "fe39a4e50433efb6175a37789fc1855a2f96865325a5775d1fc4a53d904833d8",
+  "rows": [
+    {
+      "id": "bloom-1",
+      "series": "bloom",
+      "predicted_oom": false,
+      "rejection": "",
+      "model": "BLOOM 176B",
+      "gpus": 384,
+      "gpu": "A100",
+      "stage_alloc_gib": [
+        31.6293888092041,
+        30.038524627685547,
+        29.710399627685547,
+        29.382274627685547,
+        29.054149627685547,
+        28.726024627685547,
+        28.397899627685547,
+        28.069774627685547,
+        27.741649627685547,
+        27.413524627685547,
+        27.085399627685547,
+        29.1547794342041
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 34.42335653305054,
+      "capacity_gib": 74.50580596923828
+    },
+    {
+      "id": "bloom-21681",
+      "series": "bloom",
+      "predicted_oom": false,
+      "rejection": "",
+      "model": "BLOOM 176B",
+      "gpus": 384,
+      "gpu": "A100",
+      "stage_alloc_gib": [
+        35.44405555725098,
+        34.23600387573242,
+        33.57975387573242,
+        32.92350387573242,
+        32.26725387573242,
+        31.611003875732422,
+        30.954753875732422,
+        30.298503875732422,
+        29.642253875732422,
+        28.986003875732422,
+        28.329753875732422,
+        30.494836807250977
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 38.23802328109741,
+      "capacity_gib": 74.50580596923828
+    },
+    {
+      "id": "ds-gpt2-1.5-z0",
+      "series": "deepspeed",
+      "predicted_oom": true,
+      "rejection": "HBM capacity",
+      "model": "GPT-2 1.5B",
+      "gpus": 8,
+      "gpu": "V100",
+      "stage_alloc_gib": [
+        29.633880615234375
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 32.42784833908081,
+      "capacity_gib": 32.0
+    },
+    {
+      "id": "ds-gpt2-1.5-z1",
+      "series": "deepspeed",
+      "predicted_oom": false,
+      "rejection": "",
+      "model": "GPT-2 1.5B",
+      "gpus": 8,
+      "gpu": "V100",
+      "stage_alloc_gib": [
+        14.425755500793457
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 17.219723224639893,
+      "capacity_gib": 32.0
+    },
+    {
+      "id": "ds-gpt2-10-z2",
+      "series": "deepspeed",
+      "predicted_oom": false,
+      "rejection": "",
+      "model": "GPT-2 10B",
+      "gpus": 32,
+      "gpu": "V100",
+      "stage_alloc_gib": [
+        25.19345235824585
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 27.987420082092285,
+      "capacity_gib": 32.0
+    },
+    {
+      "id": "llmem-opt",
+      "series": "llmem",
+      "predicted_oom": true,
+      "rejection": "HBM capacity",
+      "model": "OPT 1.3B",
+      "gpus": 1,
+      "gpu": "V100",
+      "stage_alloc_gib": [
+        19.76824951171875
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 22.562217235565186,
+      "capacity_gib": 16.0
+    },
+    {
+      "id": "llmem-bloom",
+      "series": "llmem",
+      "predicted_oom": true,
+      "rejection": "HBM capacity",
+      "model": "BLOOM 1.1B",
+      "gpus": 1,
+      "gpu": "V100",
+      "stage_alloc_gib": [
+        16.4395751953125
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 19.233542919158936,
+      "capacity_gib": 16.0
+    },
+    {
+      "id": "llmem-biogpt",
+      "series": "llmem",
+      "predicted_oom": true,
+      "rejection": "HBM capacity",
+      "model": "BioGPT Large",
+      "gpus": 1,
+      "gpu": "V100",
+      "stage_alloc_gib": [
+        23.604544639587402
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 26.398512363433838,
+      "capacity_gib": 16.0
+    },
+    {
+      "id": "llmem-neo",
+      "series": "llmem",
+      "predicted_oom": true,
+      "rejection": "HBM capacity",
+      "model": "GPT-Neo 1.3B",
+      "gpus": 1,
+      "gpu": "V100",
+      "stage_alloc_gib": [
+        19.748231887817383
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 22.54219961166382,
+      "capacity_gib": 16.0
+    }
+  ]
+}

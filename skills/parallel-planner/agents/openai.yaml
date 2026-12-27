@@ -1,0 +1,4 @@
+interface:
+  display_name: "Parallel Planner"
+  short_description: "分析大模型预训练并行切分、跨层信息复用和通信掩盖，核查吞吐上限"
+  default_prompt: "Use $parallel-planner to compare distributed training strategies under a fixed workload."

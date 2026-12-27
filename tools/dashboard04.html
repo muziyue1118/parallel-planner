@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Parallel Planner · 分布式训练规划</title>
+<style>
+:root{--ink:#112f39;--dim:#506872;--rule:#d6e0dd;--cyan:#006f67;--red:#b54420;--mint:#acf3d0;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f3;color:var(--ink);font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,nav,footer{max-width:1160px;margin:auto;padding:0 28px}
+nav,footer,.line{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+nav{padding-block:20px;font-size:14px}
+nav b{font:700 17px var(--mono);letter-spacing:-.6px}
+nav b:before{content:"";display:inline-block;width:6px;height:16px;transform:skew(-20deg);background:var(--cyan);box-shadow:9px 0 #18a68d,18px 0 #87cbb5;margin:0 28px 0 3px;vertical-align:-2px}
+a{color:var(--cyan);font-weight:600;text-underline-offset:4px}nav a,footer a{margin-right:16px;text-decoration:none}a:hover{text-decoration:underline}
+header{background:var(--ink);color:white;border-radius:20px;padding:36px 40px;position:relative;overflow:hidden}
+header>*{position:relative}header svg{position:absolute;right:0;top:0;width:38%;height:100%}
+small,.hint,p{color:var(--dim);font-size:14px}p{margin:5px 0 14px}
+header p{max-width:63%;color:#daebe9;margin-bottom:0;font-size:15px}
+i{color:var(--cyan);font:700 12px var(--mono);letter-spacing:1.3px}header i{color:var(--mint)}
+h1{font-size:clamp(27px,3.3vw,42px);line-height:1.25;margin:10px 0 14px;letter-spacing:-.04em}
+h2{font-size:23px;letter-spacing:-.4px;margin:0}h2 i{margin-right:12px}
+section{margin-top:26px}article,.box{background:white;border:1px solid var(--rule);border-radius:16px;padding:24px}
+.form,.cards{display:grid;gap:12px;margin:16px 0}.form{grid-template-columns:1.25fr 2.4fr repeat(4,1fr)}.cards{grid-template-columns:repeat(4,1fr)}
+label{font-size:13px;font-weight:600;display:flex;flex-direction:column;gap:5px;min-width:0}
+input,select,button{font:inherit;color:inherit;background:white;border:1px solid #c3d2cd;border-radius:8px;padding:9px 10px;min-width:0;max-width:100%}
+input,select{font-weight:500;min-height:41px}input{font-family:var(--mono)}button,select{cursor:pointer}
+button{color:var(--ink);font-weight:700;background:var(--mint);border:0;min-width:92px}button:hover{background:#d8ffe8}button:disabled{cursor:default;opacity:.5}
+.cmd{background:#163b45;border-radius:10px;color:white;padding:15px 18px;display:flex;gap:16px;align-items:center}
+code{font:14px/1.75 var(--mono);overflow-wrap:anywhere;flex:1;min-width:0}
+.hint{margin-top:12px}.cards .box{padding:18px}.box b{display:block;font-size:32px;letter-spacing:-1.2px;line-height:1.55}.box small{font-size:13px}
+.warn{color:var(--red)}.ok{color:var(--cyan)}
+.note{padding:12px 16px;background:#fff1e7;border-left:3px solid #ea7548;border-radius:4px;color:#75351d;margin:12px 0;font-size:14px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;font-size:14px}.filters select{min-height:36px}
+.table{overflow:auto;margin:12px 0 0;max-height:410px}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}
+th,td{text-align:right;padding:10px 11px;border-bottom:1px solid #e6ece9}th{font-size:12px;background:#eef3f1;position:sticky;top:0;z-index:1;color:var(--dim)}
+th:first-child,td:first-child{text-align:left}tr:hover{background:#f6faf9}
+td a{font:600 13px var(--mono)}td:last-child{font-weight:bold}
+.bars{display:grid;grid-template-columns:108px 1fr 74px;align-items:center;gap:14px 18px;margin-top:24px}
+.bars strong{font:600 15px var(--mono);text-align:right}
+.rail{border-radius:5px;background:#edf1ee;overflow:hidden}.rail div{height:20px;background:#6e9fac;border-radius:5px;transition:width .16s}
+.rail .archive{background:#9aa9b2}.rail .local{background:#16796f}.rail .decomposed{background:#40a896}.rail .observed{background:#df7146}
+footer{padding-block:28px 46px;font-size:14px}
+@media(max-width:880px){.form{grid-template-columns:repeat(4,1fr)}.form label:nth-child(2){grid-column:span 3}.cards{grid-template-columns:repeat(2,1fr)}header svg{opacity:.4}header p{max-width:80%}}
+@media(max-width:620px){main,nav,footer{padding-inline:14px}header,article{padding:19px}header p{max-width:100%}header svg{display:none}.form{grid-template-columns:1fr 1fr}.form label:nth-child(-n+2){grid-column:span 2}.cmd{flex-direction:column;align-items:stretch}.cmd button{align-self:flex-end}.cards .box{padding:12px}.box b{font-size:26px}.box small{font-size:12px}.bars{grid-template-columns:82px 1fr 58px;gap:12px 6px;font-size:13px}.bars strong{font-size:13px}section{margin-top:19px}h2{font-size:20px}nav a{margin-right:12px}}
+</style>
+<nav><b>Parallel Planner</b><div><a href="#start">生成命令</a><a href="#test">独立验证</a><a href="#study">EP 回放</a><a href="README.zh-CN.md">文档 ↗</a></div></nav>
+<main>
+<header>
+<svg viewBox="0 0 400 202" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#47727a"/></pattern>
+<g id="tracks"><path d="M0 0h98c45 0 45 78 90 78h192M0 78h94c46 0 46-78 92-78h200" stroke="#78cfbd" fill="none" stroke-width="2"/><rect width="62" height="15" rx="4" y="-7" fill="#b2f9d8"/><rect width="94" height="15" rx="4" x="188" y="71" fill="#5daca8"/><rect width="46" height="15" rx="4" x="219" y="-7" fill="#ed996d"/></g></defs>
+<rect width="400" height="202" fill="url(#dots)"/><use href="#tracks" x="39" y="30"/><use href="#tracks" x="75" y="61"/><use href="#tracks" x="111" y="92"/>
+</svg>
+<i>TRAINING PLANNER &nbsp; / &nbsp; V0.4</i>
+<h1>在申请 GPU 前，先估一次训练成本</h1>
+<p>输入模型结构和集群规格，比较 DP、TP、PP、CP 与 EP 组合的步时、通信重叠和显存峰值。结果适合筛选候选方案，部署前仍需实机验证。</p>
+</header>
+<section id="start"><article>
+<div class="line"><h2><i>01</i>估算新模型</h2><a href="reports/demo04/report.html">查看示例报告 ↗</a></div>
+<div class="form">
+<label>模型来源<select id="source"><option value="hf">Hugging Face</option><option value="file">本地配置</option><option value="demo">内置样例</option></select></label>
+<label id="filename"><span id="caption">公开仓库 ID</span><input id="model" value="Qwen/Qwen2.5-1.5B" spellcheck="false" maxlength="240"></label>
+<label>GPU 型号<select id="gpu"><option>H100</option><option>H200</option><option>B200</option><option>B300</option><option>A100</option><option>H800</option></select></label>
+<label>总卡数<input id="gpus" type="number" value="8" min="1"></label>
+<label>序长 · token<input id="seq" type="number" value="4096" min="1"></label>
+<label>全局批量 · 条<input id="batch" type="number" value="64" min="1"></label>
+</div>
+<div class="cmd"><code id="command" aria-live="polite"></code><button id="copy">复制命令</button></div>
+<div class="hint">在仓库根目录执行，需 Python 3.10+ 和已安装的依赖。全局批量是每次参数更新的总序列数。页面只生成命令，远程配置在终端运行时下载。<span id="tip"></span></div>
+</article></section>
+<section id="test">
+<div class="line"><h2><i>02</i>独立验证</h2><small>同一批公开测点 · 小字对照 v0.3</small></div>
+<div class="cards" id="stats"></div>
+<article>
+<div class="line"><div class="filters"><select aria-label="指标" id="metric"><option value="time">训练吞吐</option><option value="memory">显存与 OOM</option></select><select id="subset" aria-label="测点范围"><option value="main">主验证</option><option value="tail">误差最大 5 项</option><option value="extra">重复配置对照</option></select></div><a id="audit">查看原始评分 ↗</a></div>
+<div class="note" id="warning"></div><p id="explainer"></p>
+<div class="table" tabindex="0"><table><thead id="columns"></thead><tbody id="rows"></tbody></table></div>
+<div class="hint" id="footnote"></div>
+</article>
+</section>
+<section id="study"><article>
+<div class="line"><h2><i>03</i>专家并行与步时回放</h2>
+<div class="filters">
+<select id="chip" aria-label="平台"><option>B300</option><option>B200</option></select>
+<select id="precision" aria-label="精度"><option value="bf16">BF16</option><option value="fp8_mx">MXFP8</option></select>
+<select id="ep" aria-label="专家并行度"><option value="1">EP = 1</option><option value="2">EP = 2</option><option value="4">EP = 4</option><option value="8">EP = 8</option></select>
+</div></div>
+<p>BioNeMo 开发集 · 每步秒数，越低越快。此处使用已公开标签探索机制，未计入上方独立验证。</p>
+<div class="bars" id="bars"></div>
+<div id="residual" class="note"></div>
+<div class="hint">标准配置使用新版默认设置。主机情景增加本地专家分发等假设。分解情景进一步测试 BF16 内核拆分，MXFP8 下沿用主机情景。各行是同一步的不同估算，不能相加。没有逐内核与主机时间线，无法把差值归因给某一项开销。</div>
+<div class="table"><table><thead><tr><th>同平台 / 精度</th><th>旧版</th><th>标准配置</th><th>主机情景</th><th>分解情景</th><th>实测 s</th></tr></thead><tbody id="epRows"></tbody></table></div>
+<div id="ranking" class="hint"></div>
+</article></section></main>
+<footer><div><a href="reports/analysis04.md">误差分析</a><a href="docs/v04.md">建模说明</a><a href="tools/holdout04/README.md">验证方法</a></div><small>Parallel Planner  /  0.4</small></footer>
+<script id="payload" type="application/json">@@DATA@@</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("payload").textContent);
+const $=id=>document.getElementById(id);
+const pct=x=>x==null?"—":(x*100).toFixed(1)+"%";
+const signed=x=>(x>0?"+":"")+pct(x);
+const fixed=(x,n=2)=>x==null?"—":x.toFixed(n);
+function node(tag,parent,text,style){
+ const e=document.createElement(tag);
+ if(text!=null)e.textContent=text;
+ if(style)e.className=style;
+ parent.append(e);
+ return e;
+}
+
+const defaults={hf:"Qwen/Qwen2.5-1.5B",file:"./config.json",demo:"demo-moe"};
+function command(){
+ const type=$("source").value,id=$("model").value,gpu=$("gpu").value;
+ const nums=["gpus","seq","batch"].map(k=>$(k).value);
+ let error="",arg="";
+ if(type==="hf"&&/^[A-Za-z0-9][\w.-]*\/[A-Za-z0-9][\w.-]*$/.test(id)&&!id.includes(".."))arg="--hf "+id;
+ else if(type==="file"&&/^(?:[a-zA-Z]:[\\/])?[\u4e00-\u9fff\w.\\/][\u4e00-\u9fff\w. \\/-]*\.(?:json|ya?ml)$/i.test(id))arg='"'+id+'"';
+ else if(type==="demo"&&["demo-moe","demo-dense"].includes(id))arg=id;
+ else error={hf:"请填写组织名/模型名。",file:"请输入 JSON 或 YAML 路径，避免引号和特殊符号。",demo:"请填写 demo-dense 或 demo-moe。"}[type];
+ if(!nums.every(x=>/^[1-9]\d{0,8}$/.test(x)))error="卡数、序长和批量须为 1 至 9 位正整数。";
+ if(!["H100","H200","A100","H800","B200","B300"].includes(gpu))error="请选择 GPU 型号。";
+ $("command").textContent=error||"python -m parallel_planner estimate "+arg+" --gpu "+gpu+" --gpus "+nums[0]+" --seq "+nums[1]+" --batch "+nums[2]+" -o results/estimate";
+ $("copy").disabled=!!error;$("copy").textContent="复制命令";
+}
+$("source").onchange=()=>{
+ const v=$("source").value;
+ $("model").value=defaults[v];$("caption").textContent={hf:"公开仓库 ID",file:"配置文件路径",demo:"demo-moe / demo-dense"}[v];
+ command();
+};
+document.querySelector(".form").oninput=command;
+$("copy").onclick=async()=>{
+ try{await navigator.clipboard.writeText($("command").textContent);$("copy").textContent="已复制"}
+ catch{const range=document.createRange();range.selectNodeContents($("command"));const s=window.getSelection();s.removeAllRanges();s.addRange(range);$("copy").textContent="已选中，请手动复制"}
+};
+const T=data.time.summary,M=data.memory.summary,oldT=data.time.previous,oldM=data.memory.previous;
+function card(label,value,note,style){
+ const c=node("div",$("stats"),null,"box");
+ node("small",c,label);node("b",c,value,style);node("small",c,note);
+}
+card("吞吐绝对误差 · 中位",pct(T.median_tps_ape),"v0.3  "+pct(oldT.median_tps_ape)+"  ·  "+T.n+" 组");
+card("吞吐绝对误差 · P90",pct(T.p90_tps_ape),"v0.3  "+pct(oldT.p90_tps_ape)+"  ·  最近秩","warn");
+card("OOM 漏报 / 实际 OOM",M.fn+" / "+(M.tp+M.fn),"v0.3  "+oldM.fn+" 次漏报  ·  "+M.total+" 组","ok");
+card("显存绝对误差 · 中位",pct(M.peak_median_ape),"v0.3  "+pct(oldM.peak_median_ape)+"  ·  "+M.alloc_runs+" 组","ok");
+function audit(){
+ const key=$("metric").value,t=key==="time",scope=$("subset").value;
+ const main=data[key].rows.filter(r=>t?r.series!=="supplement":r.primary);
+ const field=t?"throughput_ape":"peak_ape";
+ let rows=main;
+ if(scope==="extra")rows=data[key].rows.filter(r=>!main.includes(r));
+ if(scope==="tail")rows=main.filter(r=>r[field]!=null).sort((a,b)=>b[field]-a[field]).slice(0,5);
+ const worst=main.reduce((a,b)=>a[field]>b[field]?a:b);
+ $("audit").href=t?"reports/holdout04/scores.json":"reports/memory_holdout04/scores.json";
+ $("warning").textContent=t?
+ "主集吞吐与步时误差中位数为 "+pct(T.median_tps_ape)+" 和 "+pct(T.median_step_ape)+"，均高于 15% 目标。"+worst.id+" 偏差 "+signed(worst.relative_error)+"。VR200 使用 GPT-OSS 同系列新尺寸，OLMoE 新架构仅在 H100 上有一条记录。":
+ "主集实际 OOM 仅 "+(M.tp+M.fn)+" 次，误报 "+M.fp+" 次。样本不足以证明部署时不会漏报。显存分配峰值的 P90 误差为 "+pct(M.peak_p90_ape)+"。";
+ $("explainer").textContent=t?"每卡 tokens/s，偏差为预测值 ÷ 实测值 − 1。主集可行 "+T.feasible+"/"+T.n+"，实测超过条件上界 "+T.exceeded+"/"+T.checked+"。":"单位为 GiB。峰值比较使用 allocated 口径；准入估计包含预留。缺测显示为横线。";
+ $("columns").replaceChildren();$("rows").replaceChildren();
+ const head=node("tr",$("columns"));
+ for(const c of t?["测点 / 来源","设备","EP","实测","预测","条件上界","偏差"]:["测点 / 来源","设备","实测峰值","预测峰值","准入估计","实测","预测"])node("th",head,c);
+ for(const r of rows){
+   const tr=node("tr",$("rows")),a=node("a",node("td",tr),r.id);
+   if(/^https:\/\//.test(r.source))a.href=r.source;
+   const values=t?[r.gpu+" × "+r.gpus,r.ep,fixed(r.observed,0),fixed(r.predicted,0),fixed(r.ceiling,0)]:[r.gpu,fixed(r.observed_alloc_gib),fixed(r.predicted_alloc_gib),fixed(r.admission_gib),r.oom?"OOM":"可运行"];
+   for(const v of values)node("td",tr,v);
+   const bad=t?r.throughput_ape>.15:r.oom!==r.predicted_oom;
+   node("td",tr,t?signed(r.relative_error):r.predicted_oom?"OOM":"可运行",bad?"warn":"ok");
+ }
+ $("rows").closest(".table").scrollTop=0;
+ $("footnote").textContent=t?"另测 B300 重算策略一对。全重算对比无重算，实测吞吐变化 "+signed(data.pair.observed_throughput_change)+"，预测 "+signed(data.pair.predicted_throughput_change)+"。单对样本无法验证 EP 排序。":"仅有 "+M.alloc_runs+" 条可核对实际显存峰值。重复配置不计入主集，点选测点 ID 查看原始记录。";
+}
+function study(){
+ const group=data.study.filter(r=>r.gpu===$("chip").value&&r.precision===$("precision").value).sort((a,b)=>a.ep-b.ep);
+ const row=group.find(r=>r.ep===Number($("ep").value));
+ const rank=row.ranking;
+ $("ranking").textContent="按吞吐选择，主机情景推荐 EP = "+rank.pick_ep+"，实测最快为 EP = "+rank.best_ep+"。首选吞吐损失 "+pct(rank.regret)+"，四点 Spearman 系数 "+fixed(rank.spearman)+"。";
+ const cols=["archive","standard","local","decomposed","observed"];
+ const max=Math.max(...group.flatMap(r=>cols.map(k=>r[k])));
+ $("bars").replaceChildren();$("epRows").replaceChildren();
+ cols.forEach((k,i)=>{
+   node("span",$("bars"),["v0.3 旧版","标准配置","主机情景","分解情景","实测"][i]);
+   const track=node("div",$("bars"),null,"rail");
+   node("div",track,null,k).style.width=100*row[k]/max+"%";
+   node("strong",$("bars"),fixed(row[k],3)+" s");
+ });
+ $("residual").textContent=row.limit?
+ "EP = 1 没有跨卡专家分发。v0.3 即使全串行并放宽路由，模拟步时也至多 "+fixed(row.limit,3)+" 秒。实测 "+fixed(row.observed,3)+" 秒，至少 "+fixed(row.observed-row.limit,3)+" 秒未解释。该界仅约束旧模拟器。":
+ "EP = "+row.ep+" 时，实测与标准配置的步时差为 "+fixed(row.observed-row.standard,3)+" 秒。通信、负载分布与计算效率都可能影响这个差值。";
+ for(const r of group){
+  const tr=node("tr",$("epRows"));if(r===row)tr.style.background="#ddf5ec";
+  node("td",tr,"EP = "+r.ep);for(const k of cols)node("td",tr,fixed(r[k],3));
+ }
+}
+for(const id of ["metric","subset"])$(id).onchange=audit;
+for(const id of ["chip","precision","ep"])$(id).onchange=study;
+command();audit();study();
+</script></html>

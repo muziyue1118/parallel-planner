@@ -1,0 +1,59 @@
+{
+  "model": {
+    "name": "MoE demo",
+    "layers": 12,
+    "hidden": 2048,
+    "heads": 16,
+    "kv_heads": 4,
+    "ffn": 5504,
+    "experts": 8,
+    "topk": 2,
+    "moe_ffn": 4096,
+    "vocab": 32000
+  },
+  "hardware": {
+    "gpu": "B300",
+    "gpus": 8,
+    "per_node": 8,
+    "use_curves": false
+  },
+  "training": {
+    "seq": 4096,
+    "global_batch": 64,
+    "precision": "bf16"
+  },
+  "search": {
+    "grid": {
+      "tp": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "pp": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "mbs": [
+        1,
+        2
+      ],
+      "zero": [
+        1,
+        3
+      ],
+      "recompute": [
+        "none",
+        "full"
+      ],
+      "ep": [
+        1,
+        2,
+        4,
+        8
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "qw1_8": {
+    "oom": false,
+    "reported_gb": 19.6,
+    "reported_kind": "GPU memory usage"
+  },
+  "qw7": {
+    "oom": false,
+    "reported_gb": 76.8,
+    "reported_kind": "GPU memory usage"
+  },
+  "qw14": {
+    "oom": true
+  },
+  "qw72": {
+    "oom": true
+  },
+  "seis4": {
+    "oom": false,
+    "peak_allocated_bytes": 15200000000,
+    "scope": "one-step rounded"
+  },
+  "seis8": {
+    "oom": true
+  },
+  "ds-eager": {
+    "oom": false,
+    "peak_allocated_bytes": 14176305664,
+    "scope": "main process, step 30"
+  },
+  "ds-deepcompile": {
+    "oom": true
+  },
+  "mxmi300x": {
+    "oom": false,
+    "reported_gb": 57.7,
+    "reported_kind": "MaxText total device peak",
+    "temp_gb": 36.4
+  },
+  "mxmi350-class": {
+    "oom": false,
+    "reported_gb": 57.7,
+    "reported_kind": "MaxText total device peak",
+    "temp_gb": 36.4
+  },
+  "bridge-direct": {
+    "oom": true
+  },
+  "bridge-environment": {
+    "oom": false
+  }
+}

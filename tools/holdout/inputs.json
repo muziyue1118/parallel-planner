@@ -1,0 +1,1151 @@
+[
+  {
+    "id": "oss120-GB300",
+    "series": "bridge",
+    "config": {
+      "name": "oss120-GB300",
+      "model": {
+        "name": "gpt-oss-120b",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 201088,
+        "experts": 128,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpus": 64,
+        "per_node": 4,
+        "nics": 4,
+        "pcie_gbps": 64,
+        "nvlink_domain_size": 72,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2500,
+        "fp8_tflops": 5000,
+        "nvlink_gbps": 900,
+        "use_curves": false,
+        "supports_mx": true,
+        "gpu": "GB300",
+        "hbm_gb": 288,
+        "nic_gbps": 100
+      },
+      "training": {
+        "seq": 4096,
+        "global_batch": 1280,
+        "precision": "bf16",
+        "skew": 1
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 64,
+        "etp": 1,
+        "vp": 1,
+        "overlap": true,
+        "mbs": 4,
+        "pp": 1,
+        "tp": 1,
+        "zero": 1,
+        "recompute": "none",
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "oss120-GB200",
+    "series": "bridge",
+    "config": {
+      "name": "oss120-GB200",
+      "model": {
+        "name": "gpt-oss-120b",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 201088,
+        "experts": 128,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpus": 64,
+        "per_node": 4,
+        "nics": 4,
+        "pcie_gbps": 64,
+        "nvlink_domain_size": 72,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2500,
+        "fp8_tflops": 5000,
+        "nvlink_gbps": 900,
+        "use_curves": false,
+        "supports_mx": true,
+        "gpu": "GB200",
+        "hbm_gb": 186,
+        "nic_gbps": 50
+      },
+      "training": {
+        "seq": 4096,
+        "global_batch": 1280,
+        "precision": "bf16",
+        "skew": 1
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 64,
+        "etp": 1,
+        "vp": 1,
+        "overlap": true,
+        "mbs": 4,
+        "pp": 1,
+        "tp": 1,
+        "zero": 1,
+        "recompute": "none",
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "qwen30-GB300",
+    "series": "bridge",
+    "config": {
+      "name": "qwen30-GB300",
+      "model": {
+        "name": "Qwen3-30B-A3B",
+        "hidden": 2048,
+        "heads": 32,
+        "head_dim": 128,
+        "kv_heads": 4,
+        "ffn": 6144,
+        "moe_ffn": 768,
+        "layers": 48,
+        "vocab": 151936,
+        "experts": 128,
+        "topk": 8,
+        "tied": false
+      },
+      "hardware": {
+        "gpus": 8,
+        "per_node": 4,
+        "nics": 4,
+        "pcie_gbps": 64,
+        "nvlink_domain_size": 72,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2500,
+        "fp8_tflops": 5000,
+        "nvlink_gbps": 900,
+        "use_curves": false,
+        "supports_mx": true,
+        "gpu": "GB300",
+        "hbm_gb": 288,
+        "nic_gbps": 100
+      },
+      "training": {
+        "seq": 4096,
+        "global_batch": 512,
+        "precision": "fp8_mx",
+        "skew": 1
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 8,
+        "etp": 1,
+        "vp": 1,
+        "overlap": true,
+        "mbs": 8,
+        "pp": 1,
+        "tp": 1,
+        "zero": 1,
+        "recompute": "none",
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "qwen30-GB200",
+    "series": "bridge",
+    "config": {
+      "name": "qwen30-GB200",
+      "model": {
+        "name": "Qwen3-30B-A3B",
+        "hidden": 2048,
+        "heads": 32,
+        "head_dim": 128,
+        "kv_heads": 4,
+        "ffn": 6144,
+        "moe_ffn": 768,
+        "layers": 48,
+        "vocab": 151936,
+        "experts": 128,
+        "topk": 8,
+        "tied": false
+      },
+      "hardware": {
+        "gpus": 8,
+        "per_node": 4,
+        "nics": 4,
+        "pcie_gbps": 64,
+        "nvlink_domain_size": 72,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2500,
+        "fp8_tflops": 5000,
+        "nvlink_gbps": 900,
+        "use_curves": false,
+        "supports_mx": true,
+        "gpu": "GB200",
+        "hbm_gb": 186,
+        "nic_gbps": 50
+      },
+      "training": {
+        "seq": 4096,
+        "global_batch": 512,
+        "precision": "fp8_mx",
+        "skew": 1
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 8,
+        "etp": 1,
+        "vp": 1,
+        "overlap": true,
+        "mbs": 4,
+        "pp": 1,
+        "tp": 1,
+        "zero": 1,
+        "recompute": "none",
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "qwen235-GB300",
+    "series": "bridge",
+    "config": {
+      "name": "qwen235-GB300",
+      "model": {
+        "name": "Qwen3-235B-A22B",
+        "hidden": 4096,
+        "heads": 64,
+        "head_dim": 128,
+        "kv_heads": 4,
+        "ffn": 12288,
+        "moe_ffn": 1536,
+        "layers": 94,
+        "vocab": 151936,
+        "experts": 128,
+        "topk": 8,
+        "tied": false
+      },
+      "hardware": {
+        "gpus": 256,
+        "per_node": 4,
+        "nics": 4,
+        "pcie_gbps": 64,
+        "nvlink_domain_size": 72,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2500,
+        "fp8_tflops": 5000,
+        "nvlink_gbps": 900,
+        "use_curves": false,
+        "supports_mx": true,
+        "gpu": "GB300",
+        "hbm_gb": 288,
+        "nic_gbps": 100
+      },
+      "training": {
+        "seq": 4096,
+        "global_batch": 8192,
+        "precision": "fp8_mx",
+        "skew": 1
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 32,
+        "etp": 1,
+        "vp": 12,
+        "overlap": true,
+        "mbs": 2,
+        "pp": 4,
+        "tp": 1,
+        "zero": 1,
+        "recompute": "none",
+        "schedule": "interleaved"
+      }
+    }
+  },
+  {
+    "id": "qwen235-GB200",
+    "series": "bridge",
+    "config": {
+      "name": "qwen235-GB200",
+      "model": {
+        "name": "Qwen3-235B-A22B",
+        "hidden": 4096,
+        "heads": 64,
+        "head_dim": 128,
+        "kv_heads": 4,
+        "ffn": 12288,
+        "moe_ffn": 1536,
+        "layers": 94,
+        "vocab": 151936,
+        "experts": 128,
+        "topk": 8,
+        "tied": false
+      },
+      "hardware": {
+        "gpus": 256,
+        "per_node": 4,
+        "nics": 4,
+        "pcie_gbps": 64,
+        "nvlink_domain_size": 72,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2500,
+        "fp8_tflops": 5000,
+        "nvlink_gbps": 900,
+        "use_curves": false,
+        "supports_mx": true,
+        "gpu": "GB200",
+        "hbm_gb": 186,
+        "nic_gbps": 50
+      },
+      "training": {
+        "seq": 4096,
+        "global_batch": 8192,
+        "precision": "fp8_mx",
+        "skew": 1
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 32,
+        "etp": 1,
+        "vp": 3,
+        "overlap": true,
+        "mbs": 1,
+        "pp": 8,
+        "tp": 1,
+        "zero": 1,
+        "recompute": "none",
+        "schedule": "interleaved"
+      }
+    }
+  },
+  {
+    "id": "selene-1.7B",
+    "series": "selene",
+    "config": {
+      "name": "selene-1.7B",
+      "model": {
+        "name": "GPT 1.7B",
+        "hidden": 2304,
+        "heads": 24,
+        "kv_heads": 24,
+        "layers": 24,
+        "ffn": 9216,
+        "attention": "mha",
+        "ffn_kind": "gelu",
+        "tied": true,
+        "vocab": 51200
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 32,
+        "per_node": 8,
+        "nics": 8,
+        "pcie_gbps": 32,
+        "nvlink_domain_size": 8,
+        "hbm_tbps": 2.039,
+        "hbm_gb": 80,
+        "bf16_tflops": 312,
+        "fp8_tflops": 312,
+        "nic_gbps": 25,
+        "nvlink_gbps": 300,
+        "use_curves": false,
+        "supports_mx": false
+      },
+      "training": {
+        "seq": 2048,
+        "global_batch": 512,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 1,
+        "overlap": true,
+        "tp": 1,
+        "pp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "sp": false,
+        "recompute": "full",
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "selene-3.6B",
+    "series": "selene",
+    "config": {
+      "name": "selene-3.6B",
+      "model": {
+        "name": "GPT 3.6B",
+        "hidden": 3072,
+        "heads": 32,
+        "kv_heads": 32,
+        "layers": 30,
+        "ffn": 12288,
+        "attention": "mha",
+        "ffn_kind": "gelu",
+        "tied": true,
+        "vocab": 51200
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 64,
+        "per_node": 8,
+        "nics": 8,
+        "pcie_gbps": 32,
+        "nvlink_domain_size": 8,
+        "hbm_tbps": 2.039,
+        "hbm_gb": 80,
+        "bf16_tflops": 312,
+        "fp8_tflops": 312,
+        "nic_gbps": 25,
+        "nvlink_gbps": 300,
+        "use_curves": false,
+        "supports_mx": false
+      },
+      "training": {
+        "seq": 2048,
+        "global_batch": 512,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 1,
+        "overlap": true,
+        "tp": 2,
+        "pp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "sp": false,
+        "recompute": "full",
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "selene-7.5B",
+    "series": "selene",
+    "config": {
+      "name": "selene-7.5B",
+      "model": {
+        "name": "GPT 7.5B",
+        "hidden": 4096,
+        "heads": 32,
+        "kv_heads": 32,
+        "layers": 36,
+        "ffn": 16384,
+        "attention": "mha",
+        "ffn_kind": "gelu",
+        "tied": true,
+        "vocab": 51200
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 128,
+        "per_node": 8,
+        "nics": 8,
+        "pcie_gbps": 32,
+        "nvlink_domain_size": 8,
+        "hbm_tbps": 2.039,
+        "hbm_gb": 80,
+        "bf16_tflops": 312,
+        "fp8_tflops": 312,
+        "nic_gbps": 25,
+        "nvlink_gbps": 300,
+        "use_curves": false,
+        "supports_mx": false
+      },
+      "training": {
+        "seq": 2048,
+        "global_batch": 512,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 1,
+        "overlap": true,
+        "tp": 4,
+        "pp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "sp": false,
+        "recompute": "full",
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "selene-18.4B",
+    "series": "selene",
+    "config": {
+      "name": "selene-18.4B",
+      "model": {
+        "name": "GPT 18.4B",
+        "hidden": 6144,
+        "heads": 48,
+        "kv_heads": 48,
+        "layers": 40,
+        "ffn": 24576,
+        "attention": "mha",
+        "ffn_kind": "gelu",
+        "tied": true,
+        "vocab": 51200
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 256,
+        "per_node": 8,
+        "nics": 8,
+        "pcie_gbps": 32,
+        "nvlink_domain_size": 8,
+        "hbm_tbps": 2.039,
+        "hbm_gb": 80,
+        "bf16_tflops": 312,
+        "fp8_tflops": 312,
+        "nic_gbps": 25,
+        "nvlink_gbps": 300,
+        "use_curves": false,
+        "supports_mx": false
+      },
+      "training": {
+        "seq": 2048,
+        "global_batch": 1024,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 1,
+        "overlap": true,
+        "tp": 8,
+        "pp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "sp": false,
+        "recompute": "full",
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "selene-39.1B",
+    "series": "selene",
+    "config": {
+      "name": "selene-39.1B",
+      "model": {
+        "name": "GPT 39.1B",
+        "hidden": 8192,
+        "heads": 64,
+        "kv_heads": 64,
+        "layers": 48,
+        "ffn": 32768,
+        "attention": "mha",
+        "ffn_kind": "gelu",
+        "tied": true,
+        "vocab": 51200
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 512,
+        "per_node": 8,
+        "nics": 8,
+        "pcie_gbps": 32,
+        "nvlink_domain_size": 8,
+        "hbm_tbps": 2.039,
+        "hbm_gb": 80,
+        "bf16_tflops": 312,
+        "fp8_tflops": 312,
+        "nic_gbps": 25,
+        "nvlink_gbps": 300,
+        "use_curves": false,
+        "supports_mx": false
+      },
+      "training": {
+        "seq": 2048,
+        "global_batch": 1536,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 2,
+        "overlap": true,
+        "tp": 8,
+        "pp": 2,
+        "mbs": 1,
+        "zero": 0,
+        "sp": false,
+        "recompute": "full",
+        "schedule": "interleaved"
+      }
+    }
+  },
+  {
+    "id": "selene-76.1B",
+    "series": "selene",
+    "config": {
+      "name": "selene-76.1B",
+      "model": {
+        "name": "GPT 76.1B",
+        "hidden": 10240,
+        "heads": 80,
+        "kv_heads": 80,
+        "layers": 60,
+        "ffn": 40960,
+        "attention": "mha",
+        "ffn_kind": "gelu",
+        "tied": true,
+        "vocab": 51200
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 1024,
+        "per_node": 8,
+        "nics": 8,
+        "pcie_gbps": 32,
+        "nvlink_domain_size": 8,
+        "hbm_tbps": 2.039,
+        "hbm_gb": 80,
+        "bf16_tflops": 312,
+        "fp8_tflops": 312,
+        "nic_gbps": 25,
+        "nvlink_gbps": 300,
+        "use_curves": false,
+        "supports_mx": false
+      },
+      "training": {
+        "seq": 2048,
+        "global_batch": 1792,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 3,
+        "overlap": true,
+        "tp": 8,
+        "pp": 4,
+        "mbs": 1,
+        "zero": 0,
+        "sp": false,
+        "recompute": "full",
+        "schedule": "interleaved"
+      }
+    }
+  },
+  {
+    "id": "selene-145.6B",
+    "series": "selene",
+    "config": {
+      "name": "selene-145.6B",
+      "model": {
+        "name": "GPT 145.6B",
+        "hidden": 12288,
+        "heads": 96,
+        "kv_heads": 96,
+        "layers": 80,
+        "ffn": 49152,
+        "attention": "mha",
+        "ffn_kind": "gelu",
+        "tied": true,
+        "vocab": 51200
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 1536,
+        "per_node": 8,
+        "nics": 8,
+        "pcie_gbps": 32,
+        "nvlink_domain_size": 8,
+        "hbm_tbps": 2.039,
+        "hbm_gb": 80,
+        "bf16_tflops": 312,
+        "fp8_tflops": 312,
+        "nic_gbps": 25,
+        "nvlink_gbps": 300,
+        "use_curves": false,
+        "supports_mx": false
+      },
+      "training": {
+        "seq": 2048,
+        "global_batch": 2304,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 2,
+        "overlap": true,
+        "tp": 8,
+        "pp": 8,
+        "mbs": 1,
+        "zero": 0,
+        "sp": false,
+        "recompute": "full",
+        "schedule": "interleaved"
+      }
+    }
+  },
+  {
+    "id": "selene-310.1B",
+    "series": "selene",
+    "config": {
+      "name": "selene-310.1B",
+      "model": {
+        "name": "GPT 310.1B",
+        "hidden": 16384,
+        "heads": 128,
+        "kv_heads": 128,
+        "layers": 96,
+        "ffn": 65536,
+        "attention": "mha",
+        "ffn_kind": "gelu",
+        "tied": true,
+        "vocab": 51200
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 1920,
+        "per_node": 8,
+        "nics": 8,
+        "pcie_gbps": 32,
+        "nvlink_domain_size": 8,
+        "hbm_tbps": 2.039,
+        "hbm_gb": 80,
+        "bf16_tflops": 312,
+        "fp8_tflops": 312,
+        "nic_gbps": 25,
+        "nvlink_gbps": 300,
+        "use_curves": false,
+        "supports_mx": false
+      },
+      "training": {
+        "seq": 2048,
+        "global_batch": 2160,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 2,
+        "overlap": true,
+        "tp": 8,
+        "pp": 16,
+        "mbs": 1,
+        "zero": 0,
+        "sp": false,
+        "recompute": "full",
+        "schedule": "interleaved"
+      }
+    }
+  },
+  {
+    "id": "selene-529.6B",
+    "series": "selene",
+    "config": {
+      "name": "selene-529.6B",
+      "model": {
+        "name": "GPT 529.6B",
+        "hidden": 20480,
+        "heads": 128,
+        "kv_heads": 128,
+        "layers": 105,
+        "ffn": 81920,
+        "attention": "mha",
+        "ffn_kind": "gelu",
+        "tied": true,
+        "vocab": 51200
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 2520,
+        "per_node": 8,
+        "nics": 8,
+        "pcie_gbps": 32,
+        "nvlink_domain_size": 8,
+        "hbm_tbps": 2.039,
+        "hbm_gb": 80,
+        "bf16_tflops": 312,
+        "fp8_tflops": 312,
+        "nic_gbps": 25,
+        "nvlink_gbps": 300,
+        "use_curves": false,
+        "supports_mx": false
+      },
+      "training": {
+        "seq": 2048,
+        "global_batch": 2520,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 3,
+        "overlap": true,
+        "tp": 8,
+        "pp": 35,
+        "mbs": 1,
+        "zero": 0,
+        "sp": false,
+        "recompute": "full",
+        "schedule": "interleaved"
+      }
+    }
+  },
+  {
+    "id": "selene-1008B",
+    "series": "selene",
+    "config": {
+      "name": "selene-1008B",
+      "model": {
+        "name": "GPT 1008B",
+        "hidden": 25600,
+        "heads": 160,
+        "kv_heads": 160,
+        "layers": 128,
+        "ffn": 102400,
+        "attention": "mha",
+        "ffn_kind": "gelu",
+        "tied": true,
+        "vocab": 51200
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 3072,
+        "per_node": 8,
+        "nics": 8,
+        "pcie_gbps": 32,
+        "nvlink_domain_size": 8,
+        "hbm_tbps": 2.039,
+        "hbm_gb": 80,
+        "bf16_tflops": 312,
+        "fp8_tflops": 312,
+        "nic_gbps": 25,
+        "nvlink_gbps": 300,
+        "use_curves": false,
+        "supports_mx": false
+      },
+      "training": {
+        "seq": 2048,
+        "global_batch": 3072,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 2,
+        "overlap": true,
+        "tp": 8,
+        "pp": 64,
+        "mbs": 1,
+        "zero": 0,
+        "sp": false,
+        "recompute": "full",
+        "schedule": "interleaved"
+      }
+    }
+  },
+  {
+    "id": "bloom-jeanzay",
+    "series": "bloom",
+    "config": {
+      "name": "bloom-jeanzay",
+      "model": {
+        "name": "BLOOM 176B",
+        "hidden": 14336,
+        "heads": 112,
+        "kv_heads": 112,
+        "layers": 70,
+        "ffn": 57344,
+        "attention": "mha",
+        "ffn_kind": "gelu",
+        "tied": true,
+        "vocab": 250880
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 384,
+        "per_node": 8,
+        "nics": 4,
+        "pcie_gbps": 32,
+        "nvlink_domain_size": 8,
+        "hbm_tbps": 2.039,
+        "hbm_gb": 80,
+        "bf16_tflops": 312,
+        "fp8_tflops": 312,
+        "nic_gbps": 12.5,
+        "nvlink_gbps": 300,
+        "use_curves": false,
+        "supports_mx": false,
+        "cpu_gb": 512
+      },
+      "training": {
+        "seq": 2048,
+        "global_batch": 2048,
+        "precision": "bf16"
+      },
+      "strategy": {
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 1,
+        "overlap": true,
+        "tp": 4,
+        "pp": 12,
+        "mbs": 2,
+        "zero": 1,
+        "sp": false,
+        "recompute": "full",
+        "schedule": "1f1b"
+      }
+    }
+  }
+]

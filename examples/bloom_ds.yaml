@@ -1,0 +1,55 @@
+name: BLOOM 176B · Megatron-DeepSpeed
+model:
+  name: BLOOM 176B
+  hidden: 14336
+  heads: 112
+  layers: 70
+  kv_heads: 112
+  tied: true
+  vocab: 250880
+  attention: mha
+  ffn: 57344
+  ffn_kind: gelu
+hardware:
+  gpu: A100
+  gpus: 384
+  per_node: 8
+  nics: 4
+  pcie_gbps: 32
+  nvlink_domain_size: 8
+  hbm_tbps: 2.039
+  hbm_gb: 80
+  bf16_tflops: 312
+  fp8_tflops: 312
+  nic_gbps: 12.5
+  nvlink_gbps: 300
+  use_curves: false
+  supports_mx: false
+  cpu_gb: 512
+training:
+  seq: 2048
+  global_batch: 192
+  precision: bf16
+  framework: megatron_deepspeed
+strategy:
+  tp: 4
+  pp: 12
+  mbs: 1
+  zero: 1
+  sp: false
+  overlap: true
+  schedule: 1f1b
+  lengths:
+  - 5
+  - 6
+  - 6
+  - 6
+  - 6
+  - 6
+  - 6
+  - 6
+  - 6
+  - 6
+  - 6
+  - 5
+  recompute: full

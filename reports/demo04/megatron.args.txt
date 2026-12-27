@@ -1,0 +1,3 @@
+# Megatron Core 0.21.0 | Native
+# POSIX shell argument fragment. Merge with the original model and data recipe.
+--tensor-model-parallel-size 1 --pipeline-model-parallel-size 1 --context-parallel-size 1 --micro-batch-size 2 --global-batch-size 64 --seq-length 4096 --num-layers 12 --hidden-size 2048 --num-attention-heads 16 --ffn-hidden-size 5504 --swiglu --disable-bias-linear --untie-embeddings-and-output-weights --kv-channels 128 --group-query-attention --num-query-groups 4 --expert-model-parallel-size 1 --expert-tensor-parallel-size 1 --num-experts 8 --moe-router-topk 2 --moe-ffn-hidden-size 4096 --moe-token-dispatcher-type alltoall --bf16 --use-distributed-optimizer --overlap-grad-reduce --ddp-bucket-size 32000000 --overlap-param-gather

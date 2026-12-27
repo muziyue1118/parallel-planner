@@ -1,0 +1,94 @@
+{
+  "bio300-fp8_mx-ep1": {
+    "nominal_s": 0.7032277045969998,
+    "serial_s": 1.050419401974477,
+    "route_upper_s": 1.058755524914104,
+    "groups": [
+      {
+        "first": 0,
+        "issued": 32768.0,
+        "padded_upper": 34560
+      },
+      {
+        "first": 1,
+        "issued": 32768.0,
+        "padded_upper": 34560
+      },
+      {
+        "first": 31,
+        "issued": 32768.0,
+        "padded_upper": 34560
+      }
+    ],
+    "scope": "EP1 simulator only. Not a hardware guarantee. All traffic serialized."
+  },
+  "bio300-bf16-ep1": {
+    "nominal_s": 1.061400500074021,
+    "serial_s": 1.408913716788809,
+    "route_upper_s": 1.4257084326420972,
+    "groups": [
+      {
+        "first": 0,
+        "issued": 32768.0,
+        "padded_upper": 34560
+      },
+      {
+        "first": 1,
+        "issued": 32768.0,
+        "padded_upper": 34560
+      },
+      {
+        "first": 31,
+        "issued": 32768.0,
+        "padded_upper": 34560
+      }
+    ],
+    "scope": "EP1 simulator only. Not a hardware guarantee. All traffic serialized."
+  },
+  "bio200-fp8_mx-ep1": {
+    "nominal_s": 0.4382611288534233,
+    "serial_s": 0.6195284197310282,
+    "route_upper_s": 0.6246200844742047,
+    "groups": [
+      {
+        "first": 0,
+        "issued": 8192.0,
+        "padded_upper": 9984
+      },
+      {
+        "first": 1,
+        "issued": 8192.0,
+        "padded_upper": 9984
+      },
+      {
+        "first": 31,
+        "issued": 8192.0,
+        "padded_upper": 9984
+      }
+    ],
+    "scope": "EP1 simulator only. Not a hardware guarantee. All traffic serialized."
+  },
+  "bio200-bf16-ep1": {
+    "nominal_s": 0.4454560711075032,
+    "serial_s": 0.70797504161796,
+    "route_upper_s": 0.7183782358510419,
+    "groups": [
+      {
+        "first": 0,
+        "issued": 8192.0,
+        "padded_upper": 9984
+      },
+      {
+        "first": 1,
+        "issued": 8192.0,
+        "padded_upper": 9984
+      },
+      {
+        "first": 31,
+        "issued": 8192.0,
+        "padded_upper": 9984
+      }
+    ],
+    "scope": "EP1 simulator only. Not a hardware guarantee. All traffic serialized."
+  }
+}

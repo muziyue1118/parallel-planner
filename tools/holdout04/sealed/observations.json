@@ -1,0 +1,1293 @@
+{
+  "b300-ci-64": {
+    "trials": [
+      {
+        "path": "Cisco/results/Zeus_8xB300_SXM_288GB_multi_planar/gpt_oss_20b/result_1.txt",
+        "blocks": 17,
+        "steps": 6528,
+        "elapsed_ms": 1192181,
+        "step_time_s": 0.18262576593137253
+      },
+      {
+        "path": "Cisco/results/Zeus_8xB300_SXM_288GB_multi_planar/gpt_oss_20b/result_10.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 1267073,
+        "step_time_s": 0.18331495949074073
+      },
+      {
+        "path": "Cisco/results/Zeus_8xB300_SXM_288GB_multi_planar/gpt_oss_20b/result_2.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 1257113,
+        "step_time_s": 0.1818739872685185
+      },
+      {
+        "path": "Cisco/results/Zeus_8xB300_SXM_288GB_multi_planar/gpt_oss_20b/result_3.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 1267790,
+        "step_time_s": 0.1834186921296296
+      },
+      {
+        "path": "Cisco/results/Zeus_8xB300_SXM_288GB_multi_planar/gpt_oss_20b/result_4.txt",
+        "blocks": 17,
+        "steps": 6528,
+        "elapsed_ms": 1166562,
+        "step_time_s": 0.1787012867647059
+      },
+      {
+        "path": "Cisco/results/Zeus_8xB300_SXM_288GB_multi_planar/gpt_oss_20b/result_5.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 1246643,
+        "step_time_s": 0.18035923032407408
+      },
+      {
+        "path": "Cisco/results/Zeus_8xB300_SXM_288GB_multi_planar/gpt_oss_20b/result_6.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 1243402,
+        "step_time_s": 0.17989033564814816
+      },
+      {
+        "path": "Cisco/results/Zeus_8xB300_SXM_288GB_multi_planar/gpt_oss_20b/result_7.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 1247458,
+        "step_time_s": 0.1804771412037037
+      },
+      {
+        "path": "Cisco/results/Zeus_8xB300_SXM_288GB_multi_planar/gpt_oss_20b/result_8.txt",
+        "blocks": 17,
+        "steps": 6528,
+        "elapsed_ms": 1182050,
+        "step_time_s": 0.18107383578431374
+      },
+      {
+        "path": "Cisco/results/Zeus_8xB300_SXM_288GB_multi_planar/gpt_oss_20b/result_9.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 1245491,
+        "step_time_s": 0.1801925636574074
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.1807754884940087
+  },
+  "gb200-cw-72": {
+    "trials": [
+      {
+        "path": "CoreWeave/results/CoreWeave_GB200_18x4/gpt_oss_20b/result_0.txt",
+        "blocks": 16,
+        "steps": 5472,
+        "elapsed_ms": 803837,
+        "step_time_s": 0.1469000365497076
+      },
+      {
+        "path": "CoreWeave/results/CoreWeave_GB200_18x4/gpt_oss_20b/result_1.txt",
+        "blocks": 17,
+        "steps": 5814,
+        "elapsed_ms": 873131,
+        "step_time_s": 0.15017733058135532
+      },
+      {
+        "path": "CoreWeave/results/CoreWeave_GB200_18x4/gpt_oss_20b/result_2.txt",
+        "blocks": 17,
+        "steps": 5814,
+        "elapsed_ms": 857629,
+        "step_time_s": 0.1475110079119367
+      },
+      {
+        "path": "CoreWeave/results/CoreWeave_GB200_18x4/gpt_oss_20b/result_3.txt",
+        "blocks": 16,
+        "steps": 5472,
+        "elapsed_ms": 798288,
+        "step_time_s": 0.1458859649122807
+      },
+      {
+        "path": "CoreWeave/results/CoreWeave_GB200_18x4/gpt_oss_20b/result_4.txt",
+        "blocks": 17,
+        "steps": 5814,
+        "elapsed_ms": 849554,
+        "step_time_s": 0.1461221190230478
+      },
+      {
+        "path": "CoreWeave/results/CoreWeave_GB200_18x4/gpt_oss_20b/result_5.txt",
+        "blocks": 16,
+        "steps": 5472,
+        "elapsed_ms": 787771,
+        "step_time_s": 0.1439639985380117
+      },
+      {
+        "path": "CoreWeave/results/CoreWeave_GB200_18x4/gpt_oss_20b/result_6.txt",
+        "blocks": 18,
+        "steps": 6156,
+        "elapsed_ms": 881877,
+        "step_time_s": 0.14325487329434697
+      },
+      {
+        "path": "CoreWeave/results/CoreWeave_GB200_18x4/gpt_oss_20b/result_7.txt",
+        "blocks": 17,
+        "steps": 5814,
+        "elapsed_ms": 856239,
+        "step_time_s": 0.1472719298245614
+      },
+      {
+        "path": "CoreWeave/results/CoreWeave_GB200_18x4/gpt_oss_20b/result_8.txt",
+        "blocks": 17,
+        "steps": 5814,
+        "elapsed_ms": 859249,
+        "step_time_s": 0.14778964568283454
+      },
+      {
+        "path": "CoreWeave/results/CoreWeave_GB200_18x4/gpt_oss_20b/result_9.txt",
+        "blocks": 17,
+        "steps": 5814,
+        "elapsed_ms": 847752,
+        "step_time_s": 0.14581217750257996
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.1465110777863777
+  },
+  "b300-cr-128": {
+    "trials": [
+      {
+        "path": "Crusoe/results/crusoe_b300_n16_ngc26.04_nemo/gpt_oss_20b/result_0.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 844273,
+        "step_time_s": 0.191185009057971
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n16_ngc26.04_nemo/gpt_oss_20b/result_1.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 800976,
+        "step_time_s": 0.189625
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n16_ngc26.04_nemo/gpt_oss_20b/result_2.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 874295,
+        "step_time_s": 0.18973415798611112
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n16_ngc26.04_nemo/gpt_oss_20b/result_3.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 844828,
+        "step_time_s": 0.1913106884057971
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n16_ngc26.04_nemo/gpt_oss_20b/result_4.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 845899,
+        "step_time_s": 0.19155321557971017
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n16_ngc26.04_nemo/gpt_oss_20b/result_5.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 893410,
+        "step_time_s": 0.19388237847222223
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n16_ngc26.04_nemo/gpt_oss_20b/result_6.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 846394,
+        "step_time_s": 0.1916653079710145
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n16_ngc26.04_nemo/gpt_oss_20b/result_7.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 880935,
+        "step_time_s": 0.19117513020833335
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n16_ngc26.04_nemo/gpt_oss_20b/result_8.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 847507,
+        "step_time_s": 0.19191734601449276
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n16_ngc26.04_nemo/gpt_oss_20b/result_9.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 887928,
+        "step_time_s": 0.19269270833333335
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.19143195199275365
+  },
+  "b300-cr-64": {
+    "trials": [
+      {
+        "path": "Crusoe/results/crusoe_b300_n8_ngc26.04_nemo/gpt_oss_20b/result_0.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 1263907,
+        "step_time_s": 0.18285691550925925
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n8_ngc26.04_nemo/gpt_oss_20b/result_1.txt",
+        "blocks": 17,
+        "steps": 6528,
+        "elapsed_ms": 1197248,
+        "step_time_s": 0.18340196078431373
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n8_ngc26.04_nemo/gpt_oss_20b/result_2.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 1256327,
+        "step_time_s": 0.18176027199074074
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n8_ngc26.04_nemo/gpt_oss_20b/result_3.txt",
+        "blocks": 19,
+        "steps": 7296,
+        "elapsed_ms": 1343823,
+        "step_time_s": 0.1841862664473684
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n8_ngc26.04_nemo/gpt_oss_20b/result_4.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 1259829,
+        "step_time_s": 0.18226692708333334
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n8_ngc26.04_nemo/gpt_oss_20b/result_5.txt",
+        "blocks": 19,
+        "steps": 7296,
+        "elapsed_ms": 1339834,
+        "step_time_s": 0.1836395285087719
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n8_ngc26.04_nemo/gpt_oss_20b/result_6.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 1283831,
+        "step_time_s": 0.1857394386574074
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n8_ngc26.04_nemo/gpt_oss_20b/result_7.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 1258075,
+        "step_time_s": 0.18201316550925928
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n8_ngc26.04_nemo/gpt_oss_20b/result_8.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 1259800,
+        "step_time_s": 0.1822627314814815
+      },
+      {
+        "path": "Crusoe/results/crusoe_b300_n8_ngc26.04_nemo/gpt_oss_20b/result_9.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 1257574,
+        "step_time_s": 0.18194068287037038
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.18256192129629628
+  },
+  "vr200-nv-512": {
+    "trials": [
+      {
+        "path": "NVIDIA/results/hecate_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_0.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 278193,
+        "step_time_s": 0.06586008522727273
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_1.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 289927,
+        "step_time_s": 0.06565375905797101
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_2.txt",
+        "blocks": 21,
+        "steps": 4032,
+        "elapsed_ms": 266484,
+        "step_time_s": 0.0660922619047619
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_3.txt",
+        "blocks": 21,
+        "steps": 4032,
+        "elapsed_ms": 265690,
+        "step_time_s": 0.06589533730158731
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_4.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 278524,
+        "step_time_s": 0.06593844696969697
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_5.txt",
+        "blocks": 21,
+        "steps": 4032,
+        "elapsed_ms": 264896,
+        "step_time_s": 0.0656984126984127
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_6.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 278039,
+        "step_time_s": 0.06582362689393939
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_7.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 276534,
+        "step_time_s": 0.06546732954545455
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_8.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 278907,
+        "step_time_s": 0.06602911931818181
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_9.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 277943,
+        "step_time_s": 0.06580089962121212
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.06584185606060605
+  },
+  "vr200-nv-64": {
+    "trials": [
+      {
+        "path": "NVIDIA/results/hecate_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_0.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 642467,
+        "step_time_s": 0.15209919507575756
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_1.txt",
+        "blocks": 25,
+        "steps": 4800,
+        "elapsed_ms": 735441,
+        "step_time_s": 0.15321687499999997
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_2.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 647800,
+        "step_time_s": 0.15336174242424244
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_3.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 648410,
+        "step_time_s": 0.1535061553030303
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_4.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 678728,
+        "step_time_s": 0.15369746376811594
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_5.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 646740,
+        "step_time_s": 0.15311079545454548
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_6.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 674809,
+        "step_time_s": 0.152810009057971
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_7.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 704963,
+        "step_time_s": 0.15298676215277776
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_8.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 646791,
+        "step_time_s": 0.1531228693181818
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_9.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 719480,
+        "step_time_s": 0.15613715277777776
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.1531698721590909
+  },
+  "vr200-nv-8": {
+    "trials": [
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo/gpt_oss_20b/result_0.txt",
+        "blocks": 18,
+        "steps": 9216,
+        "elapsed_ms": 2764807,
+        "step_time_s": 0.3000007595486111
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo/gpt_oss_20b/result_1.txt",
+        "blocks": 18,
+        "steps": 9216,
+        "elapsed_ms": 2736627,
+        "step_time_s": 0.2969430338541667
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo/gpt_oss_20b/result_2.txt",
+        "blocks": 16,
+        "steps": 8192,
+        "elapsed_ms": 2431077,
+        "step_time_s": 0.2967623291015625
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo/gpt_oss_20b/result_3.txt",
+        "blocks": 15,
+        "steps": 7680,
+        "elapsed_ms": 2273302,
+        "step_time_s": 0.29600286458333336
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo/gpt_oss_20b/result_4.txt",
+        "blocks": 19,
+        "steps": 9728,
+        "elapsed_ms": 2831473,
+        "step_time_s": 0.2910642475328947
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo/gpt_oss_20b/result_5.txt",
+        "blocks": 16,
+        "steps": 8192,
+        "elapsed_ms": 2408518,
+        "step_time_s": 0.294008544921875
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo/gpt_oss_20b/result_6.txt",
+        "blocks": 17,
+        "steps": 8704,
+        "elapsed_ms": 2596014,
+        "step_time_s": 0.29825528492647063
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo/gpt_oss_20b/result_7.txt",
+        "blocks": 16,
+        "steps": 8192,
+        "elapsed_ms": 2420871,
+        "step_time_s": 0.2955164794921875
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo/gpt_oss_20b/result_8.txt",
+        "blocks": 17,
+        "steps": 8704,
+        "elapsed_ms": 2564467,
+        "step_time_s": 0.294630859375
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo/gpt_oss_20b/result_9.txt",
+        "blocks": 16,
+        "steps": 8192,
+        "elapsed_ms": 2430842,
+        "step_time_s": 0.296733642578125
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.29636825358072916
+  },
+  "vr200-nv-8-plus": {
+    "trials": [
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo_plus/gpt_oss_20b/result_0.txt",
+        "blocks": 17,
+        "steps": 8704,
+        "elapsed_ms": 2063690,
+        "step_time_s": 0.23709673713235294
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo_plus/gpt_oss_20b/result_1.txt",
+        "blocks": 18,
+        "steps": 9216,
+        "elapsed_ms": 2193812,
+        "step_time_s": 0.23804383680555555
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo_plus/gpt_oss_20b/result_2.txt",
+        "blocks": 17,
+        "steps": 8704,
+        "elapsed_ms": 2059340,
+        "step_time_s": 0.23659696691176468
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo_plus/gpt_oss_20b/result_3.txt",
+        "blocks": 17,
+        "steps": 8704,
+        "elapsed_ms": 2080300,
+        "step_time_s": 0.2390050551470588
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo_plus/gpt_oss_20b/result_4.txt",
+        "blocks": 17,
+        "steps": 8704,
+        "elapsed_ms": 2078223,
+        "step_time_s": 0.2387664292279412
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo_plus/gpt_oss_20b/result_5.txt",
+        "blocks": 18,
+        "steps": 9216,
+        "elapsed_ms": 2204424,
+        "step_time_s": 0.2391953125
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo_plus/gpt_oss_20b/result_6.txt",
+        "blocks": 16,
+        "steps": 8192,
+        "elapsed_ms": 1965921,
+        "step_time_s": 0.2399805908203125
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo_plus/gpt_oss_20b/result_7.txt",
+        "blocks": 17,
+        "steps": 8704,
+        "elapsed_ms": 2068068,
+        "step_time_s": 0.23759972426470588
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo_plus/gpt_oss_20b/result_8.txt",
+        "blocks": 17,
+        "steps": 8704,
+        "elapsed_ms": 2085048,
+        "step_time_s": 0.23955055147058824
+      },
+      {
+        "path": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo_plus/gpt_oss_20b/result_9.txt",
+        "blocks": 16,
+        "steps": 8192,
+        "elapsed_ms": 1952734,
+        "step_time_s": 0.238370849609375
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.23856863941865808
+  },
+  "gb300-nv-512": {
+    "trials": [
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_0.txt",
+        "blocks": 21,
+        "steps": 4032,
+        "elapsed_ms": 334097,
+        "step_time_s": 0.08286135912698413
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_1.txt",
+        "blocks": 21,
+        "steps": 4032,
+        "elapsed_ms": 330774,
+        "step_time_s": 0.08203720238095238
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_2.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 378273,
+        "step_time_s": 0.08209049479166668
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_3.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 358278,
+        "step_time_s": 0.08113179347826087
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_4.txt",
+        "blocks": 25,
+        "steps": 4800,
+        "elapsed_ms": 388916,
+        "step_time_s": 0.08102416666666667
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_5.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 421883,
+        "step_time_s": 0.09155447048611111
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_6.txt",
+        "blocks": 26,
+        "steps": 4992,
+        "elapsed_ms": 400803,
+        "step_time_s": 0.0802890625
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_7.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 341481,
+        "step_time_s": 0.08084303977272726
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_8.txt",
+        "blocks": 20,
+        "steps": 3840,
+        "elapsed_ms": 313038,
+        "step_time_s": 0.0815203125
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu512_ngc26.09_nemo/gpt_oss_20b/result_9.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 359800,
+        "step_time_s": 0.08147644927536231
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.08149838088768116
+  },
+  "gb300-nv-64": {
+    "trials": [
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_0.txt",
+        "blocks": 27,
+        "steps": 5184,
+        "elapsed_ms": 1179385,
+        "step_time_s": 0.2275048225308642
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_1.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1005139,
+        "step_time_s": 0.2276129981884058
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_2.txt",
+        "blocks": 25,
+        "steps": 4800,
+        "elapsed_ms": 1091510,
+        "step_time_s": 0.22739791666666667
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_3.txt",
+        "blocks": 26,
+        "steps": 4992,
+        "elapsed_ms": 1134797,
+        "step_time_s": 0.22732311698717947
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_4.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1017153,
+        "step_time_s": 0.2303335597826087
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_5.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1046440,
+        "step_time_s": 0.2270920138888889
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_6.txt",
+        "blocks": 26,
+        "steps": 4992,
+        "elapsed_ms": 1133040,
+        "step_time_s": 0.22697115384615385
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_7.txt",
+        "blocks": 26,
+        "steps": 4992,
+        "elapsed_ms": 1132316,
+        "step_time_s": 0.2268261217948718
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_8.txt",
+        "blocks": 26,
+        "steps": 4992,
+        "elapsed_ms": 1140316,
+        "step_time_s": 0.2284286858974359
+      },
+      {
+        "path": "NVIDIA/results/theia-jhb_ngpu64_ngc26.09_nemo/gpt_oss_20b/result_9.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1005870,
+        "step_time_s": 0.22777853260869566
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.22745136959876544
+  },
+  "gb300-ne-64": {
+    "trials": [
+      {
+        "path": "Nebius/results/nebius_gb300_n16/gpt_oss_20b/result_01.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1003778,
+        "step_time_s": 0.22730480072463768
+      },
+      {
+        "path": "Nebius/results/nebius_gb300_n16/gpt_oss_20b/result_02.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1003896,
+        "step_time_s": 0.22733152173913043
+      },
+      {
+        "path": "Nebius/results/nebius_gb300_n16/gpt_oss_20b/result_03.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1047031,
+        "step_time_s": 0.22722026909722223
+      },
+      {
+        "path": "Nebius/results/nebius_gb300_n16/gpt_oss_20b/result_04.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1003844,
+        "step_time_s": 0.2273197463768116
+      },
+      {
+        "path": "Nebius/results/nebius_gb300_n16/gpt_oss_20b/result_05.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1047716,
+        "step_time_s": 0.2273689236111111
+      },
+      {
+        "path": "Nebius/results/nebius_gb300_n16/gpt_oss_20b/result_06.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1003309,
+        "step_time_s": 0.22719859601449274
+      },
+      {
+        "path": "Nebius/results/nebius_gb300_n16/gpt_oss_20b/result_07.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1046824,
+        "step_time_s": 0.22717534722222224
+      },
+      {
+        "path": "Nebius/results/nebius_gb300_n16/gpt_oss_20b/result_08.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1004470,
+        "step_time_s": 0.2274615036231884
+      },
+      {
+        "path": "Nebius/results/nebius_gb300_n16/gpt_oss_20b/result_09.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1047408,
+        "step_time_s": 0.22730208333333335
+      },
+      {
+        "path": "Nebius/results/nebius_gb300_n16/gpt_oss_20b/result_10.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1046555,
+        "step_time_s": 0.22711697048611112
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.2273034420289855
+  },
+  "vr200-ne-64": {
+    "trials": [
+      {
+        "path": "Nebius/results/nebius_vr200_n16/gpt_oss_20b/result_01.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 613141,
+        "step_time_s": 0.13884533514492753
+      },
+      {
+        "path": "Nebius/results/nebius_vr200_n16/gpt_oss_20b/result_02.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 579372,
+        "step_time_s": 0.13716193181818181
+      },
+      {
+        "path": "Nebius/results/nebius_vr200_n16/gpt_oss_20b/result_03.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 641698,
+        "step_time_s": 0.13925737847222222
+      },
+      {
+        "path": "Nebius/results/nebius_vr200_n16/gpt_oss_20b/result_04.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 610403,
+        "step_time_s": 0.1382253170289855
+      },
+      {
+        "path": "Nebius/results/nebius_vr200_n16/gpt_oss_20b/result_05.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 636937,
+        "step_time_s": 0.13822417534722223
+      },
+      {
+        "path": "Nebius/results/nebius_vr200_n16/gpt_oss_20b/result_06.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 611240,
+        "step_time_s": 0.1384148550724638
+      },
+      {
+        "path": "Nebius/results/nebius_vr200_n16/gpt_oss_20b/result_07.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 607346,
+        "step_time_s": 0.1375330615942029
+      },
+      {
+        "path": "Nebius/results/nebius_vr200_n16/gpt_oss_20b/result_08.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 615912,
+        "step_time_s": 0.13947282608695652
+      },
+      {
+        "path": "Nebius/results/nebius_vr200_n16/gpt_oss_20b/result_09.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 610090,
+        "step_time_s": 0.13815443840579708
+      },
+      {
+        "path": "Nebius/results/nebius_vr200_n16/gpt_oss_20b/result_10.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 634745,
+        "step_time_s": 0.13774848090277778
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.13822474618810388
+  },
+  "b200-uf-128": {
+    "trials": [
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n16/gpt_oss_20b/result_0.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 1120888,
+        "step_time_s": 0.26536174242424243
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n16/gpt_oss_20b/result_1.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1202003,
+        "step_time_s": 0.2608513454861111
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n16/gpt_oss_20b/result_2.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1163790,
+        "step_time_s": 0.2635394021739131
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n16/gpt_oss_20b/result_3.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1231022,
+        "step_time_s": 0.2671488715277778
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n16/gpt_oss_20b/result_4.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1158610,
+        "step_time_s": 0.2623663949275363
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n16/gpt_oss_20b/result_5.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1166064,
+        "step_time_s": 0.26405434782608694
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n16/gpt_oss_20b/result_6.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1148385,
+        "step_time_s": 0.2600509510869565
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n16/gpt_oss_20b/result_7.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1167409,
+        "step_time_s": 0.26435892210144923
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n16/gpt_oss_20b/result_8.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 1123778,
+        "step_time_s": 0.266045928030303
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n16/gpt_oss_20b/result_9.txt",
+        "blocks": 22,
+        "steps": 4224,
+        "elapsed_ms": 1125197,
+        "step_time_s": 0.266381865530303
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.26420663496376806
+  },
+  "b200-uf-16": {
+    "trials": [
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n2/gpt_oss_20b/result_0.txt",
+        "blocks": 15,
+        "steps": 11520,
+        "elapsed_ms": 3477179,
+        "step_time_s": 0.3018384548611111
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n2/gpt_oss_20b/result_1.txt",
+        "blocks": 16,
+        "steps": 12288,
+        "elapsed_ms": 3602992,
+        "step_time_s": 0.2932122395833333
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n2/gpt_oss_20b/result_2.txt",
+        "blocks": 16,
+        "steps": 12288,
+        "elapsed_ms": 3692138,
+        "step_time_s": 0.3004669596354167
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n2/gpt_oss_20b/result_3.txt",
+        "blocks": 14,
+        "steps": 10752,
+        "elapsed_ms": 3209805,
+        "step_time_s": 0.2985309709821428
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n2/gpt_oss_20b/result_4.txt",
+        "blocks": 16,
+        "steps": 12288,
+        "elapsed_ms": 3631109,
+        "step_time_s": 0.2955004069010417
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n2/gpt_oss_20b/result_5.txt",
+        "blocks": 16,
+        "steps": 12288,
+        "elapsed_ms": 3669010,
+        "step_time_s": 0.29858479817708333
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n2/gpt_oss_20b/result_6.txt",
+        "blocks": 15,
+        "steps": 11520,
+        "elapsed_ms": 3477243,
+        "step_time_s": 0.30184401041666664
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n2/gpt_oss_20b/result_7.txt",
+        "blocks": 16,
+        "steps": 12288,
+        "elapsed_ms": 3668652,
+        "step_time_s": 0.2985556640625
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n2/gpt_oss_20b/result_8.txt",
+        "blocks": 15,
+        "steps": 11520,
+        "elapsed_ms": 3429987,
+        "step_time_s": 0.29774192708333336
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n2/gpt_oss_20b/result_9.txt",
+        "blocks": 15,
+        "steps": 11520,
+        "elapsed_ms": 3380247,
+        "step_time_s": 0.29342421875
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.29854331752232144
+  },
+  "b200-uf-256": {
+    "trials": [
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n32/gpt_oss_20b/result_0.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1231054,
+        "step_time_s": 0.2671558159722222
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n32/gpt_oss_20b/result_1.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1244580,
+        "step_time_s": 0.2700911458333333
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n32/gpt_oss_20b/result_2.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1259858,
+        "step_time_s": 0.2734066840277778
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n32/gpt_oss_20b/result_3.txt",
+        "blocks": 25,
+        "steps": 4800,
+        "elapsed_ms": 1279735,
+        "step_time_s": 0.2666114583333334
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n32/gpt_oss_20b/result_4.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1228383,
+        "step_time_s": 0.2781664402173913
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n32/gpt_oss_20b/result_5.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1253128,
+        "step_time_s": 0.27194618055555553
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n32/gpt_oss_20b/result_6.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1173292,
+        "step_time_s": 0.25462065972222225
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n32/gpt_oss_20b/result_7.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1217204,
+        "step_time_s": 0.2641501736111111
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n32/gpt_oss_20b/result_8.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1250041,
+        "step_time_s": 0.27127625868055555
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n32/gpt_oss_20b/result_9.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1243372,
+        "step_time_s": 0.2698289930555555
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.2699600694444444
+  },
+  "b200-uf-32": {
+    "trials": [
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n4/gpt_oss_20b/result_0.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 2042601,
+        "step_time_s": 0.29551519097222223
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n4/gpt_oss_20b/result_1.txt",
+        "blocks": 19,
+        "steps": 7296,
+        "elapsed_ms": 2245823,
+        "step_time_s": 0.3078156524122807
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n4/gpt_oss_20b/result_2.txt",
+        "blocks": 19,
+        "steps": 7296,
+        "elapsed_ms": 2177925,
+        "step_time_s": 0.2985094572368421
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n4/gpt_oss_20b/result_3.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 2057504,
+        "step_time_s": 0.2976712962962963
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n4/gpt_oss_20b/result_5.txt",
+        "blocks": 17,
+        "steps": 6528,
+        "elapsed_ms": 1966193,
+        "step_time_s": 0.30119378063725494
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n4/gpt_oss_20b/result_6.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 2068050,
+        "step_time_s": 0.29919704861111107
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n4/gpt_oss_20b/result_7.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 2104297,
+        "step_time_s": 0.3044411168981482
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n4/gpt_oss_20b/result_8.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 2072626,
+        "step_time_s": 0.29985908564814817
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n4/gpt_oss_20b/result_9.txt",
+        "blocks": 18,
+        "steps": 6912,
+        "elapsed_ms": 2088915,
+        "step_time_s": 0.30221571180555556
+      }
+    ],
+    "failed": [
+      "University-of-Florida/results/hpg.dgxb200x8.n4/gpt_oss_20b/result_4.txt"
+    ],
+    "step_time_s": 0.29985908564814817
+  },
+  "b200-uf-64": {
+    "trials": [
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n8/gpt_oss_20b/result_0.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1453548,
+        "step_time_s": 0.3154401041666667
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n8/gpt_oss_20b/result_1.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1443805,
+        "step_time_s": 0.31332573784722223
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n8/gpt_oss_20b/result_2.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1414797,
+        "step_time_s": 0.3070305989583333
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n8/gpt_oss_20b/result_3.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1405436,
+        "step_time_s": 0.31825996376811594
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n8/gpt_oss_20b/result_4.txt",
+        "blocks": 24,
+        "steps": 4608,
+        "elapsed_ms": 1441714,
+        "step_time_s": 0.31287196180555554
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n8/gpt_oss_20b/result_5.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1397451,
+        "step_time_s": 0.3164517663043478
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n8/gpt_oss_20b/result_6.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1363471,
+        "step_time_s": 0.30875701992753624
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n8/gpt_oss_20b/result_7.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1363103,
+        "step_time_s": 0.30867368659420286
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n8/gpt_oss_20b/result_8.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1407865,
+        "step_time_s": 0.318810009057971
+      },
+      {
+        "path": "University-of-Florida/results/hpg.dgxb200x8.n8/gpt_oss_20b/result_9.txt",
+        "blocks": 23,
+        "steps": 4416,
+        "elapsed_ms": 1393739,
+        "step_time_s": 0.3156111865942029
+      }
+    ],
+    "failed": [],
+    "step_time_s": 0.3143829210069444
+  },
+  "mint-olmoe": {
+    "step_time_s": 3.438,
+    "tokens_per_s": 76255
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Llama 3 70B / 64×H100",
+  "model": {
+    "name": "Llama 3 70B",
+    "hidden": 8192,
+    "heads": 64,
+    "kv_heads": 8,
+    "ffn": 28672,
+    "layers": 80,
+    "vocab": 128256,
+    "tied": false
+  },
+  "hardware": {
+    "gpu": "H100",
+    "gpus": 64
+  },
+  "training": {
+    "seq": 8192,
+    "global_batch": 128,
+    "precision": "fp8"
+  },
+  "strategy": {
+    "tp": 4,
+    "pp": 8,
+    "cp": 1,
+    "ep": 1,
+    "vp": 5,
+    "mbs": 1,
+    "zero": 1,
+    "schedule": "interleaved"
+  },
+  "evidence": {
+    "category": "benchmark",
+    "unit": "tokens/s/GPU",
+    "observed": 1602,
+    "source": "https://docs.nvidia.com/nemo/megatron-bridge/0.5.0/performance-summary-archive.html",
+    "note": "NeMo 25.11，FP8-CS，GA 64。ZeRO-1、分块布局和重算为建模假设。"
+  }
+}

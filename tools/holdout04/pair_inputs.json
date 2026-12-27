@@ -1,0 +1,132 @@
+[
+  {
+    "id": "olmo-none",
+    "series": "recompute",
+    "source": "https://arxiv.org/pdf/2611.18956#page=103",
+    "config": {
+      "model": {
+        "name": "Olmo-core development 3.172B / 13.037B (approx.)",
+        "hidden": 4096,
+        "heads": 32,
+        "kv_heads": 8,
+        "head_dim": 128,
+        "ffn": 20480,
+        "moe_ffn": 4096,
+        "moe_start": 1,
+        "layers": 8,
+        "vocab": 100352,
+        "experts": 32,
+        "topk": 4,
+        "shared_experts": 1,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "B300",
+        "gpus": 4,
+        "per_node": 8,
+        "nics": 8,
+        "nic_gbps": 100,
+        "pcie_gbps": 64,
+        "nvlink_domain_size": 8,
+        "nvlink_gbps": 956.25,
+        "hbm_gb": 288.40034304,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2250,
+        "sms": 148,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 64,
+        "seq": 8192,
+        "precision": "bf16",
+        "grad_bytes": 4,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused"
+        },
+        "runtime": {
+          "expert_dispatch_syncs": 0
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 4,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 2,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none"
+      }
+    }
+  },
+  {
+    "id": "olmo-full",
+    "series": "recompute",
+    "source": "https://arxiv.org/pdf/2611.18956#page=103",
+    "config": {
+      "model": {
+        "name": "Olmo-core development 3.172B / 13.037B (approx.)",
+        "hidden": 4096,
+        "heads": 32,
+        "kv_heads": 8,
+        "head_dim": 128,
+        "ffn": 20480,
+        "moe_ffn": 4096,
+        "moe_start": 1,
+        "layers": 8,
+        "vocab": 100352,
+        "experts": 32,
+        "topk": 4,
+        "shared_experts": 1,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "B300",
+        "gpus": 4,
+        "per_node": 8,
+        "nics": 8,
+        "nic_gbps": 100,
+        "pcie_gbps": 64,
+        "nvlink_domain_size": 8,
+        "nvlink_gbps": 956.25,
+        "hbm_gb": 288.40034304,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2250,
+        "sms": 148,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 64,
+        "seq": 8192,
+        "precision": "bf16",
+        "grad_bytes": 4,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused"
+        },
+        "runtime": {
+          "expert_dispatch_syncs": 0
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 4,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 2,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "full"
+      }
+    }
+  }
+]

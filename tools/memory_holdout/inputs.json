@@ -1,0 +1,551 @@
+[
+  {
+    "id": "bloom-1",
+    "series": "bloom",
+    "config": {
+      "name": "bloom-1",
+      "model": {
+        "name": "BLOOM 176B",
+        "hidden": 14336,
+        "heads": 112,
+        "layers": 70,
+        "kv_heads": 112,
+        "tied": true,
+        "vocab": 250880,
+        "attention": "mha",
+        "ffn": 57344,
+        "ffn_kind": "gelu"
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 384,
+        "per_node": 8,
+        "nics": 4,
+        "pcie_gbps": 32,
+        "nvlink_domain_size": 8,
+        "hbm_tbps": 2.039,
+        "hbm_gb": 80,
+        "bf16_tflops": 312,
+        "fp8_tflops": 312,
+        "nic_gbps": 12.5,
+        "nvlink_gbps": 300,
+        "use_curves": false,
+        "supports_mx": false,
+        "cpu_gb": 512
+      },
+      "training": {
+        "seq": 2048,
+        "global_batch": 192,
+        "precision": "bf16"
+      },
+      "strategy": {
+        "tp": 4,
+        "pp": 12,
+        "mbs": 1,
+        "zero": 1,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "lengths": [
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5
+        ],
+        "recompute": "full"
+      }
+    }
+  },
+  {
+    "id": "bloom-21681",
+    "series": "bloom",
+    "config": {
+      "name": "bloom-21681",
+      "model": {
+        "name": "BLOOM 176B",
+        "hidden": 14336,
+        "heads": 112,
+        "layers": 70,
+        "kv_heads": 112,
+        "tied": true,
+        "vocab": 250880,
+        "attention": "mha",
+        "ffn": 57344,
+        "ffn_kind": "gelu"
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 384,
+        "per_node": 8,
+        "nics": 4,
+        "pcie_gbps": 32,
+        "nvlink_domain_size": 8,
+        "hbm_tbps": 2.039,
+        "hbm_gb": 80,
+        "bf16_tflops": 312,
+        "fp8_tflops": 312,
+        "nic_gbps": 12.5,
+        "nvlink_gbps": 300,
+        "use_curves": false,
+        "supports_mx": false,
+        "cpu_gb": 512
+      },
+      "training": {
+        "seq": 2048,
+        "global_batch": 2048,
+        "precision": "bf16"
+      },
+      "strategy": {
+        "tp": 4,
+        "pp": 12,
+        "mbs": 2,
+        "zero": 1,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "lengths": [
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5
+        ],
+        "recompute": "full"
+      }
+    }
+  },
+  {
+    "id": "ds-gpt2-1.5-z0",
+    "series": "deepspeed",
+    "config": {
+      "name": "ds-gpt2-1.5-z0",
+      "model": {
+        "name": "GPT-2 1.5B",
+        "hidden": 1600,
+        "heads": 16,
+        "layers": 48,
+        "kv_heads": 16,
+        "tied": true,
+        "vocab": 50304,
+        "attention": "mha",
+        "ffn": 6400,
+        "ffn_kind": "gelu"
+      },
+      "hardware": {
+        "gpu": "V100",
+        "gpus": 8,
+        "per_node": 8,
+        "hbm_gb": 34.359738368,
+        "hbm_tbps": 0.9,
+        "bf16_tflops": 125,
+        "fp8_tflops": 125,
+        "nvlink_gbps": 150,
+        "pcie_gbps": 16,
+        "nic_gbps": 12.5,
+        "use_curves": false,
+        "supports_mx": false,
+        "sms": 80
+      },
+      "training": {
+        "seq": 1024,
+        "global_batch": 8,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "bucket_mb": 1000,
+        "recompute": "none"
+      }
+    }
+  },
+  {
+    "id": "ds-gpt2-1.5-z1",
+    "series": "deepspeed",
+    "config": {
+      "name": "ds-gpt2-1.5-z1",
+      "model": {
+        "name": "GPT-2 1.5B",
+        "hidden": 1600,
+        "heads": 16,
+        "layers": 48,
+        "kv_heads": 16,
+        "tied": true,
+        "vocab": 50304,
+        "attention": "mha",
+        "ffn": 6400,
+        "ffn_kind": "gelu"
+      },
+      "hardware": {
+        "gpu": "V100",
+        "gpus": 8,
+        "per_node": 8,
+        "hbm_gb": 34.359738368,
+        "hbm_tbps": 0.9,
+        "bf16_tflops": 125,
+        "fp8_tflops": 125,
+        "nvlink_gbps": 150,
+        "pcie_gbps": 16,
+        "nic_gbps": 12.5,
+        "use_curves": false,
+        "supports_mx": false,
+        "sms": 80
+      },
+      "training": {
+        "seq": 1024,
+        "global_batch": 8,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "mbs": 1,
+        "zero": 1,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "bucket_mb": 1000,
+        "recompute": "none"
+      }
+    }
+  },
+  {
+    "id": "ds-gpt2-10-z2",
+    "series": "deepspeed",
+    "config": {
+      "name": "ds-gpt2-10-z2",
+      "model": {
+        "name": "GPT-2 10B",
+        "hidden": 4096,
+        "heads": 32,
+        "layers": 50,
+        "kv_heads": 32,
+        "tied": true,
+        "vocab": 50304,
+        "attention": "mha",
+        "ffn": 16384,
+        "ffn_kind": "gelu"
+      },
+      "hardware": {
+        "gpu": "V100",
+        "gpus": 32,
+        "per_node": 8,
+        "hbm_gb": 34.359738368,
+        "hbm_tbps": 0.9,
+        "bf16_tflops": 125,
+        "fp8_tflops": 125,
+        "nvlink_gbps": 150,
+        "pcie_gbps": 16,
+        "nic_gbps": 12.5,
+        "use_curves": false,
+        "supports_mx": false,
+        "sms": 80
+      },
+      "training": {
+        "seq": 1024,
+        "global_batch": 32,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "mbs": 1,
+        "zero": 2,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "bucket_mb": 1000,
+        "recompute": "full"
+      }
+    }
+  },
+  {
+    "id": "llmem-opt",
+    "series": "llmem",
+    "config": {
+      "name": "llmem-opt",
+      "model": {
+        "name": "OPT 1.3B",
+        "hidden": 2048,
+        "heads": 32,
+        "layers": 24,
+        "kv_heads": 32,
+        "tied": true,
+        "vocab": 50272,
+        "attention": "mha",
+        "ffn": 8192,
+        "ffn_kind": "gelu"
+      },
+      "hardware": {
+        "gpu": "V100",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 17.179869184,
+        "hbm_tbps": 0.9,
+        "bf16_tflops": 125,
+        "fp8_tflops": 125,
+        "nvlink_gbps": 150,
+        "pcie_gbps": 16,
+        "nic_gbps": 12.5,
+        "use_curves": false,
+        "supports_mx": false,
+        "sms": 80
+      },
+      "training": {
+        "seq": 512,
+        "global_batch": 1,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "full"
+      }
+    }
+  },
+  {
+    "id": "llmem-bloom",
+    "series": "llmem",
+    "config": {
+      "name": "llmem-bloom",
+      "model": {
+        "name": "BLOOM 1.1B",
+        "hidden": 1536,
+        "heads": 16,
+        "layers": 24,
+        "kv_heads": 16,
+        "tied": true,
+        "vocab": 250880,
+        "attention": "mha",
+        "ffn": 6144,
+        "ffn_kind": "gelu"
+      },
+      "hardware": {
+        "gpu": "V100",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 17.179869184,
+        "hbm_tbps": 0.9,
+        "bf16_tflops": 125,
+        "fp8_tflops": 125,
+        "nvlink_gbps": 150,
+        "pcie_gbps": 16,
+        "nic_gbps": 12.5,
+        "use_curves": false,
+        "supports_mx": false,
+        "sms": 80
+      },
+      "training": {
+        "seq": 512,
+        "global_batch": 1,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "full"
+      }
+    }
+  },
+  {
+    "id": "llmem-biogpt",
+    "series": "llmem",
+    "config": {
+      "name": "llmem-biogpt",
+      "model": {
+        "name": "BioGPT Large",
+        "hidden": 1600,
+        "heads": 25,
+        "layers": 48,
+        "kv_heads": 25,
+        "tied": true,
+        "vocab": 57717,
+        "attention": "mha",
+        "ffn": 6400,
+        "ffn_kind": "gelu"
+      },
+      "hardware": {
+        "gpu": "V100",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 17.179869184,
+        "hbm_tbps": 0.9,
+        "bf16_tflops": 125,
+        "fp8_tflops": 125,
+        "nvlink_gbps": 150,
+        "pcie_gbps": 16,
+        "nic_gbps": 12.5,
+        "use_curves": false,
+        "supports_mx": false,
+        "sms": 80
+      },
+      "training": {
+        "seq": 512,
+        "global_batch": 1,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "full"
+      }
+    }
+  },
+  {
+    "id": "llmem-neo",
+    "series": "llmem",
+    "config": {
+      "name": "llmem-neo",
+      "model": {
+        "name": "GPT-Neo 1.3B",
+        "hidden": 2048,
+        "heads": 16,
+        "layers": [
+          {
+            "window": 0
+          },
+          {
+            "window": 256
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 256
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 256
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 256
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 256
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 256
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 256
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 256
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 256
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 256
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 256
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 256
+          }
+        ],
+        "kv_heads": 16,
+        "tied": true,
+        "vocab": 50257,
+        "attention": "mha",
+        "ffn": 8192,
+        "ffn_kind": "gelu"
+      },
+      "hardware": {
+        "gpu": "V100",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 17.179869184,
+        "hbm_tbps": 0.9,
+        "bf16_tflops": 125,
+        "fp8_tflops": 125,
+        "nvlink_gbps": 150,
+        "pcie_gbps": 16,
+        "nic_gbps": 12.5,
+        "use_curves": false,
+        "supports_mx": false,
+        "sms": 80
+      },
+      "training": {
+        "seq": 512,
+        "global_batch": 1,
+        "precision": "fp16"
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "full"
+      }
+    }
+  }
+]

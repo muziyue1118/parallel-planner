@@ -1,0 +1,2028 @@
+{
+  "result": {
+    "time": 0.8555177258856428,
+    "peak_bytes": 62034150016,
+    "stage_peaks": [
+      62034150016
+    ],
+    "host_peaks": [
+      0.0
+    ],
+    "serial_time": 0.8948825772752725,
+    "zero_time": 0.6551292838464661,
+    "fixed_order_exposure": {
+      "tp": 0.012680567804975063,
+      "dp": 0.17344940734880654
+    },
+    "fixed_layout_floors": {
+      "scheduled_path": 0.8555177258856428,
+      "compute_lane": 0.6551292838464661,
+      "nvlink_lane": 0.06630388608,
+      "nic_lane": 0.17344940734880657,
+      "pcie_lane": 0.0
+    },
+    "link_occupancy_seconds": {
+      "tp": 0.06630388608,
+      "dp": 0.17344940734880657
+    },
+    "traffic": {
+      "tp": 22146711552.0,
+      "dp": 5033656320.0
+    },
+    "compute_busy": [
+      0.6693877507318612
+    ],
+    "contention_time": [
+      0.014258466885395428
+    ],
+    "checks": {
+      "dependencies": true,
+      "exclusive_lanes": true,
+      "tasks": 28
+    },
+    "host_issue_seconds_sum": 0.0018781915678524374,
+    "memory_profile": {
+      "stage_peaks": [
+        62034150016
+      ],
+      "peak_bytes": 62034150016,
+      "stages": [
+        {
+          "stage": 0,
+          "layers": 16,
+          "inflight": 1,
+          "params": 671156224,
+          "owned_params": 671156224,
+          "resident": {
+            "bf16_params": 1342312448,
+            "fp32_grad": 2684624896,
+            "master": 2684624896,
+            "adam_moments": 5369249792,
+            "ddp_bucket": 1342312448,
+            "tp_buffers": 268435456,
+            "rotary": 8388608,
+            "cublas": 67108864
+          },
+          "state_bytes": 13767057408,
+          "live_tape_bytes": 27952940160,
+          "phases": {
+            "forward": 41921324160,
+            "loss": 59034150016,
+            "head_backward": 46619010176,
+            "decoder_backward": 42391090304,
+            "accumulated_grad": 15109369856,
+            "optimizer": 13767057408
+          },
+          "binding": "loss",
+          "peak_allocated_bytes": 59034150016,
+          "peak_bytes": 62034150016,
+          "optimistic_bytes": 61899866752,
+          "conservative_bytes": 67671429760
+        }
+      ],
+      "lengths": [
+        16
+      ],
+      "bandwidth_probe_bytes": 5704253440,
+      "reserve_bytes": 3000000000,
+      "reported_alloc_bytes": 13767057408,
+      "optimistic_bytes": 61899866752,
+      "conservative_bytes": 67671429760,
+      "activation_per_layer": {
+        "norm_inputs_and_outputs": 268435456,
+        "query_and_kv": 201326592,
+        "mha_view_retention": 134217728,
+        "attention_out": 67108864,
+        "swiglu": 1073741824,
+        "rms_statistics": 131072,
+        "attention_lse": 2097152,
+        "cu_seqlens": 72
+      },
+      "activation_bytes": 1747058760
+    },
+    "memory_risk": false,
+    "generic_memory_diagnostics": {
+      "peak_at": [
+        0.000478309420289855
+      ],
+      "memory_at_peak": [
+        {
+          "persistent": 15080775168.0,
+          "workspace": 9193914368.0,
+          "activation": 19360907264.0
+        }
+      ],
+      "memory_series": [
+        [
+          [
+            0.000478309420289855,
+            43635596800.0
+          ],
+          [
+            0.053469857867852674,
+            43635596800.0
+          ],
+          [
+            0.10693971573570535,
+            43635596800.0
+          ],
+          [
+            0.160409573603558,
+            43635596800.0
+          ],
+          [
+            0.2138794314714107,
+            43635596800.0
+          ],
+          [
+            0.2673492893392634,
+            43635596800.0
+          ],
+          [
+            0.320819147207116,
+            43635596800.0
+          ],
+          [
+            0.3742890050749687,
+            43635596800.0
+          ],
+          [
+            0.4277588629428214,
+            43635596800.0
+          ],
+          [
+            0.4812287208106741,
+            43635596800.0
+          ],
+          [
+            0.5346985786785268,
+            43635596800.0
+          ],
+          [
+            0.5881684365463794,
+            43635596800.0
+          ],
+          [
+            0.641638294414232,
+            43635596800.0
+          ],
+          [
+            0.6951081522820848,
+            15080775168.0
+          ],
+          [
+            0.7485780101499374,
+            15080775168.0
+          ],
+          [
+            0.8020478680177902,
+            15080775168.0
+          ]
+        ]
+      ],
+      "state_bytes": [
+        15080775168.0
+      ]
+    },
+    "memory_series": [],
+    "peak_at": [],
+    "memory_at_peak": [
+      {
+        "resident": 13767057408,
+        "live": 45267092608,
+        "reserve": 3000000000
+      }
+    ],
+    "admission_bytes": 67671429760,
+    "feasible": true,
+    "state_bytes": [
+      16767057408
+    ],
+    "exposed_time": 0.20038844203917672,
+    "overlap_saved": 0.03936485138962975,
+    "strategy": {
+      "tp": 2,
+      "pp": 1,
+      "cp": 1,
+      "ep": 1,
+      "etp": 1,
+      "vp": 1,
+      "mbs": 8,
+      "zero": 0,
+      "schedule": "1f1b",
+      "recompute": "none",
+      "cross": "direct",
+      "cp_algo": "ring",
+      "overlap": true,
+      "lengths": [
+        16
+      ],
+      "offload": false,
+      "sp": true,
+      "bucket_mb": 25,
+      "collective": "ring",
+      "placement": "compact",
+      "dp": 16,
+      "edp": 32,
+      "microbatches": 2,
+      "level": "Adapter",
+      "requirements": [
+        "Nanotron 的分层、优化器、通信及内存生命周期需要单独复核。"
+      ]
+    },
+    "time_ms": 855.5177258856428,
+    "tokens_per_second": 1225662.5061912083,
+    "tps_gpu": 38301.95331847526,
+    "mfu": 0.34311229411415944,
+    "bound": {
+      "seconds": 0.2935060790533954,
+      "ceiling": 3572586.9916624124,
+      "terms": {
+        "compute": 0.2935060790533954,
+        "memory": 0.0,
+        "network": 0.0,
+        "dependency": 0.0
+      },
+      "tokens": 1048576,
+      "peak_flops": 3.1648e+16,
+      "required_flops": 9288880389881856,
+      "model_flops": 9289911182032896,
+      "params": 1342242816,
+      "layer_required": [
+        1855476203520,
+        1855476203520,
+        1855476203520,
+        1855476203520,
+        1855476203520,
+        1855476203520,
+        1855476203520,
+        1855476203520,
+        1855476203520,
+        1855476203520,
+        1855476203520,
+        1855476203520,
+        1855476203520,
+        1855476203520,
+        1855476203520,
+        8452545970176
+      ],
+      "per_sample_flops": [
+        1855727861760,
+        1855727861760,
+        1855727861760,
+        1855727861760,
+        1855727861760,
+        1855727861760,
+        1855727861760,
+        1855727861760,
+        1855727861760,
+        1855727861760,
+        1855727861760,
+        1855727861760,
+        1855727861760,
+        1855727861760,
+        1855727861760,
+        8452797628416
+      ],
+      "binding": "compute",
+      "lp": null,
+      "additional_assumptions": {},
+      "conditions": [
+        "Fixed conventional dense products, causal attention and training gradients; FMA=2.",
+        "All useful matrix work executes on the declared accelerators at no more than the specified dense peak.",
+        "No algebraic replacement, altered sparsity, skipped gradients or convergence assumptions.",
+        "Zero resource terms mean no universal positive certificate. Additional facts are conditional inputs."
+      ],
+      "omitted_custom": []
+    },
+    "host_upper_bytes": 0.0,
+    "peak_gb": 62.034150016,
+    "physical_utilization": 0.34307422297948786,
+    "rejection": "",
+    "bound_violation": false,
+    "config": {
+      "name": "Nanotron 14113494",
+      "model": {
+        "name": "Nanotron H2048",
+        "experts": 1,
+        "topk": 1,
+        "shared_experts": 0,
+        "moe_start": 0,
+        "tied": true,
+        "mtp": 0,
+        "window": 0,
+        "index_k": 0,
+        "explicit_graph": false,
+        "ffn_kind": "swiglu",
+        "hidden": 2048,
+        "heads": 32,
+        "kv_heads": 32,
+        "ffn": 8192,
+        "vocab": 131072,
+        "include_embeddings": true,
+        "include_head": true,
+        "attention": "mha",
+        "head_dim": 64,
+        "value_dim": 64,
+        "moe_ffn": 8192,
+        "q_rank": 0,
+        "kv_rank": 0,
+        "rope_dim": 0,
+        "layers": [
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 0,
+            "type": "dense"
+          },
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 1,
+            "type": "dense"
+          },
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 2,
+            "type": "dense"
+          },
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 3,
+            "type": "dense"
+          },
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 4,
+            "type": "dense"
+          },
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 5,
+            "type": "dense"
+          },
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 6,
+            "type": "dense"
+          },
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 7,
+            "type": "dense"
+          },
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 8,
+            "type": "dense"
+          },
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 9,
+            "type": "dense"
+          },
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 10,
+            "type": "dense"
+          },
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 11,
+            "type": "dense"
+          },
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 12,
+            "type": "dense"
+          },
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 13,
+            "type": "dense"
+          },
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 14,
+            "type": "dense"
+          },
+          {
+            "name": "Nanotron H2048",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": true,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 2048,
+            "heads": 32,
+            "kv_heads": 32,
+            "ffn": 8192,
+            "vocab": 131072,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 8192,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 15,
+            "type": "dense"
+          }
+        ]
+      },
+      "training": {
+        "precision": "bf16",
+        "valid_fraction": 1.0,
+        "skew": 1.0,
+        "optimizer": "adamw",
+        "framework": "nanotron",
+        "seq": 4096,
+        "global_batch": 256,
+        "memory_policy": "conservative",
+        "attention_kernel": "flash",
+        "grad_bytes": 4
+      },
+      "hardware": {
+        "gpus": 32,
+        "per_node": 8,
+        "nic_gbps": 50,
+        "pcie_gbps": 64,
+        "intra_us": 2.0,
+        "inter_us": 6.0,
+        "oversubscription": 1,
+        "cpu_gbps": 300,
+        "cpu_gb": 1024,
+        "numa_nodes": 2,
+        "reserve_gb": 3,
+        "efficiency": 0.62,
+        "bw_efficiency": 0.75,
+        "mode": "calibrated",
+        "hbm_gb": 80,
+        "hbm_tbps": 3.35,
+        "bf16_tflops": 989,
+        "fp8_tflops": 1979,
+        "nvlink_gbps": 450,
+        "gpu": "H100",
+        "collective_check_us": 411.55,
+        "dp_check_us": 3196.95,
+        "host_forward_us": 287.9,
+        "host_backward_us": 304.65,
+        "nics": 8,
+        "nvlink_domain_size": 8,
+        "sms": 132,
+        "launch_us": 2.0,
+        "issue_mode": "pipelined"
+      },
+      "strategy": {
+        "tp": 2,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 1,
+        "mbs": 8,
+        "zero": 0,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cross": "direct",
+        "cp_algo": "ring",
+        "overlap": true,
+        "lengths": [
+          16
+        ],
+        "offload": false,
+        "sp": true,
+        "bucket_mb": 25,
+        "collective": "ring",
+        "placement": "compact",
+        "dp": 16,
+        "edp": 32,
+        "microbatches": 2,
+        "level": "Adapter",
+        "requirements": [
+          "Nanotron 的分层、优化器、通信及内存生命周期需要单独复核。"
+        ]
+      },
+      "search": {},
+      "cross_layer_dependencies": []
+    },
+    "calibration": [
+      "ScalePlan GEMM bf16"
+    ],
+    "operator_costs": [
+      {
+        "layer": 0,
+        "operators": [
+          {
+            "name": "embedding",
+            "seconds": 0.00019496996935323383,
+            "kernels": 4,
+            "hbm_bytes": 469762048.0
+          },
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          }
+        ],
+        "forward_wire": 335544320.0,
+        "backward_wire": 469762048.0
+      },
+      {
+        "layer": 1,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          }
+        ],
+        "forward_wire": 268435456.0,
+        "backward_wire": 402653184.0
+      },
+      {
+        "layer": 2,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          }
+        ],
+        "forward_wire": 268435456.0,
+        "backward_wire": 402653184.0
+      },
+      {
+        "layer": 3,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          }
+        ],
+        "forward_wire": 268435456.0,
+        "backward_wire": 402653184.0
+      },
+      {
+        "layer": 4,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          }
+        ],
+        "forward_wire": 268435456.0,
+        "backward_wire": 402653184.0
+      },
+      {
+        "layer": 5,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          }
+        ],
+        "forward_wire": 268435456.0,
+        "backward_wire": 402653184.0
+      },
+      {
+        "layer": 6,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          }
+        ],
+        "forward_wire": 268435456.0,
+        "backward_wire": 402653184.0
+      },
+      {
+        "layer": 7,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          }
+        ],
+        "forward_wire": 268435456.0,
+        "backward_wire": 402653184.0
+      },
+      {
+        "layer": 8,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          }
+        ],
+        "forward_wire": 268435456.0,
+        "backward_wire": 402653184.0
+      },
+      {
+        "layer": 9,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          }
+        ],
+        "forward_wire": 268435456.0,
+        "backward_wire": 402653184.0
+      },
+      {
+        "layer": 10,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          }
+        ],
+        "forward_wire": 268435456.0,
+        "backward_wire": 402653184.0
+      },
+      {
+        "layer": 11,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          }
+        ],
+        "forward_wire": 268435456.0,
+        "backward_wire": 402653184.0
+      },
+      {
+        "layer": 12,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          }
+        ],
+        "forward_wire": 268435456.0,
+        "backward_wire": 402653184.0
+      },
+      {
+        "layer": 13,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          }
+        ],
+        "forward_wire": 268435456.0,
+        "backward_wire": 402653184.0
+      },
+      {
+        "layer": 14,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          }
+        ],
+        "forward_wire": 268435456.0,
+        "backward_wire": 402653184.0
+      },
+      {
+        "layer": 15,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 0.001789519864935944,
+            "kernels": 4,
+            "hbm_bytes": 1094713344.0
+          },
+          {
+            "name": "out",
+            "seconds": 0.000777072175756149,
+            "kernels": 4,
+            "hbm_bytes": 633339904.0
+          },
+          {
+            "name": "attention",
+            "seconds": 0.0019540213454560165,
+            "kernels": 4,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.004552703795516237,
+            "kernels": 4,
+            "hbm_bytes": 2248146944.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.002450287575687018,
+            "kernels": 4,
+            "hbm_bytes": 1325400064.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 0.0009381398511442786,
+            "kernels": 15,
+            "hbm_bytes": 2281701376.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 0.0008587198599004975,
+            "kernels": 2,
+            "hbm_bytes": 2147483648.0
+          },
+          {
+            "name": "KV layout and masks",
+            "seconds": 0.00044735992995024874,
+            "kernels": 10,
+            "hbm_bytes": 1073741824.0
+          },
+          {
+            "name": "explicit gradient accumulation",
+            "seconds": 0.00014954997810945274,
+            "kernels": 8,
+            "hbm_bytes": 335544320.0
+          },
+          {
+            "name": "async slice copies",
+            "seconds": 0.0006730398949253731,
+            "kernels": 16,
+            "hbm_bytes": 1610612736.0
+          },
+          {
+            "name": "lm_head",
+            "seconds": 0.04052854515800331,
+            "kernels": 4,
+            "hbm_bytes": 15166603264.0
+          },
+          {
+            "name": "vocab_cross_entropy",
+            "seconds": 0.047910312154427856,
+            "kernels": 23,
+            "hbm_bytes": 120259084288.0
+          },
+          {
+            "name": "head gradient accumulation",
+            "seconds": 0.0005381999124378109,
+            "kernels": 2,
+            "hbm_bytes": 1342177280.0
+          }
+        ],
+        "forward_wire": 335937536.0,
+        "backward_wire": 536870912.0
+      }
+    ],
+    "edges": [],
+    "hidden_fraction": 0.16418899121950517,
+    "stage_idle": [
+      0.217564136337558
+    ],
+    "evidence": "simulation"
+  },
+  "search": {},
+  "baseline": null,
+  "scenarios": {
+    "ideal": {
+      "tps_gpu": 65922.7372167962,
+      "peak_gb": 62.034150016,
+      "feasible": true
+    },
+    "calibrated": {
+      "tps_gpu": 38301.95331847526,
+      "peak_gb": 62.034150016,
+      "feasible": true
+    },
+    "robust": {
+      "tps_gpu": 33350.30333300113,
+      "peak_gb": 62.034150016,
+      "feasible": true
+    },
+    "no_debug_checks": {
+      "tps_gpu": 45235.68139023988,
+      "peak_gb": 62.034150016,
+      "feasible": true
+    },
+    "serialized_issue": {
+      "tps_gpu": 31088.310290296493,
+      "peak_gb": 62.034150016,
+      "feasible": true
+    }
+  },
+  "backend": {
+    "level": "Adapter",
+    "requirements": [
+      "Nanotron 的分层、优化器、通信及内存生命周期需要单独复核。"
+    ],
+    "args": [],
+    "environment": {
+      "CUDA_DEVICE_MAX_CONNECTIONS": "1"
+    },
+    "target": "NVIDIA/Megatron-LM@core_v0.21.0",
+    "notes": [
+      "原生表示可用 0.21.0 的参数表达该映射。未在目标 GPU 上运行训练。",
+      "仅为参数片段，需合并相同模型配方中的分词器、词表、位置编码、归一化、数据、学习率及运行参数。",
+      "通信算法、链路分配及重叠时长为模拟假设，须在目标 NCCL、Transformer Engine 和集群上复核。"
+    ],
+    "fragment_only": true
+  }
+}

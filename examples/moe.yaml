@@ -1,0 +1,26 @@
+name: MoE · 32 × B200
+model:
+  name: GQA MoE
+  experts: 16
+  topk: 2
+  shared_experts: 1
+  moe_start: 2
+  hidden: 4096
+  heads: 32
+  kv_heads: 8
+  layers: 24
+  ffn: 11008
+  moe_ffn: 2048
+  vocab: 65536
+training: {seq: 4096, global_batch: 128, skew: 1.15, precision: bf16}
+hardware: {gpu: B200, gpus: 32}
+strategy: {tp: 2, pp: 2, ep: 8, etp: 1, mbs: 1, zero: 1, vp: 2, schedule: combined}
+search:
+  grid:
+    tp: [1,2]
+    pp: [2,4]
+    ep: [4,8]
+    etp: [1,2]
+    mbs: [1,2]
+    pipeline: [[1f1b, 1], [combined, 2], [dualpipe, 1]]
+    recompute: [none, selective]

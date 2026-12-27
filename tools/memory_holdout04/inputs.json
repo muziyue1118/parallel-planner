@@ -1,0 +1,1555 @@
+[
+  {
+    "id": "r4090-gpt-1",
+    "series": "gptbench",
+    "primary": true,
+    "novelty": "new_device",
+    "variant": "baseline",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "RTX 4090",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 25.232932864,
+        "hbm_tbps": 1.008,
+        "sms": 128,
+        "bf16_tflops": 165.2,
+        "fp8_tflops": 330.4,
+        "nvlink_gbps": 32,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 32,
+        "nics": 1,
+        "pcie_gbps": 32,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 16,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": false,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 16,
+        "zero": 0,
+        "recompute": "none",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "r4090-gpt-2",
+    "series": "gptbench",
+    "primary": false,
+    "novelty": "new_device",
+    "variant": "compile",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "RTX 4090",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 25.232932864,
+        "hbm_tbps": 1.008,
+        "sms": 128,
+        "bf16_tflops": 165.2,
+        "fp8_tflops": 330.4,
+        "nvlink_gbps": 32,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 32,
+        "nics": 1,
+        "pcie_gbps": 32,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 16,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": false,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 16,
+        "zero": 0,
+        "recompute": "none",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "r4090-gpt-3",
+    "series": "gptbench",
+    "primary": true,
+    "novelty": "new_device",
+    "variant": "grad-checkpoint",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "RTX 4090",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 25.232932864,
+        "hbm_tbps": 1.008,
+        "sms": 128,
+        "bf16_tflops": 165.2,
+        "fp8_tflops": 330.4,
+        "nvlink_gbps": 32,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 32,
+        "nics": 1,
+        "pcie_gbps": 32,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 16,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": false,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 16,
+        "zero": 0,
+        "recompute": "full",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "r4090-gpt-4",
+    "series": "gptbench",
+    "primary": false,
+    "novelty": "new_device",
+    "variant": "compile+checkpoint",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "RTX 4090",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 25.232932864,
+        "hbm_tbps": 1.008,
+        "sms": 128,
+        "bf16_tflops": 165.2,
+        "fp8_tflops": 330.4,
+        "nvlink_gbps": 32,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 32,
+        "nics": 1,
+        "pcie_gbps": 32,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 16,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": false,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 16,
+        "zero": 0,
+        "recompute": "full",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "r4090-gpt-5",
+    "series": "gptbench",
+    "primary": true,
+    "novelty": "new_device",
+    "variant": "micro-batch x2",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "RTX 4090",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 25.232932864,
+        "hbm_tbps": 1.008,
+        "sms": 128,
+        "bf16_tflops": 165.2,
+        "fp8_tflops": 330.4,
+        "nvlink_gbps": 32,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 32,
+        "nics": 1,
+        "pcie_gbps": 32,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 32,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": false,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 32,
+        "zero": 0,
+        "recompute": "none",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "r4090-gpt-6",
+    "series": "gptbench",
+    "primary": true,
+    "novelty": "new_device",
+    "variant": "checkpoint+batch x4",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "RTX 4090",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 25.232932864,
+        "hbm_tbps": 1.008,
+        "sms": 128,
+        "bf16_tflops": 165.2,
+        "fp8_tflops": 330.4,
+        "nvlink_gbps": 32,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 32,
+        "nics": 1,
+        "pcie_gbps": 32,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 64,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": false,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 64,
+        "zero": 0,
+        "recompute": "full",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "h100-gpt-1",
+    "series": "gptbench",
+    "primary": true,
+    "novelty": "seen_device",
+    "variant": "baseline",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "H100",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 85.04035246080001,
+        "hbm_tbps": 3.35,
+        "sms": 132,
+        "bf16_tflops": 989,
+        "fp8_tflops": 1978,
+        "nvlink_gbps": 64,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 64,
+        "nics": 1,
+        "pcie_gbps": 64,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 16,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": false,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 16,
+        "zero": 0,
+        "recompute": "none",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "h100-gpt-2",
+    "series": "gptbench",
+    "primary": false,
+    "novelty": "seen_device",
+    "variant": "compile",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "H100",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 85.04035246080001,
+        "hbm_tbps": 3.35,
+        "sms": 132,
+        "bf16_tflops": 989,
+        "fp8_tflops": 1978,
+        "nvlink_gbps": 64,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 64,
+        "nics": 1,
+        "pcie_gbps": 64,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 16,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": false,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 16,
+        "zero": 0,
+        "recompute": "none",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "h100-gpt-3",
+    "series": "gptbench",
+    "primary": true,
+    "novelty": "seen_device",
+    "variant": "grad-checkpoint",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "H100",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 85.04035246080001,
+        "hbm_tbps": 3.35,
+        "sms": 132,
+        "bf16_tflops": 989,
+        "fp8_tflops": 1978,
+        "nvlink_gbps": 64,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 64,
+        "nics": 1,
+        "pcie_gbps": 64,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 16,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": false,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 16,
+        "zero": 0,
+        "recompute": "full",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "h100-gpt-4",
+    "series": "gptbench",
+    "primary": false,
+    "novelty": "seen_device",
+    "variant": "compile+checkpoint",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "H100",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 85.04035246080001,
+        "hbm_tbps": 3.35,
+        "sms": 132,
+        "bf16_tflops": 989,
+        "fp8_tflops": 1978,
+        "nvlink_gbps": 64,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 64,
+        "nics": 1,
+        "pcie_gbps": 64,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 16,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": false,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 16,
+        "zero": 0,
+        "recompute": "full",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "h100-gpt-5",
+    "series": "gptbench",
+    "primary": true,
+    "novelty": "seen_device",
+    "variant": "micro-batch x2",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "H100",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 85.04035246080001,
+        "hbm_tbps": 3.35,
+        "sms": 132,
+        "bf16_tflops": 989,
+        "fp8_tflops": 1978,
+        "nvlink_gbps": 64,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 64,
+        "nics": 1,
+        "pcie_gbps": 64,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 32,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": false,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 32,
+        "zero": 0,
+        "recompute": "none",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "h100-gpt-6",
+    "series": "gptbench",
+    "primary": true,
+    "novelty": "seen_device",
+    "variant": "checkpoint+batch x4",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "H100",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 85.04035246080001,
+        "hbm_tbps": 3.35,
+        "sms": 132,
+        "bf16_tflops": 989,
+        "fp8_tflops": 1978,
+        "nvlink_gbps": 64,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 64,
+        "nics": 1,
+        "pcie_gbps": 64,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 64,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": false,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 64,
+        "zero": 0,
+        "recompute": "full",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "r5090-dp1",
+    "series": "gptscale",
+    "primary": true,
+    "novelty": "new_device",
+    "variant": "compile",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "RTX 5090",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 34.359738368,
+        "hbm_tbps": 1.792,
+        "sms": 170,
+        "bf16_tflops": 209.5,
+        "fp8_tflops": 419.0,
+        "nvlink_gbps": 64,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 64,
+        "nics": 1,
+        "pcie_gbps": 64,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 512,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": false,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 16,
+        "zero": 0,
+        "recompute": "none",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "r5090-dp2",
+    "series": "gptscale",
+    "primary": true,
+    "novelty": "new_device",
+    "variant": "compile",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "RTX 5090",
+        "gpus": 2,
+        "per_node": 2,
+        "hbm_gb": 34.359738368,
+        "hbm_tbps": 1.792,
+        "sms": 170,
+        "bf16_tflops": 209.5,
+        "fp8_tflops": 419.0,
+        "nvlink_gbps": 64,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 64,
+        "nics": 2,
+        "pcie_gbps": 64,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 512,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": true,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 16,
+        "zero": 0,
+        "recompute": "none",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "r5090-dp4",
+    "series": "gptscale",
+    "primary": true,
+    "novelty": "new_device",
+    "variant": "compile",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "RTX 5090",
+        "gpus": 4,
+        "per_node": 4,
+        "hbm_gb": 34.359738368,
+        "hbm_tbps": 1.792,
+        "sms": 170,
+        "bf16_tflops": 209.5,
+        "fp8_tflops": 419.0,
+        "nvlink_gbps": 64,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 64,
+        "nics": 4,
+        "pcie_gbps": 64,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 512,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": true,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 16,
+        "zero": 0,
+        "recompute": "none",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "r5090-dp8",
+    "series": "gptscale",
+    "primary": true,
+    "novelty": "new_device",
+    "variant": "compile",
+    "config": {
+      "model": {
+        "name": "GPT-2 124M",
+        "hidden": 768,
+        "heads": 12,
+        "layers": 12,
+        "kv_heads": 12,
+        "ffn": 3072,
+        "ffn_kind": "gelu",
+        "vocab": 50304,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "RTX 5090",
+        "gpus": 8,
+        "per_node": 8,
+        "hbm_gb": 34.359738368,
+        "hbm_tbps": 1.792,
+        "sms": 170,
+        "bf16_tflops": 209.5,
+        "fp8_tflops": 419.0,
+        "nvlink_gbps": 64,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 64,
+        "nics": 8,
+        "pcie_gbps": 64,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "seq": 1024,
+        "global_batch": 512,
+        "optimizer": "adamw",
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "autocast",
+          "norm": "layernorm",
+          "linear_bias": true,
+          "position_embeddings": 1024,
+          "ce": "eager",
+          "activation": "eager",
+          "fused_qkv": true,
+          "ddp_bucket_copy": true,
+          "update": "fused"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 16,
+        "zero": 0,
+        "recompute": "none",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "a100-q25-14b",
+    "series": "qwen25",
+    "primary": true,
+    "novelty": "seen_device",
+    "variant": "adamw_torch",
+    "config": {
+      "model": {
+        "name": "Qwen2.5-14B-Instruct",
+        "hidden": 5120,
+        "layers": 48,
+        "heads": 40,
+        "kv_heads": 8,
+        "ffn": 13824,
+        "ffn_kind": "swiglu",
+        "vocab": 152064,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 85.095113293824,
+        "hbm_tbps": 2.039,
+        "sms": 108,
+        "bf16_tflops": 312,
+        "fp8_tflops": 624,
+        "nvlink_gbps": 32,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 32,
+        "nics": 1,
+        "pcie_gbps": 32,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "optimizer": "adamw",
+        "seq": 1024,
+        "global_batch": 1,
+        "grad_bytes": 2,
+        "master_bytes": 0,
+        "moment_bytes": 2,
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "native",
+          "update": "foreach",
+          "ce": "eager",
+          "qkv_bias": true,
+          "activation": "eager"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "recompute": "full",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "a100-q25-3b",
+    "series": "qwen25",
+    "primary": true,
+    "novelty": "seen_device",
+    "variant": "adamw_torch_fused",
+    "config": {
+      "model": {
+        "name": "Qwen2.5-3B-Instruct",
+        "hidden": 2048,
+        "layers": 36,
+        "heads": 16,
+        "kv_heads": 2,
+        "ffn": 11008,
+        "ffn_kind": "swiglu",
+        "vocab": 151936,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 85.095113293824,
+        "hbm_tbps": 2.039,
+        "sms": 108,
+        "bf16_tflops": 312,
+        "fp8_tflops": 624,
+        "nvlink_gbps": 32,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 32,
+        "nics": 1,
+        "pcie_gbps": 32,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "optimizer": "adamw",
+        "seq": 1024,
+        "global_batch": 1,
+        "grad_bytes": 2,
+        "master_bytes": 0,
+        "moment_bytes": 2,
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "native",
+          "update": "fused",
+          "ce": "eager",
+          "qkv_bias": true,
+          "activation": "eager"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "recompute": "full",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "a100-q25-7b",
+    "series": "qwen25",
+    "primary": true,
+    "novelty": "seen_device",
+    "variant": "adamw_torch_fused",
+    "config": {
+      "model": {
+        "name": "Qwen2.5-7B-Instruct",
+        "hidden": 3584,
+        "layers": 28,
+        "heads": 28,
+        "kv_heads": 4,
+        "ffn": 18944,
+        "ffn_kind": "swiglu",
+        "vocab": 152064,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "A100",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 85.095113293824,
+        "hbm_tbps": 2.039,
+        "sms": 108,
+        "bf16_tflops": 312,
+        "fp8_tflops": 624,
+        "nvlink_gbps": 32,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 32,
+        "nics": 1,
+        "pcie_gbps": 32,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "optimizer": "adamw",
+        "seq": 1024,
+        "global_batch": 1,
+        "grad_bytes": 2,
+        "master_bytes": 0,
+        "moment_bytes": 2,
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "native",
+          "update": "fused",
+          "ce": "eager",
+          "qkv_bias": true,
+          "activation": "eager"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "recompute": "full",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "l4-q25-0.5b",
+    "series": "qwen25",
+    "primary": true,
+    "novelty": "new_device",
+    "variant": "adamw_torch_fused",
+    "config": {
+      "model": {
+        "name": "Qwen2.5-0.5B-Instruct",
+        "hidden": 896,
+        "layers": 24,
+        "heads": 14,
+        "kv_heads": 2,
+        "ffn": 4864,
+        "ffn_kind": "swiglu",
+        "vocab": 151936,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "L4",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 23.658827350015997,
+        "hbm_tbps": 0.3,
+        "sms": 58,
+        "bf16_tflops": 121,
+        "fp8_tflops": 242,
+        "nvlink_gbps": 32,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 32,
+        "nics": 1,
+        "pcie_gbps": 32,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "optimizer": "adamw",
+        "seq": 1024,
+        "global_batch": 1,
+        "grad_bytes": 2,
+        "master_bytes": 0,
+        "moment_bytes": 2,
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "native",
+          "update": "fused",
+          "ce": "eager",
+          "qkv_bias": true,
+          "activation": "eager"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "recompute": "full",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "l4-q25-1.5b",
+    "series": "qwen25",
+    "primary": true,
+    "novelty": "new_device",
+    "variant": "adamw_torch_fused",
+    "config": {
+      "model": {
+        "name": "Qwen2.5-1.5B-Instruct",
+        "hidden": 1536,
+        "layers": 28,
+        "heads": 12,
+        "kv_heads": 2,
+        "ffn": 8960,
+        "ffn_kind": "swiglu",
+        "vocab": 151936,
+        "tied": true
+      },
+      "hardware": {
+        "gpu": "L4",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 23.658827350015997,
+        "hbm_tbps": 0.3,
+        "sms": 58,
+        "bf16_tflops": 121,
+        "fp8_tflops": 242,
+        "nvlink_gbps": 32,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 32,
+        "nics": 1,
+        "pcie_gbps": 32,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "optimizer": "adamw",
+        "seq": 1024,
+        "global_batch": 1,
+        "grad_bytes": 2,
+        "master_bytes": 0,
+        "moment_bytes": 2,
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "native",
+          "update": "fused",
+          "ce": "eager",
+          "qkv_bias": true,
+          "activation": "eager"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "recompute": "full",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "l4-q25-7b",
+    "series": "qwen25",
+    "primary": true,
+    "novelty": "new_device",
+    "variant": "adamw_torch",
+    "config": {
+      "model": {
+        "name": "Qwen2.5-7B-Instruct",
+        "hidden": 3584,
+        "layers": 28,
+        "heads": 28,
+        "kv_heads": 4,
+        "ffn": 18944,
+        "ffn_kind": "swiglu",
+        "vocab": 152064,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "L4",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 23.658827350015997,
+        "hbm_tbps": 0.3,
+        "sms": 58,
+        "bf16_tflops": 121,
+        "fp8_tflops": 242,
+        "nvlink_gbps": 32,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 32,
+        "nics": 1,
+        "pcie_gbps": 32,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "optimizer": "adamw",
+        "seq": 512,
+        "global_batch": 1,
+        "grad_bytes": 2,
+        "master_bytes": 0,
+        "moment_bytes": 2,
+        "attention_kernel": "flash",
+        "storage": {
+          "layout": "native",
+          "update": "foreach",
+          "ce": "eager",
+          "qkv_bias": true,
+          "activation": "eager"
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "recompute": "full",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  },
+  {
+    "id": "rtxpro-olmoe",
+    "series": "olmoe",
+    "primary": true,
+    "novelty": "new_device",
+    "variant": "adamw_torch_fused",
+    "config": {
+      "model": {
+        "name": "OLMoE-1B-7B-0125-Instruct",
+        "hidden": 2048,
+        "layers": 16,
+        "heads": 16,
+        "kv_heads": 16,
+        "ffn": 1024,
+        "ffn_kind": "swiglu",
+        "vocab": 50304,
+        "tied": false,
+        "experts": 64,
+        "topk": 8,
+        "moe_ffn": 1024
+      },
+      "hardware": {
+        "gpu": "RTX PRO 6000 Blackwell Server Edition",
+        "gpus": 1,
+        "per_node": 1,
+        "hbm_gb": 101.9741200187392,
+        "hbm_tbps": 1.597,
+        "sms": 188,
+        "bf16_tflops": 500,
+        "fp8_tflops": 1000,
+        "nvlink_gbps": 64,
+        "nvlink_domain_size": 1,
+        "nic_gbps": 64,
+        "nics": 1,
+        "pcie_gbps": 64,
+        "use_curves": false,
+        "reserve_gb": 3
+      },
+      "training": {
+        "framework": "generic",
+        "precision": "bf16",
+        "optimizer": "adamw",
+        "seq": 1024,
+        "global_batch": 1,
+        "grad_bytes": 2,
+        "master_bytes": 0,
+        "moment_bytes": 2,
+        "attention_kernel": "flash"
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "mbs": 1,
+        "zero": 0,
+        "recompute": "full",
+        "sp": false,
+        "schedule": "1f1b"
+      }
+    }
+  }
+]

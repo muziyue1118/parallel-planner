@@ -1,0 +1,139 @@
+{
+  "traceEvents": [
+    {
+      "name": "F L0-3",
+      "cat": "F",
+      "ph": "X",
+      "ts": 0.0,
+      "dur": 890.6402977745371,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B L0-3",
+      "cat": "B",
+      "ph": "X",
+      "ts": 890.6402977745371,
+      "dur": 932.3279248251966,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L0-3",
+      "cat": "W",
+      "ph": "X",
+      "ts": 1822.9682225997337,
+      "dur": 699.6251659186548,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F L0-3",
+      "cat": "F",
+      "ph": "X",
+      "ts": 2522.5933885183886,
+      "dur": 890.6402977745371,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B L0-3",
+      "cat": "B",
+      "ph": "X",
+      "ts": 3413.2336862929255,
+      "dur": 932.3279248251962,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L0-3",
+      "cat": "W",
+      "ph": "X",
+      "ts": 4345.561611118122,
+      "dur": 699.6251659186553,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "reduce-scatter L0-3",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 5045.186777036777,
+      "dur": 157.49738666666693,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": -1,
+        "bytes": 51130368.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "AdamW",
+      "cat": "optimizer",
+      "ph": "X",
+      "ts": 5202.684163703444,
+      "dur": 50.87598805970147,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": -1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "weight all-gather L0-3",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 5253.560151763146,
+      "dur": 81.748693333333,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": -1,
+        "bytes": 25565184.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    }
+  ]
+}

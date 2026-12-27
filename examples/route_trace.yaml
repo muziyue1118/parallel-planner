@@ -1,0 +1,20 @@
+name: 4 × H100 · 两个域的热点专家
+model: {name: hotspot, hidden: 1024, heads: 16, kv_heads: 4, ffn: 4096, moe_ffn: 1536, layers: 4, experts: 8, topk: 2, vocab: 8192}
+training:
+  seq: 1024
+  global_batch: 16
+  routing:
+    mode: trace
+    assignment_counts:
+      - [768,768,128,128,64,64,64,64]
+      - [768,768,128,128,64,64,64,64]
+      - [768,768,128,128,64,64,64,64]
+      - [768,768,128,128,64,64,64,64]
+hardware: {gpu: H100, gpus: 4, per_node: 2, nics: 2, nic_gbps: 50, use_curves: false}
+strategy: {ep: 4, zero: 1, mbs: 1}
+search:
+  grid:
+    expert_order: [[0,1,2,3,4,5,6,7], [0,4,1,5,2,6,3,7], [0,4,2,6,1,5,3,7]]
+    ep_chunks: [1,2,4]
+    dispatcher: [alltoall, fused]
+    schedule: [1f1b, combined]

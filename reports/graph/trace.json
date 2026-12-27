@@ -1,0 +1,469 @@
+{
+  "traceEvents": [
+    {
+      "name": "F L0",
+      "cat": "F",
+      "ph": "X",
+      "ts": 0.0,
+      "dur": 7.764375880432916,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F L1",
+      "cat": "F",
+      "ph": "X",
+      "ts": 7.764375880432916,
+      "dur": 7.764375880432916,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F L2",
+      "cat": "F",
+      "ph": "X",
+      "ts": 15.528751760865832,
+      "dur": 7.764375880432918,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F L3",
+      "cat": "F",
+      "ph": "X",
+      "ts": 23.29312764129875,
+      "dur": 2.0521679601990055,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B L3",
+      "cat": "B",
+      "ph": "X",
+      "ts": 25.345295601497757,
+      "dur": 2.216341397014927,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L3",
+      "cat": "W",
+      "ph": "X",
+      "ts": 27.561636998512682,
+      "dur": 1.8879945233830844,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B L2",
+      "cat": "B",
+      "ph": "X",
+      "ts": 29.449631521895768,
+      "dur": 8.38552595086755,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L2",
+      "cat": "W",
+      "ph": "X",
+      "ts": 37.83515747276331,
+      "dur": 7.143225809998279,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B L1",
+      "cat": "B",
+      "ph": "X",
+      "ts": 44.9783832827616,
+      "dur": 8.38552595086755,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L1",
+      "cat": "W",
+      "ph": "X",
+      "ts": 53.363909233629144,
+      "dur": 7.143225809998279,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B L0",
+      "cat": "B",
+      "ph": "X",
+      "ts": 60.50713504362743,
+      "dur": 8.385525950867542,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L0",
+      "cat": "W",
+      "ph": "X",
+      "ts": 68.89266099449497,
+      "dur": 7.143225809998286,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 0,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F L0",
+      "cat": "F",
+      "ph": "X",
+      "ts": 76.03588680449326,
+      "dur": 7.764375880432914,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F L1",
+      "cat": "F",
+      "ph": "X",
+      "ts": 83.80026268492617,
+      "dur": 7.764375880432914,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F L2",
+      "cat": "F",
+      "ph": "X",
+      "ts": 91.56463856535909,
+      "dur": 7.764375880432914,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "F L3",
+      "cat": "F",
+      "ph": "X",
+      "ts": 99.329014445792,
+      "dur": 2.052167960198999,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B L3",
+      "cat": "B",
+      "ph": "X",
+      "ts": 101.381182405991,
+      "dur": 2.216341397014927,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L3",
+      "cat": "W",
+      "ph": "X",
+      "ts": 103.59752380300593,
+      "dur": 1.8879945233830844,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B L2",
+      "cat": "B",
+      "ph": "X",
+      "ts": 105.48551832638901,
+      "dur": 8.385525950867542,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L2",
+      "cat": "W",
+      "ph": "X",
+      "ts": 113.87104427725656,
+      "dur": 7.143225809998286,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "reduce-scatter L2",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 121.01427008725484,
+      "dur": 2.388361481481485,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": -1,
+        "bytes": 131072.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B L1",
+      "cat": "B",
+      "ph": "X",
+      "ts": 121.01427008725484,
+      "dur": 8.57659486938607,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L1",
+      "cat": "W",
+      "ph": "X",
+      "ts": 129.5908649566409,
+      "dur": 7.143225809998286,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "reduce-scatter L1",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 136.73409076663918,
+      "dur": 2.3883614814814713,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": -1,
+        "bytes": 131072.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "B L0",
+      "cat": "B",
+      "ph": "X",
+      "ts": 136.73409076663918,
+      "dur": 8.576594869386057,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "W L0",
+      "cat": "W",
+      "ph": "X",
+      "ts": 145.31068563602526,
+      "dur": 7.143225809998286,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": 1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "reduce-scatter L0",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 152.45391144602354,
+      "dur": 2.3883614814814713,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": -1,
+        "bytes": 131072.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "AdamW",
+      "cat": "optimizer",
+      "ph": "X",
+      "ts": 154.842272927505,
+      "dur": 1.1737791044776122,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "microbatch": -1,
+        "bytes": 0,
+        "link": "",
+        "peer": -1
+      }
+    },
+    {
+      "name": "weight all-gather L0",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 156.0160520319826,
+      "dur": 2.1941807407407463,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": -1,
+        "bytes": 65536.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "weight all-gather L1",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 158.21023277272337,
+      "dur": 2.1941807407407463,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": -1,
+        "bytes": 65536.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    },
+    {
+      "name": "weight all-gather L2",
+      "cat": "dp",
+      "ph": "X",
+      "ts": 160.4044135134641,
+      "dur": 2.1941807407407463,
+      "pid": 1,
+      "tid": 2,
+      "args": {
+        "microbatch": -1,
+        "bytes": 65536.0,
+        "link": "nvlink",
+        "peer": -1
+      }
+    }
+  ]
+}

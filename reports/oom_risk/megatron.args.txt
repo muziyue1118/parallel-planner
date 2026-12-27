@@ -1,0 +1,3 @@
+# Megatron Core 0.21.0 | Adapter
+# No native argument fragment. Resolve the following incompatibilities first.
+# Nanotron 的分层、优化器、通信及内存生命周期需要单独复核。

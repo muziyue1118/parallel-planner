@@ -1,0 +1,316 @@
+{
+  "bio300-fp8_mx-ep8": {
+    "tokens_per_s_per_gpu": 12867,
+    "step_time_s": 1.29,
+    "mem_gb": 96.2
+  },
+  "bio300-fp8_mx-ep4": {
+    "tokens_per_s_per_gpu": 13667,
+    "step_time_s": 1.213,
+    "mem_gb": 97.5
+  },
+  "bio300-fp8_mx-ep2": {
+    "tokens_per_s_per_gpu": 13933,
+    "step_time_s": 1.19,
+    "mem_gb": 91.6
+  },
+  "bio300-fp8_mx-ep1": {
+    "tokens_per_s_per_gpu": 13233,
+    "step_time_s": 1.25,
+    "mem_gb": 88.7
+  },
+  "bio300-bf16-ep8": {
+    "tokens_per_s_per_gpu": 7567,
+    "step_time_s": 2.197,
+    "mem_gb": 82
+  },
+  "bio300-bf16-ep4": {
+    "tokens_per_s_per_gpu": 8253,
+    "step_time_s": 2.007,
+    "mem_gb": 73
+  },
+  "bio300-bf16-ep2": {
+    "tokens_per_s_per_gpu": 8250,
+    "step_time_s": 2.013,
+    "mem_gb": 68.5
+  },
+  "bio300-bf16-ep1": {
+    "tokens_per_s_per_gpu": 8113,
+    "step_time_s": 2.043,
+    "mem_gb": 66.3
+  },
+  "bio200-fp8_mx-ep8": {
+    "tokens_per_s_per_gpu": 9050,
+    "step_time_s": 0.462,
+    "mem_gb": 95.5
+  },
+  "bio200-fp8_mx-ep4": {
+    "tokens_per_s_per_gpu": 8753,
+    "step_time_s": 0.476,
+    "mem_gb": 97
+  },
+  "bio200-fp8_mx-ep2": {
+    "tokens_per_s_per_gpu": 8260,
+    "step_time_s": 0.505,
+    "mem_gb": 91.1
+  },
+  "bio200-fp8_mx-ep1": {
+    "tokens_per_s_per_gpu": 6580,
+    "step_time_s": 0.634,
+    "mem_gb": 88.2
+  },
+  "bio200-bf16-ep8": {
+    "tokens_per_s_per_gpu": 6170,
+    "step_time_s": 0.676,
+    "mem_gb": 81.2
+  },
+  "bio200-bf16-ep4": {
+    "tokens_per_s_per_gpu": 6043,
+    "step_time_s": 0.69,
+    "mem_gb": 72.5
+  },
+  "bio200-bf16-ep2": {
+    "tokens_per_s_per_gpu": 5557,
+    "step_time_s": 0.751,
+    "mem_gb": 68
+  },
+  "bio200-bf16-ep1": {
+    "tokens_per_s_per_gpu": 4447,
+    "step_time_s": 0.938,
+    "mem_gb": 65.8
+  },
+  "nemo-GB200-m7-fp8": {
+    "tokens_per_s_per_gpu": 17246
+  },
+  "nemo-GB200-m7-fp8_mx": {
+    "tokens_per_s_per_gpu": 16549
+  },
+  "nemo-GB200-m22-fp8": {
+    "tokens_per_s_per_gpu": 2869
+  },
+  "nemo-GB200-m22-fp8_mx": {
+    "tokens_per_s_per_gpu": 3097
+  },
+  "nemo-B200-m7-fp8": {
+    "tokens_per_s_per_gpu": 16384
+  },
+  "nemo-B200-m7-fp8_mx": {
+    "tokens_per_s_per_gpu": 15170
+  },
+  "nemo-B200-m22-fp8": {
+    "tokens_per_s_per_gpu": 2548
+  },
+  "nemo-B200-m22-fp8_mx": {
+    "tokens_per_s_per_gpu": 2475
+  },
+  "nemo-H100-m7-fp8": {
+    "tokens_per_s_per_gpu": 8275
+  },
+  "nemo-H100-m22-fp8": {
+    "tokens_per_s_per_gpu": 1280
+  },
+  "bridge-GB300-k2-fp8_mx": {
+    "tokens_per_s_per_gpu": 5372
+  },
+  "eos-t3-m22-n128-fsdp": {
+    "mfu_pct": 4.3
+  },
+  "eos-t3-m22-n128-fsdp_ep": {
+    "mfu_pct": 23.4
+  },
+  "eos-t3-m22-n128-tp_ep": {
+    "mfu_pct": 36.6
+  },
+  "eos-t3-m22-n128-mcore": {
+    "mfu_pct": 46.3
+  },
+  "eos-t3-m22-n128-fold": {
+    "mfu_pct": 49.3
+  },
+  "eos-t4-m22-n128-fsdp_ep": {
+    "mfu_pct": 23.9
+  },
+  "eos-t4-m22-n128-tp_ep": {
+    "mfu_pct": 40.4
+  },
+  "eos-t4-m22-n128-mcore": {
+    "mfu_pct": 49.4
+  },
+  "eos-t4-m22-n128-fold": {
+    "mfu_pct": 52.2
+  },
+  "eos-t4-m22-n256-fsdp_ep": {
+    "mfu_pct": 25.5
+  },
+  "eos-t4-m22-n256-tp_ep": {
+    "mfu_pct": 39.1
+  },
+  "eos-t4-m22-n256-mcore": {
+    "mfu_pct": 48
+  },
+  "eos-t4-m22-n256-fold": {
+    "mfu_pct": 50.7
+  },
+  "eos-t4-m22-n512-fsdp_ep": {
+    "mfu_pct": 24.4
+  },
+  "eos-t4-m22-n512-tp_ep": {
+    "mfu_pct": 36
+  },
+  "eos-t4-m22-n512-mcore": {
+    "mfu_pct": 45.5
+  },
+  "eos-t4-m22-n512-fold": {
+    "mfu_pct": 48.9
+  },
+  "eos-t4-m22-n1024-fsdp_ep": {
+    "mfu_pct": 23.8
+  },
+  "eos-t4-m22-n1024-tp_ep": {
+    "mfu_pct": 36.2
+  },
+  "eos-t4-m22-n1024-mcore": {
+    "mfu_pct": 42.3
+  },
+  "eos-t4-m22-n1024-fold": {
+    "mfu_pct": 44.9
+  },
+  "eos-t3-q2-n64-fsdp": {
+    "mfu_pct": 9.9
+  },
+  "eos-t3-q2-n64-fsdp_ep": {
+    "mfu_pct": 25.4
+  },
+  "eos-t3-q2-n64-tp_ep": {
+    "mfu_pct": 23.1
+  },
+  "eos-t3-q2-n64-mcore": {
+    "mfu_pct": 35.3
+  },
+  "eos-t3-q2-n64-fold": {
+    "mfu_pct": 39
+  },
+  "eos-t4-q2-n64-fsdp_ep": {
+    "mfu_pct": 26.3
+  },
+  "eos-t4-q2-n64-tp_ep": {
+    "mfu_pct": 22.4
+  },
+  "eos-t4-q2-n64-mcore": {
+    "mfu_pct": 36.2
+  },
+  "eos-t4-q2-n64-fold": {
+    "mfu_pct": 39.9
+  },
+  "eos-t4-q2-n128-fsdp_ep": {
+    "mfu_pct": 25.6
+  },
+  "eos-t4-q2-n128-tp_ep": {
+    "mfu_pct": 20.9
+  },
+  "eos-t4-q2-n128-mcore": {
+    "mfu_pct": 36
+  },
+  "eos-t4-q2-n128-fold": {
+    "mfu_pct": 39.7
+  },
+  "eos-t4-q2-n256-fsdp_ep": {
+    "mfu_pct": 23.4
+  },
+  "eos-t4-q2-n256-tp_ep": {
+    "mfu_pct": 19.8
+  },
+  "eos-t4-q2-n256-mcore": {
+    "mfu_pct": 34.8
+  },
+  "eos-t4-q2-n256-fold": {
+    "mfu_pct": 38.1
+  },
+  "eos-t4-q2-n512-fsdp_ep": {
+    "mfu_pct": 22.8
+  },
+  "eos-t4-q2-n512-tp_ep": {
+    "mfu_pct": 19.7
+  },
+  "eos-t4-q2-n512-mcore": {
+    "mfu_pct": 32.5
+  },
+  "eos-t4-q2-n512-fold": {
+    "mfu_pct": 36.6
+  },
+  "eos-t4-q2-n1024-fsdp_ep": {
+    "mfu_pct": 21.6
+  },
+  "eos-t4-q2-n1024-tp_ep": {
+    "mfu_pct": 17.9
+  },
+  "eos-t4-q2-n1024-mcore": {
+    "mfu_pct": 29.8
+  },
+  "eos-t4-q2-n1024-fold": {
+    "mfu_pct": 33.4
+  },
+  "eos-t3-g8-n128-fsdp": {
+    "mfu_pct": 2.2
+  },
+  "eos-t3-g8-n128-fsdp_ep": {
+    "mfu_pct": 9
+  },
+  "eos-t3-g8-n128-tp_ep": {
+    "mfu_pct": 8.7
+  },
+  "eos-t3-g8-n128-mcore": {
+    "mfu_pct": 17.1
+  },
+  "eos-t3-g8-n128-fold": {
+    "mfu_pct": 28.8
+  },
+  "eos-t4-g8-n128-fsdp_ep": {
+    "mfu_pct": 9
+  },
+  "eos-t4-g8-n128-tp_ep": {
+    "mfu_pct": 8.6
+  },
+  "eos-t4-g8-n128-mcore": {
+    "mfu_pct": 19.8
+  },
+  "eos-t4-g8-n128-fold": {
+    "mfu_pct": 30
+  },
+  "eos-t4-g8-n256-fsdp_ep": {
+    "mfu_pct": 8.5
+  },
+  "eos-t4-g8-n256-tp_ep": {
+    "mfu_pct": 8.5
+  },
+  "eos-t4-g8-n256-mcore": {
+    "mfu_pct": 18.4
+  },
+  "eos-t4-g8-n256-fold": {
+    "mfu_pct": 29.3
+  },
+  "eos-t4-g8-n512-fsdp_ep": {
+    "mfu_pct": 8.9
+  },
+  "eos-t4-g8-n512-tp_ep": {
+    "mfu_pct": 8.5
+  },
+  "eos-t4-g8-n512-mcore": {
+    "mfu_pct": 16.3
+  },
+  "eos-t4-g8-n512-fold": {
+    "mfu_pct": 26.7
+  },
+  "eos-t4-g8-n1024-fsdp_ep": {
+    "mfu_pct": 8.6
+  },
+  "eos-t4-g8-n1024-tp_ep": {
+    "mfu_pct": 8.1
+  },
+  "eos-t4-g8-n1024-mcore": {
+    "mfu_pct": 13.4
+  },
+  "eos-t4-g8-n1024-fold": {
+    "mfu_pct": 25.5
+  }
+}

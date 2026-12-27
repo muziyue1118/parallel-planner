@@ -1,0 +1,70 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parallel Planner · MoE 吞吐与显存验证</title>
+<style>
+:root{--ink:#142e33;--teal:#007769;--muted:#53696c;--hot:#ad411e;--rule:#dae3e1;--blue:#6990ae}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f2f5f3;font:15px/1.7 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,.wrap{max-width:1160px;margin:auto;padding:0 26px}
+header{background:#112e33;color:white;padding:27px 0 36px;border-top:4px solid #53c7ae}header p{margin:4px 0 0;color:#cee0df}h1{font-size:clamp(25px,3vw,38px);margin:15px 0 0;letter-spacing:-.5px}
+.top,nav,.flex,.legend{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.top,.flex{justify-content:space-between}.top{font-size:13px;letter-spacing:2px;font-weight:700;color:#89e3d3}.top a{color:white;letter-spacing:0;font-weight:400}
+a{color:var(--teal);text-decoration:underline;text-underline-offset:4px}a:hover{color:#367ead}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:-16px 0 20px}
+.metrics>div,article{background:white;border:1px solid var(--rule);border-radius:12px;padding:17px 21px}
+.metrics b{display:block;font-size:29px;line-height:1.4}.sub,small,.metrics span,.legend{font-size:13px;color:var(--muted)}.bad{color:var(--hot)}.good{color:var(--teal)}
+nav{gap:6px;margin:0 0 15px}button,select{font:inherit;color:inherit;padding:7px 16px;border:1px solid var(--rule);background:white;border-radius:7px;cursor:pointer;font-size:14px}
+button:hover,select:hover{border-color:var(--teal)}button[aria-selected=true]{color:white;background:var(--teal);border-color:var(--teal)}
+h2,h3{margin:0;font-size:21px}h3{font-size:17px}article{margin-bottom:15px;padding:22px 26px}p{margin:8px 0 15px}select{padding:5px 10px}.legend{gap:18px;margin:18px 0}.legend span:before{content:"";width:12px;height:12px;background:var(--c);display:inline-block;vertical-align:-1px;border-radius:2px;margin-right:6px}
+.chart{margin:16px 0 18px}.line{display:grid;align-items:center;grid-template-columns:75px auto 170px;gap:12px;margin:13px 0}.line strong{font-weight:600;font-size:14px}.line .value{text-align:right;font-family:Consolas,monospace;font-size:14px}
+.track{height:22px;display:flex;background:#f2f5f3;border-radius:3px;overflow:hidden}.track div{height:100%}.note{padding:11px 15px;background:#f1f6f6;border-left:3px solid #117d76;font-size:14px}
+table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right;font-size:14px}
+td,th{border-bottom:1px solid #e6ebea;padding:8px 11px}th{color:var(--muted);font-size:13px;background:#f4f7f6}td:first-child,th:first-child{text-align:left}tr:hover{background:#f3faf7}.scroll{overflow:auto;margin:14px 0 8px}
+footer{font-size:13px;margin:24px 0 40px;color:var(--muted)}.picker{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}.matrix{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px auto;width:min(500px,100%)}.cell{padding:7px 2px;text-align:center;border-radius:4px;font-weight:600}.label{font-size:12px;text-align:center}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+@media(max-width:800px){.metrics{grid-template-columns:1fr 1fr;gap:7px}.metrics>div,article{padding:14px}.metrics b{font-size:23px}main,.wrap{padding:0 12px}.twocol{grid-template-columns:1fr}.line{grid-template-columns:47px 1fr;gap:4px}.line .value{grid-column:2}.line strong{font-size:12px}button{padding:6px 10px}}
+</style>
+<header><div class="wrap"><div class="top"><span>PARALLEL PLANNER　 /　 0.3.0</span><a href="reports/analysis03.md">阅读完整分析 ↗</a></div>
+<h1>MoE 吞吐与显存验证</h1><p>独立数据上，Mixtral 的步时仍被低估。即使关闭所有算通重叠，EP 为 1 时也有未解释的耗时。</p></div></header>
+<main><div class="metrics">
+<div><span>旧 MoE 回放 · 6 项</span><b>23.6%</b><small>吞吐误差中位数，原为 39.9%</small></div>
+<div><span>新模型 × B300 · 8 项</span><b class="bad">79.4%</b><small>吞吐误差中位数，目标 ≤15%</small></div>
+<div><span>新平台容量分类 · 10 项</span><b class="bad">1 / 4</b><small>实际 OOM 中漏报 1 项</small></div>
+<div><span>BLOOM 回放 · 24 个阶段</span><b class="good">&lt;0.01%</b><small>最大分配误差，同一训练任务</small></div>
+</div><nav id="nav" aria-label="验证主题"></nav><div id="body"></div>
+<footer>本地离线报告　·　CPU 上的机制模拟　·　<a href="reports/holdout03/holdout.md">独立吞吐</a>　·　<a href="reports/memory_holdout03/memory_holdout.md">独立容量</a>　·　<a href="docs/v03.md">输入与复现</a>　·　<a href="overview-v02.html">v0.2 存档</a></footer></main>
+<script>
+const data=__DATA__, $=s=>document.getElementById(s), fmt=(x,n=3)=>x.toFixed(n), num=x=>Math.round(x).toLocaleString('en-US'), pct=x=>fmt(100*x,1)+'%',plot=$('body');
+let section=0,platform='bio300',prec='bf16',mb=1,order=0,chunk=1,sched='1f1b',dispatch='alltoall';
+const titles=['独立验证','旧案例与消融','BLOOM 显存','新平台 OOM','专家放置实验'];
+const table=(heads,rows)=>'<div class="scroll"><table><thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const sel=(label,key,values,active)=>'<label>'+label+' <select onchange="'+key+'=this.value;render()">'+values.map(([k,v])=>'<option value="'+k+'" '+(active==k?'selected':'')+'>'+v+'</option>').join('')+'</select></label>';
+const colors=['#087968','#7498b4','#efb08e'];
+const leg=names=>'<div class="legend">'+names.map((n,i)=>'<span style="--c:'+colors[i]+'">'+n+'</span>').join('')+'</div>';
+function line(title,values,max,note){return '<div class="line"><strong>'+title+'</strong><div class="track">'+values.map((v,i)=>'<div style="width:'+v/max*100+'%;background:'+colors[i]+'" title="'+fmt(v)+'"></div>').join('')+'</div><div class="value">'+note+'</div></div>'}
+function render(){
+$('nav').innerHTML=titles.map((n,i)=>'<button aria-selected="'+(i===section)+'" onclick="section='+i+';render()">'+n+'</button>').join('');
+let html='';
+if(section===0){
+const key=platform+'-'+prec,rows=data.diagnostic.filter(x=>x.group===key).reverse(),max=Math.max(...rows.map(x=>x.observed_t)),cap=data.bounds[rows[0].id],ranking=data.rankings.find(x=>x.group===key);
+html='<article><div class="flex"><h2>每步时间还差多少</h2><div class="flex">'+sel('平台','platform',[['bio300','B300'],['bio200','B200']],platform)+sel('精度','prec',[['bf16','BF16'],['fp8_mx','MXFP8']],prec)+'</div></div>'+
+'<p class="sub">BioNeMo　/　Mixtral 8×7B　/　单机 8 卡　/　时间单位为秒，右侧为预测和实测。两种硬件的批量与序长不同。</p>'+
+leg(['零通信回放','暴露的通信与竞争','仍未解释的步时'])+'<div class="chart">'+rows.map(x=>line('EP '+x.id.slice(-1),[x.zero,x.time-x.zero,x.missing],max,fmt(x.time)+' / '+fmt(x.observed_t)+' s')).join('')+'</div>'+
+'<div class="note">EP 为 1 时，全串行耗时为 '+fmt(cap.serial_s)+' 秒。再放宽到任意合法路由，模拟器步时上界为 <b>'+fmt(cap.route_upper_s)+' 秒</b>，实测还多 '+fmt(rows[0].observed_t-cap.route_upper_s)+' 秒。此界仅用于核查当前公式。</div></article>'+
+'<article><h2>选择并行策略</h2><p>预测选择 EP '+ranking.selected.slice(-1)+'，实测最快为 EP '+ranking.best.slice(-1)+'。首选损失 <b>'+pct(ranking.regret)+'</b>，组内 Spearman 为 '+fmt(ranking.spearman,2)+'。</p>'+
+table(['策略','v0.2 预测','v0.3 预测','实测','吞吐偏差','条件上界','预测峰值 GB'],rows.map(x=>['EP '+x.id.slice(-1),num(data.base.find(b=>b.id===x.id).tps),num(x.tps),num(x.observed),'<b class="bad">+'+pct(x.tps/x.observed-1)+'</b>',num(x.ceiling),fmt(x.peak,1)]))+
+'<small>吞吐单位为 tokens/s/GPU。左侧旧版本无法表达本轮的新字段。预测与实测步时和吞吐分别计分。</small></article>'+
+'<article><h3>各来源分开验收</h3>'+table(['来源','例数','吞吐中位误差','步时中位误差','排序组数','最快命中'],[['BioNeMo B300 · 新平台',8,'79.4%','44.9%',2,'0 / 2'],['BioNeMo B200',8,'91.3%','48.7%',2,'1 / 2'],['NeMo 25.07',10,'25.4%','23.5%','—','—'],['Kimi K2 · 优化器近似',1,'2.3%','2.3%','—','—'],['Eos · 仅 MFU 排序',67,'—','—',16,'16 / 16']])+'</article>';
+}else if(section===1){
+let a=data.development;
+html='<article><h2>相同输入，六条旧预测中五条仍偏高</h2><p>单卡 token/s。旧数据参与定位问题，只作回放。</p>'+table(['公开案例','v0.2','v0.3','实测','偏差','最忙 / 平均'],a.map(x=>[x.id,num(x.old_tps),num(x.tps),num(x.observed),pct(x.tps/x.observed-1),fmt(x.peak_ratio,4)]))+'</article><article><h2>单独移除一项代价</h2><p class="sub">表中为完整模型减去对应情景的毫秒数。干预会改变调度，各列不能相加。EP 列按固定事件顺序移除数据传输。</p>'+
+table(['案例','EP 暴露','分块与供数','路由波动','启动与计数','资源竞争'],a.map(x=>[x.id,...[x.ep_exposure,x.geo_delta,x.no_noise_delta,x.latency_delta,x.contention_delta].map(v=>fmt(v*1000,1))]))+'<p class="note">GPT-OSS 120B 两款整柜平台沿用了相同的峰值与模型配方。预测相同，实测相差约 15%。没有用机型系数消除差异。</p></article>';
+}else if(section===2){
+let rows=data.bloom.filter(x=>x.mbs==mb);
+html='<article><div class="flex"><h2>BLOOM 176B · 384 × A100</h2>'+sel('微批','mb',[[1,'1'],[2,'2']],mb)+'</div><p>比较每个 PP 阶段的最大已分配 GiB，不含人工容量预留。当前引擎需要显式指定 Megatron-DeepSpeed 配方。</p>'+
+table(['阶段','通用估算','按生命周期','训练记录','差值 MiB','限制窗口'],rows.map(x=>['PP '+x.stage,fmt(x.generic),fmt(x.new),fmt(x.observed),fmt((x.new-x.observed)*1024,2),({accumulated_grad:'梯度累加',gradient_reduction:'梯度规约',forward:'前向'})[x.binding]||x.binding]))+'<a href="docs/ds_memory.md">核对源码与分项公式 ↗</a></article>';
+}else if(section===3){
+html='<article><h2>OOM 漏报 1 项，误报 1 项</h2><p>前十项为主集，最后两项为同配置运行时对照。峰值相对误差只有两项可比，中位数为 30.0%。</p>'+table(['样本','设备','预测 GiB','预算 GiB','预测','实测','判定'],data.memory.map(x=>[x.id+(x.primary?'':' · 对照'),x.gpu,fmt(x.total_peak_gib,2),fmt(x.capacity_gib,2),x.predicted_oom?'OOM':'通过',x.oom?'OOM':'通过',x.oom===x.predicted_oom?'一致':'<b class="bad">'+(x.oom?'漏报':'误报')+'</b>']))+'<small>容量预测包括人工预留。编译与启动环境的差异尚未建模。</small></article>';
+}else{
+const g=data.synthetic,rows=g.grid.filter(x=>x.ep_chunks==chunk&&x.dispatcher==dispatch&&x.schedule==sched),x=rows[order],w=x.expert_order,counts=[768,768,128,128,64,64,64,64],dest=[0,1,2,3].map(i=>counts[w[i*2]]+counts[w[i*2+1]]);
+html='<article><h2>移动同一批专家，观察热点迁移</h2><p class="sub">合成轨迹，4 张 H100，2 个互连域。所有来源具有相同的专家直方图。36 个配置已逐一回放。</p><div class="picker">'+sel('放置','order',[[0,'原序'],[1,'分开热点'],[2,'跨域分散']],order)+sel('分块','chunk',[[1,1],[2,2],[4,4]],chunk)+sel('调度','sched',[['1f1b','1F1B'],['combined','Combined']],sched)+sel('分发','dispatch',[['alltoall','All-to-All'],['fused','融合']],dispatch)+'</div><div class="twocol"><div><div class="label">每行一个来源，列为目标 EP rank 0–3</div><div class="matrix">'+Array.from({length:16},(_,i)=>'<div class="cell" style="background:rgba(12,131,114,'+(.08+dest[i%4]/2100)+')">'+dest[i%4]+'</div>').join('')+'</div><div class="label">专家排列　'+w.join('　')+'</div></div><div><h3>最忙 rank 为平均值的 '+fmt(x.hot,3)+' 倍</h3><p>模拟总吞吐 <b>'+num(x.tps)+'</b> tokens/s，峰值 '+fmt(x.peak_gb,2)+' GB。</p>'+table(['假设','步时 ms'],[['忽略资源竞争',fmt(1000*x.independent)],['共享 SM 与 HBM',fmt(1000*x.time)],['禁用算通并发',fmt(1000*x.serialized)]] )+'</div></div><p class="note">网格最短步时 '+fmt(1000*g.best_s)+' ms，模拟总吞吐 '+num(g.best_tps)+' tokens/s。物理条件上界 '+num(g.ceiling)+' tokens/s。最佳方案需要适配专家布局与融合内核。</p><a href="reports/route_trace/report.html">打开获选方案的事件时间线 ↗</a></article>';
+}
+plot.innerHTML=html;
+}render();
+</script></html>

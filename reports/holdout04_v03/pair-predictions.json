@@ -1,0 +1,38 @@
+{
+  "protocol_sha256": "f05c8be442c555b56bc3b0c2b9397353744842ad404cb9875ad125f59c902958",
+  "main_protocol_sha256": "b4cd209d2853457a82aa85423972db032e19496851245e7ad805b3f11709ab98",
+  "inputs_sha256": "802a6c319deabdf68a31d74064ec43d39748867fd268a1e4283a63c2acf64bcb",
+  "engine_sha256": "9ee11cd3dee9b6523a15adc57a92d30667db791d9328875d0cb3f77119142bc3",
+  "script_sha256": "5435e99c38c08439f10c31f4cf3f1a7af640e54944f16958f54f63dc09085b9b",
+  "helper_sha256": "9260d7eaaeb445e6592b1eddc8222ce59ea735ce9e3296ce951b210376715e9a",
+  "rows": [
+    {
+      "id": "olmo-none",
+      "series": "recompute",
+      "gpu": "B300",
+      "gpus": 4,
+      "ep": 4,
+      "source": "https://arxiv.org/pdf/2611.18956#page=103",
+      "ceiling": null,
+      "feasible": null,
+      "rejection": "B300: supply ['fp8_tflops'] for a custom GPU",
+      "predicted": null,
+      "predicted_step_s": null,
+      "peak_gb": null
+    },
+    {
+      "id": "olmo-full",
+      "series": "recompute",
+      "gpu": "B300",
+      "gpus": 4,
+      "ep": 4,
+      "source": "https://arxiv.org/pdf/2611.18956#page=103",
+      "ceiling": null,
+      "feasible": null,
+      "rejection": "B300: supply ['fp8_tflops'] for a custom GPU",
+      "predicted": null,
+      "predicted_step_s": null,
+      "peak_gb": null
+    }
+  ]
+}

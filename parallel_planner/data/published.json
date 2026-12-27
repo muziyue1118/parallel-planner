@@ -1,0 +1,301 @@
+{
+  "bridge_b200_deepseek": {
+    "name": "DeepSeek-V3 / 256×B200",
+    "model": {
+      "name": "DeepSeek-V3",
+      "hidden": 7168,
+      "heads": 128,
+      "kv_heads": 128,
+      "ffn": 18432,
+      "layers": 61,
+      "vocab": 129280,
+      "tied": false,
+      "experts": 256,
+      "topk": 8,
+      "moe_ffn": 2048,
+      "shared_experts": 1,
+      "moe_start": 3,
+      "attention": "mla",
+      "q_rank": 1536,
+      "kv_rank": 512,
+      "rope_dim": 64,
+      "head_dim": 128,
+      "value_dim": 128,
+      "mtp": 1
+    },
+    "hardware": {
+      "gpu": "B200",
+      "gpus": 256
+    },
+    "training": {
+      "seq": 4096,
+      "global_batch": 2048,
+      "precision": "fp8_mx"
+    },
+    "strategy": {
+      "tp": 1,
+      "pp": 16,
+      "cp": 1,
+      "ep": 8,
+      "vp": 1,
+      "mbs": 1,
+      "zero": 1,
+      "schedule": "1f1b"
+    },
+    "evidence": {
+      "category": "benchmark",
+      "unit": "tokens/s/GPU",
+      "observed": 2139,
+      "source": "https://docs.nvidia.com/nemo/megatron-bridge/0.5.0/performance-summary-archive.html",
+      "note": "NeMo 25.11，MXFP8，GA 128，含 MTP、无丢弃、强制均衡。假定 ZeRO-1、1F1B、无重算。"
+    }
+  },
+  "bridge_b200_llama405b": {
+    "name": "Llama 3.1 405B / 128×B200",
+    "model": {
+      "name": "Llama 3.1 405B",
+      "hidden": 16384,
+      "heads": 128,
+      "kv_heads": 8,
+      "ffn": 53248,
+      "layers": 126,
+      "vocab": 128256,
+      "tied": false
+    },
+    "hardware": {
+      "gpu": "B200",
+      "gpus": 128
+    },
+    "training": {
+      "seq": 8192,
+      "global_batch": 64,
+      "precision": "fp8"
+    },
+    "strategy": {
+      "tp": 4,
+      "pp": 8,
+      "cp": 2,
+      "ep": 1,
+      "vp": 8,
+      "mbs": 1,
+      "zero": 1,
+      "schedule": "interleaved"
+    },
+    "evidence": {
+      "category": "benchmark",
+      "unit": "tokens/s/GPU",
+      "observed": 661,
+      "source": "https://docs.nvidia.com/nemo/megatron-bridge/0.5.0/performance-summary-archive.html",
+      "note": "NeMo 25.11，FP8-CS，GA 32。ZeRO-1、分块布局和重算为建模假设。"
+    }
+  },
+  "bridge_h100_llama70b": {
+    "name": "Llama 3 70B / 64×H100",
+    "model": {
+      "name": "Llama 3 70B",
+      "hidden": 8192,
+      "heads": 64,
+      "kv_heads": 8,
+      "ffn": 28672,
+      "layers": 80,
+      "vocab": 128256,
+      "tied": false
+    },
+    "hardware": {
+      "gpu": "H100",
+      "gpus": 64
+    },
+    "training": {
+      "seq": 8192,
+      "global_batch": 128,
+      "precision": "fp8"
+    },
+    "strategy": {
+      "tp": 4,
+      "pp": 8,
+      "cp": 1,
+      "ep": 1,
+      "vp": 5,
+      "mbs": 1,
+      "zero": 1,
+      "schedule": "interleaved"
+    },
+    "evidence": {
+      "category": "benchmark",
+      "unit": "tokens/s/GPU",
+      "observed": 1602,
+      "source": "https://docs.nvidia.com/nemo/megatron-bridge/0.5.0/performance-summary-archive.html",
+      "note": "NeMo 25.11，FP8-CS，GA 64。ZeRO-1、分块布局和重算为建模假设。"
+    }
+  },
+  "deepseek_h800_pretraining": {
+    "name": "DeepSeek-V3 / 2048×H800",
+    "model": {
+      "name": "DeepSeek-V3",
+      "hidden": 7168,
+      "heads": 128,
+      "kv_heads": 128,
+      "ffn": 18432,
+      "layers": 61,
+      "vocab": 129280,
+      "tied": false,
+      "experts": 256,
+      "topk": 8,
+      "moe_ffn": 2048,
+      "shared_experts": 1,
+      "moe_start": 3,
+      "attention": "mla",
+      "q_rank": 1536,
+      "kv_rank": 512,
+      "rope_dim": 64,
+      "head_dim": 128,
+      "value_dim": 128,
+      "mtp": 1
+    },
+    "hardware": {
+      "gpu": "H800",
+      "gpus": 2048
+    },
+    "training": {
+      "seq": 4096,
+      "global_batch": 15360,
+      "precision": "fp8"
+    },
+    "strategy": {
+      "tp": 1,
+      "pp": 16,
+      "cp": 1,
+      "ep": 64,
+      "vp": 1,
+      "mbs": 1,
+      "zero": 1,
+      "schedule": "dualpipe",
+      "recompute": "selective"
+    },
+    "evidence": {
+      "category": "aggregate",
+      "unit": "tokens/s/GPU",
+      "observed": 1543.20987654321,
+      "source": "https://arxiv.org/pdf/2412.19437#page=5",
+      "note": "14.8T token ÷ 266.4 万卡时，仅预训练。GBS 从 3072 升至 15360，模拟取末段，假定 MBS 1、选择性重算。路由分布与定制通信内核未公开，不能从总卡时反推稳态步时。"
+    }
+  },
+  "meta_h100_llama405b": {
+    "name": "Llama 3.1 405B / 16384×H100",
+    "model": {
+      "name": "Llama 3.1 405B",
+      "hidden": 16384,
+      "heads": 128,
+      "kv_heads": 8,
+      "ffn": 53248,
+      "layers": 126,
+      "vocab": 128256,
+      "tied": false
+    },
+    "hardware": {
+      "gpu": "H100",
+      "gpus": 16384
+    },
+    "training": {
+      "seq": 8192,
+      "global_batch": 2048,
+      "precision": "bf16"
+    },
+    "strategy": {
+      "tp": 8,
+      "pp": 16,
+      "cp": 1,
+      "ep": 1,
+      "vp": 1,
+      "mbs": 1,
+      "zero": 2,
+      "schedule": "gpipe"
+    },
+    "evidence": {
+      "category": "proxy",
+      "unit": "TFLOP/s/GPU",
+      "observed": 400,
+      "source": "https://arxiv.org/pdf/2407.21783#page=10",
+      "note": "表 4。短序列，按每副本 16 样本和 DP128 推出 GBS 2048。按 ISCA 2025 §3.1.3 以 GPipe 和 ZeRO-2 近似此规模的灵活流水；FSDP 细节和 FLOP 计数口径可能不同。"
+    }
+  },
+  "nemo_h200_llama2": {
+    "name": "Llama 2 70B / 8×H200",
+    "model": {
+      "name": "Llama 2 70B",
+      "hidden": 8192,
+      "heads": 64,
+      "kv_heads": 8,
+      "ffn": 28672,
+      "layers": 80,
+      "vocab": 32000,
+      "tied": false
+    },
+    "hardware": {
+      "gpu": "H200",
+      "gpus": 8
+    },
+    "training": {
+      "seq": 4096,
+      "global_batch": 128,
+      "precision": "fp8"
+    },
+    "strategy": {
+      "tp": 8,
+      "pp": 1,
+      "cp": 1,
+      "ep": 1,
+      "vp": 1,
+      "mbs": 1,
+      "zero": 3,
+      "schedule": "1f1b",
+      "recompute": "selective"
+    },
+    "evidence": {
+      "category": "scenario",
+      "unit": "tokens/s/GPU",
+      "observed": 1880,
+      "source": "https://developer.nvidia.com/blog/new-nvidia-nemo-framework-features-and-nvidia-h200-supercharge-llm-training-performance-and-versatility/",
+      "note": "NeMo 24.01-alpha 表 1。仅模型、卡数、序长与全局批次明确。以 FP8、TP8、ZeRO-3 和选择性重算作示意，原报告还使用了混合精度优化器。"
+    }
+  },
+  "nemo_h200_llama2_13b": {
+    "name": "Llama 2 13B / 8×H200",
+    "model": {
+      "name": "Llama 2 13B",
+      "hidden": 5120,
+      "heads": 40,
+      "kv_heads": 40,
+      "ffn": 13824,
+      "layers": 40,
+      "vocab": 32000,
+      "tied": false
+    },
+    "hardware": {
+      "gpu": "H200",
+      "gpus": 8
+    },
+    "training": {
+      "seq": 4096,
+      "global_batch": 128,
+      "precision": "fp8"
+    },
+    "strategy": {
+      "tp": 2,
+      "pp": 1,
+      "cp": 1,
+      "ep": 1,
+      "vp": 1,
+      "mbs": 1,
+      "zero": 1,
+      "schedule": "1f1b"
+    },
+    "evidence": {
+      "category": "scenario",
+      "unit": "tokens/s/GPU",
+      "observed": 9432,
+      "source": "https://developer.nvidia.com/blog/new-nvidia-nemo-framework-features-and-nvidia-h200-supercharge-llm-training-performance-and-versatility/",
+      "note": "NeMo 24.01-alpha 表 1。未公开完整策略和精度，假定 FP8、TP2、ZeRO-1、MBS 1。仅比较量级。"
+    }
+  }
+}

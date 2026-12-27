@@ -1,0 +1,4 @@
+# Megatron Core 0.21.0 | Adapter
+# No native argument fragment. Resolve the following incompatibilities first.
+# 需要匹配分块、填充和融合策略的专家内核或通信适配。
+# 须同步重排专家权重、路由 ID 及优化器状态。

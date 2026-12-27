@@ -1,0 +1,52 @@
+{
+  "name": "DeepSeek-V3 / 2048×H800",
+  "model": {
+    "name": "DeepSeek-V3",
+    "hidden": 7168,
+    "heads": 128,
+    "kv_heads": 128,
+    "ffn": 18432,
+    "layers": 61,
+    "vocab": 129280,
+    "tied": false,
+    "experts": 256,
+    "topk": 8,
+    "moe_ffn": 2048,
+    "shared_experts": 1,
+    "moe_start": 3,
+    "attention": "mla",
+    "q_rank": 1536,
+    "kv_rank": 512,
+    "rope_dim": 64,
+    "head_dim": 128,
+    "value_dim": 128,
+    "mtp": 1
+  },
+  "hardware": {
+    "gpu": "H800",
+    "gpus": 2048
+  },
+  "training": {
+    "seq": 4096,
+    "global_batch": 15360,
+    "precision": "fp8"
+  },
+  "strategy": {
+    "tp": 1,
+    "pp": 16,
+    "cp": 1,
+    "ep": 64,
+    "vp": 1,
+    "mbs": 1,
+    "zero": 1,
+    "schedule": "dualpipe",
+    "recompute": "selective"
+  },
+  "evidence": {
+    "category": "aggregate",
+    "unit": "tokens/s/GPU",
+    "observed": 1543.20987654321,
+    "source": "https://arxiv.org/pdf/2412.19437#page=5",
+    "note": "14.8T token ÷ 266.4 万卡时，仅预训练。GBS 从 3072 升至 15360，模拟取末段，假定 MBS 1、选择性重算。路由分布与定制通信内核未公开，不能从总卡时反推稳态步时。"
+  }
+}

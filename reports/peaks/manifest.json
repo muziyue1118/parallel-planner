@@ -1,0 +1,1648 @@
+{
+  "revision": "d58841ceda472c103c127a49a83526ec111f55d4",
+  "csv_sha256": "2b20c1ecbab9de9af9627c3ebb727f72bad447ceca1b5503e00abd74ac5e7958",
+  "csv_url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/bench_final2_mfu2.csv",
+  "windows": {
+    "rank0_forward_backward": "Last complete forward/backward memory interval before the benchmark table, DP=PP=TP=0, MiB.",
+    "csv_alloc_gib": "Rank 0 maximum allocated since reset after pipeline batch, GiB.",
+    "allocation_failure": "First CUDA OOM or NCCL allocation failure in merged log. Site inferred from nearby frames."
+  },
+  "summary": {
+    "success_logs": 13,
+    "peak_mape": 0.00447837594213075,
+    "oom_rows": 18,
+    "oom_log_count": 17,
+    "nominal_rejections": 9,
+    "conservative_rejections": 15
+  },
+  "jobs": [
+    {
+      "id": "14097158",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14097158-bench_80G_dp1_tp8_pp4_acc256_mbs1_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "Success",
+      "shape": {
+        "hidden_size": 8192,
+        "num_hidden_layers": 80,
+        "num_attention_heads": 64,
+        "num_key_value_heads": 64,
+        "intermediate_size": 28672,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 1,
+        "pp": 4,
+        "tp": 8,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 256,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": 45.29,
+      "linked": true,
+      "log_sha256": "96750a0cd261955adeeda011a48c681f402ffde17f502a185834fa4f80c1459c",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "rank0_forward_backward",
+      "pp0_fwd_bwd_mib": 63818.34,
+      "line": 892,
+      "record_count": 8,
+      "model": {
+        "lengths": [
+          21,
+          21,
+          21,
+          17
+        ],
+        "pp0_fwd_bwd_mib": 63603.68455505371,
+        "rank0_csv_gib": 45.284088134765625,
+        "job_peak_gb": 69.693297136,
+        "job_conservative_gb": 74.133709632
+      }
+    },
+    {
+      "id": "14098532",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14098532-bench_1.34G_dp1_tp2_pp4_acc32_mbs8_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "Success",
+      "shape": {
+        "hidden_size": 2048,
+        "num_hidden_layers": 16,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 8192,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 1,
+        "pp": 4,
+        "tp": 2,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 32,
+        "micro_batch_size": 8,
+        "tie_word_embeddings": true
+      },
+      "csv_alloc_gib": 5.38,
+      "linked": true,
+      "log_sha256": "82cba0f99948108d9250309c384744718051c60ff9ae3cb18c6339986ffb386f",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "rank0_forward_backward",
+      "pp0_fwd_bwd_mib": 39486.8,
+      "line": 667,
+      "record_count": 8,
+      "model": {
+        "lengths": [
+          5,
+          5,
+          5,
+          1
+        ],
+        "pp0_fwd_bwd_mib": 39213.352935791016,
+        "rank0_csv_gib": 5.377784729003906,
+        "job_peak_gb": 44.118180768,
+        "job_conservative_gb": 45.259072416
+      }
+    },
+    {
+      "id": "14098541",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14098541-bench_1.34G_dp4_tp1_pp2_acc16_mbs4_seq4096_zero1_tpmodeRED_vocab131k.out",
+      "csv_status": "Success",
+      "shape": {
+        "hidden_size": 2048,
+        "num_hidden_layers": 16,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 8192,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 4,
+        "pp": 2,
+        "tp": 1,
+        "zero_stage": 1,
+        "batch_accumulation_per_replica": 16,
+        "micro_batch_size": 4,
+        "tie_word_embeddings": true
+      },
+      "csv_alloc_gib": 11.88,
+      "linked": true,
+      "log_sha256": "90977d6d0fe083b238392414467111b4f05d0e3c3af9766a3fe07133461cd7a1",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "rank0_forward_backward",
+      "pp0_fwd_bwd_mib": 42128.18,
+      "line": 4454,
+      "record_count": 8,
+      "model": {
+        "lengths": [
+          10,
+          6
+        ],
+        "pp0_fwd_bwd_mib": 41839.85232543945,
+        "rank0_csv_gib": 11.88039779663086,
+        "job_peak_gb": 46.872264992,
+        "job_conservative_gb": 49.154048288
+      }
+    },
+    {
+      "id": "14098552",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14098552-bench_3.57G_dp1_tp1_pp8_acc256_mbs1_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "Success",
+      "shape": {
+        "hidden_size": 3072,
+        "num_hidden_layers": 28,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 8192,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 1,
+        "pp": 8,
+        "tp": 1,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 256,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": true
+      },
+      "csv_alloc_gib": 14.41,
+      "linked": true,
+      "log_sha256": "0730b966008fd51826c8a1cc226adc7dc641a05f117d6976c99dc8304498e722",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "rank0_forward_backward",
+      "pp0_fwd_bwd_mib": 30868.72,
+      "line": 678,
+      "record_count": 8,
+      "model": {
+        "lengths": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0
+        ],
+        "pp0_fwd_bwd_mib": 30756.42236328125,
+        "rank0_csv_gib": 14.409591674804688,
+        "job_peak_gb": 35.250446336,
+        "job_conservative_gb": 37.079212032
+      }
+    },
+    {
+      "id": "14098564",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14098564-bench_8.86G_dp1_tp1_pp8_acc256_mbs1_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "Success",
+      "shape": {
+        "hidden_size": 4096,
+        "num_hidden_layers": 32,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 14336,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 1,
+        "pp": 8,
+        "tp": 1,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 256,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": 29.46,
+      "linked": true,
+      "log_sha256": "66de8643843db6870636a9fbcc34bfa2257c3dfc2feb54692fdc735a2e6ac5d1",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "rank0_forward_backward",
+      "pp0_fwd_bwd_mib": 61307.26,
+      "line": 682,
+      "record_count": 8,
+      "model": {
+        "lengths": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          2,
+          0
+        ],
+        "pp0_fwd_bwd_mib": 61082.95373535156,
+        "rank0_csv_gib": 29.458694458007812,
+        "job_peak_gb": 67.050119296,
+        "job_conservative_gb": 70.741188736
+      }
+    },
+    {
+      "id": "14098565",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14098565-bench_8.86G_dp1_tp2_pp4_acc256_mbs1_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "Success",
+      "shape": {
+        "hidden_size": 4096,
+        "num_hidden_layers": 32,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 14336,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 1,
+        "pp": 4,
+        "tp": 2,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 256,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": 22.99,
+      "linked": true,
+      "log_sha256": "ef76e60f232fb83e677ba1a69109883b90bce763d74056b6ba008fbcfcc87111",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "rank0_forward_backward",
+      "pp0_fwd_bwd_mib": 37572.07,
+      "line": 683,
+      "record_count": 8,
+      "model": {
+        "lengths": [
+          9,
+          9,
+          9,
+          5
+        ],
+        "pp0_fwd_bwd_mib": 37459.828674316406,
+        "rank0_csv_gib": 22.986587524414062,
+        "job_peak_gb": 42.279477312,
+        "job_conservative_gb": 45.131751488
+      }
+    },
+    {
+      "id": "14098624",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14098624-bench_3.57G_dp1_tp1_pp16_acc256_mbs1_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "Success",
+      "shape": {
+        "hidden_size": 3072,
+        "num_hidden_layers": 28,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 8192,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 1,
+        "pp": 16,
+        "tp": 1,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 256,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": true
+      },
+      "csv_alloc_gib": 10.61,
+      "linked": true,
+      "log_sha256": "a7b1b789d95b8fa2d710b0848e28874a5167a1923d0cce7432d871bbcc517143",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "rank0_forward_backward",
+      "pp0_fwd_bwd_mib": 27063.19,
+      "line": 735,
+      "record_count": 8,
+      "model": {
+        "lengths": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0
+        ],
+        "pp0_fwd_bwd_mib": 26961.672332763672,
+        "rank0_csv_gib": 10.611045837402344,
+        "job_peak_gb": 31.271362528,
+        "job_conservative_gb": 32.547545088
+      }
+    },
+    {
+      "id": "14098990",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14098990-bench_1.34G_dp2_tp8_pp8_acc8_mbs16_seq4096_zero1_tpmodeRED_vocab131k.out",
+      "csv_status": "Success",
+      "shape": {
+        "hidden_size": 2048,
+        "num_hidden_layers": 16,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 8192,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 2,
+        "pp": 8,
+        "tp": 8,
+        "zero_stage": 1,
+        "batch_accumulation_per_replica": 8,
+        "micro_batch_size": 16,
+        "tie_word_embeddings": true
+      },
+      "csv_alloc_gib": 1.49,
+      "linked": true,
+      "log_sha256": "cb2f67bfe1fb38c191f1057d59b1b7a1dcc907cb1a85ecb09c8878c568b764a7",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "rank0_forward_backward",
+      "pp0_fwd_bwd_mib": 21600.24,
+      "line": 72332,
+      "record_count": 8,
+      "model": {
+        "lengths": [
+          3,
+          3,
+          3,
+          3,
+          2,
+          1,
+          1,
+          0
+        ],
+        "pp0_fwd_bwd_mib": 21531.14373779297,
+        "rank0_csv_gib": 1.4938468933105469,
+        "job_peak_gb": 25.577040576,
+        "job_conservative_gb": 26.264931008
+      }
+    },
+    {
+      "id": "14102868",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14102868-bench_1.34G_dp1_tp8_pp16_acc256_mbs1_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "Success",
+      "shape": {
+        "hidden_size": 2048,
+        "num_hidden_layers": 16,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 8192,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 1,
+        "pp": 16,
+        "tp": 8,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 256,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": true
+      },
+      "csv_alloc_gib": 0.94,
+      "linked": true,
+      "log_sha256": "2755ecf17d6f6758d1e5c217b3a4179a78928144686c1ea33fa4b3b734731bc1",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "rank0_forward_backward",
+      "pp0_fwd_bwd_mib": 2675.16,
+      "line": 1408,
+      "record_count": 8,
+      "model": {
+        "lengths": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "pp0_fwd_bwd_mib": 2645.26611328125,
+        "rank0_csv_gib": 0.9386138916015625,
+        "job_peak_gb": 5.77376256,
+        "job_conservative_gb": 5.910093824
+      }
+    },
+    {
+      "id": "14102878",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14102878-bench_80G_dp1_tp4_pp32_acc256_mbs1_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "Success",
+      "shape": {
+        "hidden_size": 8192,
+        "num_hidden_layers": 80,
+        "num_attention_heads": 64,
+        "num_key_value_heads": 64,
+        "intermediate_size": 28672,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 1,
+        "pp": 32,
+        "tp": 4,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 256,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": 16.93,
+      "linked": true,
+      "log_sha256": "27141a9642f18e62c360a3ddd686443c593eef1babe307a3645834031db4d49c",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "rank0_forward_backward",
+      "pp0_fwd_bwd_mib": 55194.11,
+      "line": 1468,
+      "record_count": 8,
+      "model": {
+        "lengths": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "pp0_fwd_bwd_mib": 54971.91548156738,
+        "rank0_csv_gib": 16.925628662109375,
+        "job_peak_gb": 60.642231248,
+        "job_conservative_gb": 62.136214528
+      }
+    },
+    {
+      "id": "14113218",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14113218-bench_1.34G_dp32_tp1_pp4_acc8_mbs1_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "Success",
+      "shape": {
+        "hidden_size": 2048,
+        "num_hidden_layers": 16,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 8192,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 32,
+        "pp": 4,
+        "tp": 1,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 8,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": true
+      },
+      "csv_alloc_gib": 11.32,
+      "linked": true,
+      "log_sha256": "5149dfe2bb9e80d08ffa242d2660c406665d17dab434575558417c69bc0cda7a",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "rank0_forward_backward",
+      "pp0_fwd_bwd_mib": 20109.69,
+      "line": 1208,
+      "record_count": 8,
+      "model": {
+        "lengths": [
+          5,
+          5,
+          5,
+          1
+        ],
+        "pp0_fwd_bwd_mib": 20013.51593017578,
+        "rank0_csv_gib": 11.315322875976562,
+        "job_peak_gb": 23.98569248,
+        "job_conservative_gb": 25.294356288
+      }
+    },
+    {
+      "id": "14113500",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14113500-bench_1.34G_dp8_tp4_pp1_acc2_mbs16_seq4096_zero1_tpmodeRED_vocab131k.out",
+      "csv_status": "Success",
+      "shape": {
+        "hidden_size": 2048,
+        "num_hidden_layers": 16,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 8192,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 8,
+        "pp": 1,
+        "tp": 4,
+        "zero_stage": 1,
+        "batch_accumulation_per_replica": 2,
+        "micro_batch_size": 16,
+        "tie_word_embeddings": true
+      },
+      "csv_alloc_gib": 4.25,
+      "linked": true,
+      "log_sha256": "2e0243de57f47b4daa4e645b5206bb305660f61d76bb43ba5f9548674ff08d10",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "rank0_forward_backward",
+      "pp0_fwd_bwd_mib": 46160.35,
+      "line": 725,
+      "record_count": 8,
+      "model": {
+        "lengths": [
+          16
+        ],
+        "pp0_fwd_bwd_mib": 46154.54797363281,
+        "rank0_csv_gib": 4.242927074432373,
+        "job_peak_gb": 51.396551296,
+        "job_conservative_gb": 56.3627424
+      }
+    },
+    {
+      "id": "14280956",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14280956-bench_80G_dp1_tp4_pp16_acc256_mbs1_seq4096_zero0_tpmodeRED_vocab131k_gqa8.out",
+      "csv_status": "Success",
+      "shape": {
+        "hidden_size": 8192,
+        "num_hidden_layers": 80,
+        "num_attention_heads": 64,
+        "num_key_value_heads": 8,
+        "intermediate_size": 28672,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 1,
+        "pp": 16,
+        "tp": 4,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 256,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": 26.21,
+      "linked": true,
+      "log_sha256": "31eeabe05473917421abd17fc3b9a277d15a222bd22228c614a8e907040bbbcf",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "rank0_forward_backward",
+      "pp0_fwd_bwd_mib": 59204.73,
+      "line": 1100,
+      "record_count": 8,
+      "model": {
+        "lengths": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          1,
+          1,
+          0
+        ],
+        "pp0_fwd_bwd_mib": 58983.079498291016,
+        "rank0_csv_gib": 26.21063232421875,
+        "job_peak_gb": 64.848241568,
+        "job_conservative_gb": 67.173508096
+      }
+    },
+    {
+      "id": "14113494",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14113494-bench_1.34G_dp16_tp2_pp1_acc2_mbs8_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 2048,
+        "num_hidden_layers": 16,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 8192,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 16,
+        "pp": 1,
+        "tp": 2,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 2,
+        "micro_batch_size": 8,
+        "tie_word_embeddings": true
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "302bfbc4399a0ecb9fb34d1b6033cd982a5a1813b5884e94be9415ab65bad3b6",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "loss center",
+        "line": 927,
+        "request_mib": 8192.0,
+        "allocated_mib": 48107.52,
+        "unallocated_reserved_mib": 14110.72,
+        "free_mib": 8089.6,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          16
+        ],
+        "pp0_fwd_bwd_mib": 56299.35266113281,
+        "rank0_csv_gib": 12.821571350097656,
+        "job_peak_gb": 62.034150016,
+        "job_conservative_gb": 67.67142976
+      }
+    },
+    {
+      "id": "14113351",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14113351-bench_1.34G_dp64_tp1_pp1_acc1_mbs4_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 2048,
+        "num_hidden_layers": 16,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 8192,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 64,
+        "pp": 1,
+        "tp": 1,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 1,
+        "micro_batch_size": 4,
+        "tie_word_embeddings": true
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "b2d85a3001d16a7c7a796d49ce43003d33f7d69d90a6e519f0f8060472efbd7d",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "loss cast",
+        "line": 1523,
+        "request_mib": 8192.0,
+        "allocated_mib": 56555.52,
+        "unallocated_reserved_mib": 6215.68,
+        "free_mib": 6492.16,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          16
+        ],
+        "pp0_fwd_bwd_mib": 68843.35217285156,
+        "rank0_csv_gib": 25.071571350097656,
+        "job_peak_gb": 75.187486848,
+        "job_conservative_gb": 82.166943872
+      }
+    },
+    {
+      "id": "14113361",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14113361-bench_1.34G_dp32_tp1_pp1_acc2_mbs4_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 2048,
+        "num_hidden_layers": 16,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 8192,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 32,
+        "pp": 1,
+        "tp": 1,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 2,
+        "micro_batch_size": 4,
+        "tie_word_embeddings": true
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "eecfd592d0a27eb80923e3e8f8c6cb7b919feb6a8db6c7c56a61ae798f8bf5e1",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "loss center",
+        "line": 752,
+        "request_mib": 8192.0,
+        "allocated_mib": 50411.52,
+        "unallocated_reserved_mib": 12072.96,
+        "free_mib": 6840.32,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          16
+        ],
+        "pp0_fwd_bwd_mib": 68843.35217285156,
+        "rank0_csv_gib": 25.071571350097656,
+        "job_peak_gb": 75.187486848,
+        "job_conservative_gb": 82.166943872
+      }
+    },
+    {
+      "id": "14113511",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14113511-bench_8.86G_dp8_tp2_pp1_acc16_mbs2_seq4096_zero1_tpmodeRED_vocab131k.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 4096,
+        "num_hidden_layers": 32,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 14336,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 8,
+        "pp": 1,
+        "tp": 2,
+        "zero_stage": 1,
+        "batch_accumulation_per_replica": 16,
+        "micro_batch_size": 2,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": null,
+      "linked": false,
+      "evidence": "missing_at_pinned_revision",
+      "model": {
+        "lengths": [
+          32
+        ],
+        "pp0_fwd_bwd_mib": 60658.920654296875,
+        "rank0_csv_gib": 48.69041347503662,
+        "job_peak_gb": 66.605488384,
+        "job_conservative_gb": 76.538132736
+      }
+    },
+    {
+      "id": "14311348",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14311348-bench_78.7G_dp2_tp4_pp16_acc64_mbs2_seq4096_zero1_tpmodeRED_vocab49k_gqa8.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 8192,
+        "num_hidden_layers": 80,
+        "num_attention_heads": 64,
+        "num_key_value_heads": 8,
+        "intermediate_size": 28672,
+        "vocab_size": 49152,
+        "sequence_length": 4096,
+        "dp": 2,
+        "pp": 16,
+        "tp": 4,
+        "zero_stage": 1,
+        "batch_accumulation_per_replica": 64,
+        "micro_batch_size": 2,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "6f3aa90e644e8a4d0b33c5c425f9e5ef6bc69021329b25ce274a6b695e49b4d0",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": false,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "row shard",
+        "line": 1443,
+        "request_mib": 32.0,
+        "allocated_mib": 68638.72,
+        "unallocated_reserved_mib": 1587.2,
+        "free_mib": 15.94,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          1,
+          1,
+          0
+        ],
+        "pp0_fwd_bwd_mib": 78600.62719726562,
+        "rank0_csv_gib": 22.233978271484375,
+        "job_peak_gb": 85.418731264,
+        "job_conservative_gb": 88.57304448
+      }
+    },
+    {
+      "id": "14113365",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14113365-bench_3.57G_dp32_tp2_pp1_acc2_mbs4_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 3072,
+        "num_hidden_layers": 28,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 8192,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 32,
+        "pp": 1,
+        "tp": 2,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 2,
+        "micro_batch_size": 4,
+        "tie_word_embeddings": true
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "be8fab85a50c410bfe8c2ee0f1ecc0b2e0a667f3287da0c7bafc2d956787b716",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "loss cast",
+        "line": 1322,
+        "request_mib": 4096.0,
+        "allocated_mib": 64317.44,
+        "unallocated_reserved_mib": 4147.2,
+        "free_mib": 589.94,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          28
+        ],
+        "pp0_fwd_bwd_mib": 70454.12216186523,
+        "rank0_csv_gib": 33.55501937866211,
+        "job_peak_gb": 76.8765016,
+        "job_conservative_gb": 82.597882464
+      }
+    },
+    {
+      "id": "14280989",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14280989-bench_469G_dp1_tp8_pp32_acc256_mbs1_seq4096_zero0_tpmodeRED_vocab131k_gqa8.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 16384,
+        "num_hidden_layers": 126,
+        "num_attention_heads": 128,
+        "num_key_value_heads": 8,
+        "intermediate_size": 53248,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 1,
+        "pp": 32,
+        "tp": 8,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 256,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "b5f3974022bbe8487d3c468471c9a0ad3640d7a6f7b4899a7c0c9665c4e4ae74",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "NCCL",
+        "line": 2321,
+        "request_mib": 10.0
+      },
+      "model": {
+        "lengths": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          2
+        ],
+        "pp0_fwd_bwd_mib": 73821.98626708984,
+        "rank0_csv_gib": 31.537353515625,
+        "job_peak_gb": 80.407963072,
+        "job_conservative_gb": 82.103526912
+      }
+    },
+    {
+      "id": "14113510",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14113510-bench_8.86G_dp4_tp2_pp1_acc32_mbs2_seq4096_zero1_tpmodeRED_vocab131k.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 4096,
+        "num_hidden_layers": 32,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 14336,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 4,
+        "pp": 1,
+        "tp": 2,
+        "zero_stage": 1,
+        "batch_accumulation_per_replica": 32,
+        "micro_batch_size": 2,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "be7963091008f9ff7a5f5103412810f6c02217d1355976a3ad8d73334c85be42",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "loss cast",
+        "line": 715,
+        "request_mib": 2048.0,
+        "allocated_mib": 63928.32,
+        "unallocated_reserved_mib": 5570.56,
+        "free_mib": 1239.04,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          32
+        ],
+        "pp0_fwd_bwd_mib": 66995.30151367188,
+        "rank0_csv_gib": 55.909597396850586,
+        "job_peak_gb": 73.24966528,
+        "job_conservative_gb": 83.182309632
+      }
+    },
+    {
+      "id": "14113515",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14113515-bench_8.86G_dp2_tp4_pp1_acc32_mbs4_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 4096,
+        "num_hidden_layers": 32,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 14336,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 2,
+        "pp": 1,
+        "tp": 4,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 32,
+        "micro_batch_size": 4,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "7adcd0eee4049d6b9beff69210817b962af304d0506dc7f166e43300b39699e1",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "loss cast",
+        "line": 834,
+        "request_mib": 2048.0,
+        "allocated_mib": 68280.32,
+        "unallocated_reserved_mib": 1863.68,
+        "free_mib": 1361.92,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          32
+        ],
+        "pp0_fwd_bwd_mib": 71350.09497070312,
+        "rank0_csv_gib": 41.59870910644531,
+        "job_peak_gb": 77.815997184,
+        "job_conservative_gb": 83.319456512
+      }
+    },
+    {
+      "id": "14311336",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14311336-bench_78.7G_dp1_tp4_pp8_acc256_mbs1_seq4096_zero0_tpmodeRED_vocab49k_gqa8.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 8192,
+        "num_hidden_layers": 80,
+        "num_attention_heads": 64,
+        "num_key_value_heads": 8,
+        "intermediate_size": 28672,
+        "vocab_size": 49152,
+        "sequence_length": 4096,
+        "dp": 1,
+        "pp": 8,
+        "tp": 4,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 256,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "efcc694f3d3ef97d4e3fc29d3ec1cb230f53a34ef5484439c26246c46abad0e9",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": false,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "SwiGLU",
+        "line": 1031,
+        "request_mib": 56.0,
+        "allocated_mib": 65003.52,
+        "unallocated_reserved_mib": 857.49,
+        "free_mib": 31.94,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          3
+        ],
+        "pp0_fwd_bwd_mib": 71974.29023742676,
+        "rank0_csv_gib": 41.334075927734375,
+        "job_peak_gb": 78.47051336,
+        "job_conservative_gb": 82.495824768
+      }
+    },
+    {
+      "id": "14311334",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14311334-bench_80G_dp1_tp8_pp4_acc128_mbs2_seq4096_zero0_tpmodeRED_vocab131k_gqa8.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 8192,
+        "num_hidden_layers": 80,
+        "num_attention_heads": 64,
+        "num_key_value_heads": 8,
+        "intermediate_size": 28672,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 1,
+        "pp": 4,
+        "tp": 8,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 128,
+        "micro_batch_size": 2,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "0534b2de596a5b09992685c35e1206677915f1c5a0af4b258d121cd3a155bd3d",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "row projection",
+        "line": 961,
+        "request_mib": 128.0,
+        "allocated_mib": 67829.76,
+        "unallocated_reserved_mib": 702.08,
+        "free_mib": 7.94,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          21,
+          21,
+          21,
+          17
+        ],
+        "pp0_fwd_bwd_mib": 68588.56442260742,
+        "rank0_csv_gib": 40.241119384765625,
+        "job_peak_gb": 74.920322528,
+        "job_conservative_gb": 79.949981152
+      }
+    },
+    {
+      "id": "14113220",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14113220-bench_8.86G_dp32_tp1_pp4_acc8_mbs1_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 4096,
+        "num_hidden_layers": 32,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 14336,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 32,
+        "pp": 4,
+        "tp": 1,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 8,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "e24b1ed55cc8be4c2d4d6a4db0ab85adafda2da9be256908e4b9dd0e115644a3",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "KV concat",
+        "line": 1279,
+        "request_mib": 64.0,
+        "allocated_mib": 68505.6,
+        "unallocated_reserved_mib": 86.26,
+        "free_mib": 43.94,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          9,
+          9,
+          9,
+          5
+        ],
+        "pp0_fwd_bwd_mib": 79917.5317993164,
+        "rank0_csv_gib": 50.853912353515625,
+        "job_peak_gb": 86.799605824,
+        "job_conservative_gb": 92.436897856
+      }
+    },
+    {
+      "id": "14113238",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14113238-bench_8.86G_dp64_tp1_pp4_acc4_mbs1_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 4096,
+        "num_hidden_layers": 32,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "intermediate_size": 14336,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 64,
+        "pp": 4,
+        "tp": 1,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 4,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "464c080fe0afb6f15fb427246ea35e44ae09932d93b393022d4af6f362e92682",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "SiLU",
+        "line": 1999,
+        "request_mib": 112.0,
+        "allocated_mib": 68823.04,
+        "unallocated_reserved_mib": 117.75,
+        "free_mib": 69.94,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          9,
+          9,
+          9,
+          5
+        ],
+        "pp0_fwd_bwd_mib": 79917.5317993164,
+        "rank0_csv_gib": 50.853912353515625,
+        "job_peak_gb": 86.799605824,
+        "job_conservative_gb": 92.436897856
+      }
+    },
+    {
+      "id": "14280946",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14280946-bench_80G_dp1_tp4_pp8_acc256_mbs1_seq4096_zero0_tpmodeRED_vocab131k_gqa8.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 8192,
+        "num_hidden_layers": 80,
+        "num_attention_heads": 64,
+        "num_key_value_heads": 8,
+        "intermediate_size": 28672,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 1,
+        "pp": 8,
+        "tp": 4,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 256,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "e217987c47dd9fcf2c0aecefb42cf12b8573a21939549bb53b3fab13b77e29cc",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "row projection",
+        "line": 1009,
+        "request_mib": 64.0,
+        "allocated_mib": 65085.44,
+        "unallocated_reserved_mib": 783.59,
+        "free_mib": 15.94,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          3
+        ],
+        "pp0_fwd_bwd_mib": 75174.29023742676,
+        "rank0_csv_gib": 44.146575927734375,
+        "job_peak_gb": 81.82595656,
+        "job_conservative_gb": 85.851267968
+      }
+    },
+    {
+      "id": "14280960",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14280960-bench_80G_dp2_tp4_pp8_acc128_mbs1_seq4096_zero0_tpmodeRED_vocab131k_gqa8.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 8192,
+        "num_hidden_layers": 80,
+        "num_attention_heads": 64,
+        "num_key_value_heads": 8,
+        "intermediate_size": 28672,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 2,
+        "pp": 8,
+        "tp": 4,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 128,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "f8fef2bde80516e632de1983a2b741a826c1dbf229a0adc2975de223a780ee2e",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "SiLU",
+        "line": 1234,
+        "request_mib": 56.0,
+        "allocated_mib": 66334.72,
+        "unallocated_reserved_mib": 636.38,
+        "free_mib": 45.94,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          3
+        ],
+        "pp0_fwd_bwd_mib": 80174.63398742676,
+        "rank0_csv_gib": 49.02972412109375,
+        "job_peak_gb": 87.069197008,
+        "job_conservative_gb": 91.094508416
+      }
+    },
+    {
+      "id": "14280978",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14280978-bench_80G_dp4_tp4_pp8_acc64_mbs1_seq4096_zero0_tpmodeRED_vocab131k_gqa8.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 8192,
+        "num_hidden_layers": 80,
+        "num_attention_heads": 64,
+        "num_key_value_heads": 8,
+        "intermediate_size": 28672,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 4,
+        "pp": 8,
+        "tp": 4,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 64,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "34e5e009f9cd422f807b1c24ab910947a65fb0c6e6ed5ee13c9963dd2255a5a7",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "row projection",
+        "line": 1428,
+        "request_mib": 64.0,
+        "allocated_mib": 66519.04,
+        "unallocated_reserved_mib": 662.12,
+        "free_mib": 61.94,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          3
+        ],
+        "pp0_fwd_bwd_mib": 80174.63398742676,
+        "rank0_csv_gib": 49.02972412109375,
+        "job_peak_gb": 87.069197008,
+        "job_conservative_gb": 91.094508416
+      }
+    },
+    {
+      "id": "14311340",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14311340-bench_78.7G_dp2_tp4_pp8_acc64_mbs2_seq4096_zero1_tpmodeRED_vocab49k_gqa8.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 8192,
+        "num_hidden_layers": 80,
+        "num_attention_heads": 64,
+        "num_key_value_heads": 8,
+        "intermediate_size": 28672,
+        "vocab_size": 49152,
+        "sequence_length": 4096,
+        "dp": 2,
+        "pp": 8,
+        "tp": 4,
+        "zero_stage": 1,
+        "batch_accumulation_per_replica": 64,
+        "micro_batch_size": 2,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "8a8e5f55be3b6e21eb75c231f22114acd32cd5b1b97af02c5824b30325b1d809",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": false,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "SwiGLU",
+        "line": 1159,
+        "request_mib": 112.0,
+        "allocated_mib": 68782.08,
+        "unallocated_reserved_mib": 1576.96,
+        "free_mib": 3.94,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          3
+        ],
+        "pp0_fwd_bwd_mib": 85658.43951416016,
+        "rank0_csv_gib": 39.17375183105469,
+        "job_peak_gb": 92.819383872,
+        "job_conservative_gb": 98.112955968
+      }
+    },
+    {
+      "id": "14278914",
+      "url": "https://huggingface.co/datasets/nanotron/ultrascale-playbook-data/resolve/d58841ceda472c103c127a49a83526ec111f55d4/logs/14278914-bench_80G_dp1_tp4_pp8_acc256_mbs1_seq4096_zero0_tpmodeRED_vocab131k.out",
+      "csv_status": "OOM",
+      "shape": {
+        "hidden_size": 8192,
+        "num_hidden_layers": 80,
+        "num_attention_heads": 64,
+        "num_key_value_heads": 64,
+        "intermediate_size": 28672,
+        "vocab_size": 131072,
+        "sequence_length": 4096,
+        "dp": 1,
+        "pp": 8,
+        "tp": 4,
+        "zero_stage": 0,
+        "batch_accumulation_per_replica": 256,
+        "micro_batch_size": 1,
+        "tie_word_embeddings": false
+      },
+      "csv_alloc_gib": null,
+      "linked": true,
+      "log_sha256": "868b315cd433379881066420e5daf2bd7a53e7772cdf201a548ce2db3f271acb",
+      "checks": [
+        "rendezvous_id",
+        "run_suffix",
+        "all_shape_fields"
+      ],
+      "name_prefix_match": true,
+      "evidence": "allocation_failure",
+      "failure": {
+        "site": "backward",
+        "line": 914,
+        "request_mib": 512.0,
+        "allocated_mib": 63057.92,
+        "unallocated_reserved_mib": 4976.64,
+        "free_mib": 389.94,
+        "capacity_mib": 81233.92
+      },
+      "model": {
+        "lengths": [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          3
+        ],
+        "pp0_fwd_bwd_mib": 85954.29023742676,
+        "rank0_csv_gib": 49.560638427734375,
+        "job_peak_gb": 93.12960584,
+        "job_conservative_gb": 97.846977408
+      }
+    }
+  ]
+}

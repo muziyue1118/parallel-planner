@@ -1,0 +1,39 @@
+{
+  "name": "Llama 3.1 405B / 16384×H100",
+  "model": {
+    "name": "Llama 3.1 405B",
+    "hidden": 16384,
+    "heads": 128,
+    "kv_heads": 8,
+    "ffn": 53248,
+    "layers": 126,
+    "vocab": 128256,
+    "tied": false
+  },
+  "hardware": {
+    "gpu": "H100",
+    "gpus": 16384
+  },
+  "training": {
+    "seq": 8192,
+    "global_batch": 2048,
+    "precision": "bf16"
+  },
+  "strategy": {
+    "tp": 8,
+    "pp": 16,
+    "cp": 1,
+    "ep": 1,
+    "vp": 1,
+    "mbs": 1,
+    "zero": 2,
+    "schedule": "gpipe"
+  },
+  "evidence": {
+    "category": "proxy",
+    "unit": "TFLOP/s/GPU",
+    "observed": 400,
+    "source": "https://arxiv.org/pdf/2407.21783#page=10",
+    "note": "表 4。短序列，按每副本 16 样本和 DP128 推出 GBS 2048。按 ISCA 2025 §3.1.3 以 GPipe 和 ZeRO-2 近似此规模的灵活流水；FSDP 细节和 FLOP 计数口径可能不同。"
+  }
+}

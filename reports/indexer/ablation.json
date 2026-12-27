@@ -1,0 +1,130 @@
+[
+  {
+    "lengths": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "policy": "direct",
+    "tps_gpu": 8021.759497544482,
+    "ms": 2042.4446787534905,
+    "peak_gb": 23.980727808,
+    "extra_gib": 192.0,
+    "exposed_ms": 1041.7173448225103,
+    "independent_ms": 850.8815887231768,
+    "level": "Custom Runtime"
+  },
+  {
+    "lengths": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "policy": "stream",
+    "tps_gpu": 7920.841294560525,
+    "ms": 2068.467147707072,
+    "peak_gb": 23.980727808,
+    "extra_gib": 192.0,
+    "exposed_ms": 1072.511999660536,
+    "independent_ms": 896.1587239645761,
+    "level": "Custom Runtime"
+  },
+  {
+    "lengths": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "policy": "recompute",
+    "tps_gpu": 14868.376046161491,
+    "ms": 1101.9360789055233,
+    "peak_gb": 17.185529344,
+    "extra_gib": 3.796875,
+    "exposed_ms": 68.09995777454336,
+    "independent_ms": 1.3780298512076072,
+    "level": "Custom Runtime"
+  },
+  {
+    "lengths": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "policy": "relay",
+    "tps_gpu": 8021.759497544482,
+    "ms": 2042.4446787534905,
+    "peak_gb": 23.980727808,
+    "extra_gib": 192.0,
+    "exposed_ms": 1041.7173448225103,
+    "independent_ms": 850.8815887231768,
+    "level": "Custom Runtime"
+  },
+  {
+    "lengths": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "policy": "direct",
+    "tps_gpu": 18866.15426859474,
+    "ms": 868.4334796982648,
+    "peak_gb": 17.8119552,
+    "extra_gib": 0.0,
+    "exposed_ms": 69.3278872477906,
+    "independent_ms": 0,
+    "level": "Adapter"
+  },
+  {
+    "lengths": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "policy": "stream",
+    "tps_gpu": 18866.15426859474,
+    "ms": 868.4334796982648,
+    "peak_gb": 17.8119552,
+    "extra_gib": 0.0,
+    "exposed_ms": 69.3278872477906,
+    "independent_ms": 0,
+    "level": "Custom Runtime"
+  },
+  {
+    "lengths": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "policy": "recompute",
+    "tps_gpu": 18856.420999278434,
+    "ms": 868.8817459382645,
+    "peak_gb": 17.8119552,
+    "extra_gib": 0.0,
+    "exposed_ms": 69.32788724779037,
+    "independent_ms": 0,
+    "level": "Custom Runtime"
+  },
+  {
+    "lengths": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "policy": "relay",
+    "tps_gpu": 18866.15426859474,
+    "ms": 868.4334796982648,
+    "peak_gb": 17.8119552,
+    "extra_gib": 0.0,
+    "exposed_ms": 69.3278872477906,
+    "independent_ms": 0,
+    "level": "Adapter"
+  }
+]

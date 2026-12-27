@@ -1,0 +1,363 @@
+{
+  "rows": [
+    {
+      "global_batch": 8,
+      "precision": "bf16",
+      "status": "PROVEN_OPTIMAL",
+      "same_training": false,
+      "best": {
+        "time": 0.002762877250066274,
+        "tokens_per_second": 2965024.9571541753,
+        "tps_gpu": 741256.2392885438,
+        "mfu": 0.07668133753378374,
+        "peak_gb": 3.320376832,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 1,
+          "level": "Native",
+          "requirements": []
+        },
+        "feasible": true
+      },
+      "pareto": false
+    },
+    {
+      "global_batch": 8,
+      "precision": "fp8",
+      "status": "PROVEN_OPTIMAL",
+      "same_training": false,
+      "best": {
+        "time": 0.0006328137602155409,
+        "tokens_per_second": 12945356.935996061,
+        "tps_gpu": 3236339.2339990153,
+        "mfu": 0.16731152327460588,
+        "peak_gb": 3.271343616,
+        "strategy": {
+          "tp": 1,
+          "pp": 2,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "zero_bubble",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            2,
+            2
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 2,
+          "edp": 2,
+          "microbatches": 2,
+          "level": "Research",
+          "requirements": [
+            "Custom scheduler; no stock Megatron flags",
+            "需要目标框架之外的流水线调度器。"
+          ]
+        },
+        "feasible": true
+      },
+      "pareto": true
+    },
+    {
+      "global_batch": 16,
+      "precision": "bf16",
+      "status": "PROVEN_OPTIMAL",
+      "same_training": true,
+      "best": {
+        "time": 0.005235632432072847,
+        "tokens_per_second": 3129325.867040171,
+        "tps_gpu": 782331.4667600427,
+        "mfu": 0.08093048002335258,
+        "peak_gb": 3.320376832,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 2,
+          "level": "Native",
+          "requirements": []
+        },
+        "feasible": true
+      },
+      "pareto": false
+    },
+    {
+      "global_batch": 16,
+      "precision": "fp8",
+      "status": "PROVEN_OPTIMAL",
+      "same_training": false,
+      "best": {
+        "time": 0.0010512963700614773,
+        "tokens_per_second": 15584568.221273229,
+        "tps_gpu": 3896142.055318307,
+        "mfu": 0.20142185816660224,
+        "peak_gb": 3.391143424,
+        "strategy": {
+          "tp": 1,
+          "pp": 2,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "zero_bubble",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            2,
+            2
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 2,
+          "edp": 2,
+          "microbatches": 4,
+          "level": "Research",
+          "requirements": [
+            "Custom scheduler; no stock Megatron flags",
+            "需要目标框架之外的流水线调度器。"
+          ]
+        },
+        "feasible": true
+      },
+      "pareto": false
+    },
+    {
+      "global_batch": 32,
+      "precision": "bf16",
+      "status": "PROVEN_OPTIMAL",
+      "same_training": false,
+      "best": {
+        "time": 0.010181142796085991,
+        "tokens_per_second": 3218499.2054720256,
+        "tps_gpu": 804624.8013680064,
+        "mfu": 0.08323667675428006,
+        "peak_gb": 3.679776256,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "gpipe",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": false,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 4,
+          "level": "Research",
+          "requirements": [
+            "Custom scheduler; no stock Megatron flags",
+            "需要目标框架之外的流水线调度器。"
+          ]
+        },
+        "feasible": true
+      },
+      "pareto": false
+    },
+    {
+      "global_batch": 32,
+      "precision": "fp8",
+      "status": "PROVEN_OPTIMAL",
+      "same_training": false,
+      "best": {
+        "time": 0.0018963109630113343,
+        "tokens_per_second": 17279866.350592915,
+        "tps_gpu": 4319966.587648229,
+        "mfu": 0.2233326416099204,
+        "peak_gb": 3.320376832,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 4,
+          "level": "Native",
+          "requirements": []
+        },
+        "feasible": true
+      },
+      "pareto": false
+    },
+    {
+      "global_batch": 64,
+      "precision": "bf16",
+      "status": "PROVEN_OPTIMAL",
+      "same_training": false,
+      "best": {
+        "time": 0.020072163524112285,
+        "tokens_per_second": 3265019.235284374,
+        "tps_gpu": 816254.8088210935,
+        "mfu": 0.08443977560156471,
+        "peak_gb": 4.158975488,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "gpipe",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": false,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 8,
+          "level": "Research",
+          "requirements": [
+            "Custom scheduler; no stock Megatron flags",
+            "需要目标框架之外的流水线调度器。"
+          ]
+        },
+        "feasible": true
+      },
+      "pareto": false
+    },
+    {
+      "global_batch": 64,
+      "precision": "fp8",
+      "status": "PROVEN_OPTIMAL",
+      "same_training": false,
+      "best": {
+        "time": 0.003502499857962966,
+        "tokens_per_second": 18711207.040024083,
+        "tps_gpu": 4677801.760006021,
+        "mfu": 0.2418319222599388,
+        "peak_gb": 3.320376832,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 8,
+          "level": "Native",
+          "requirements": []
+        },
+        "feasible": true
+      },
+      "pareto": true
+    }
+  ],
+  "warning": "Batch and precision changes can alter convergence. Comparison is throughput only."
+}

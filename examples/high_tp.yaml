@@ -1,0 +1,32 @@
+name: Nanotron 14099238
+model:
+  name: Nanotron H3072
+  hidden: 3072
+  layers: 28
+  heads: 32
+  kv_heads: 32
+  ffn: 8192
+  vocab: 131072
+  tied: true
+training:
+  seq: 4096
+  global_batch: 256
+  precision: bf16
+  framework: nanotron
+  memory_policy: conservative
+hardware:
+  gpu: H100
+  gpus: 256
+  collective_check_us: 1346.95
+  dp_check_us: 1346.95
+  host_forward_us: 287.9
+  host_backward_us: 304.65
+strategy:
+  tp: 8
+  pp: 4
+  mbs: 4
+  zero: 1
+  sp: true
+  schedule: 1f1b
+  bucket_mb: 25
+  recompute: none

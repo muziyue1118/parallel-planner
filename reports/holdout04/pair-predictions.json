@@ -1,0 +1,100 @@
+{
+  "protocol_sha256": "f05c8be442c555b56bc3b0c2b9397353744842ad404cb9875ad125f59c902958",
+  "main_protocol_sha256": "b4cd209d2853457a82aa85423972db032e19496851245e7ad805b3f11709ab98",
+  "inputs_sha256": "802a6c319deabdf68a31d74064ec43d39748867fd268a1e4283a63c2acf64bcb",
+  "engine_sha256": "b65322958902604e6f5e6db0f25179689a0ffb0ef9b1fe764338441f331cc4d4",
+  "script_sha256": "5435e99c38c08439f10c31f4cf3f1a7af640e54944f16958f54f63dc09085b9b",
+  "helper_sha256": "9260d7eaaeb445e6592b1eddc8222ce59ea735ce9e3296ce951b210376715e9a",
+  "rows": [
+    {
+      "id": "olmo-none",
+      "series": "recompute",
+      "gpu": "B300",
+      "gpus": 4,
+      "ep": 4,
+      "source": "https://arxiv.org/pdf/2611.18956#page=103",
+      "ceiling": 123793.51827437937,
+      "feasible": true,
+      "rejection": "",
+      "predicted": 62032.68487431213,
+      "predicted_step_s": 2.1129506205570863,
+      "peak_gb": 103.4964515682069,
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 4,
+        "etp": 1,
+        "vp": 1,
+        "mbs": 2,
+        "zero": 1,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cross": "direct",
+        "cp_algo": "ring",
+        "overlap": true,
+        "lengths": [
+          8
+        ],
+        "offload": false,
+        "sp": false,
+        "bucket_mb": 128,
+        "collective": "ring",
+        "placement": "compact",
+        "dp": 4,
+        "edp": 1,
+        "microbatches": 8,
+        "level": "Adapter",
+        "requirements": [
+          "需要匹配分块、填充和融合策略的专家内核或通信适配。"
+        ]
+      },
+      "bound_violation": false
+    },
+    {
+      "id": "olmo-full",
+      "series": "recompute",
+      "gpu": "B300",
+      "gpus": 4,
+      "ep": 4,
+      "source": "https://arxiv.org/pdf/2611.18956#page=103",
+      "ceiling": 123793.51827437937,
+      "feasible": true,
+      "rejection": "",
+      "predicted": 46373.93978858718,
+      "predicted_step_s": 2.826415020969544,
+      "peak_gb": 82.96874136020689,
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 4,
+        "etp": 1,
+        "vp": 1,
+        "mbs": 2,
+        "zero": 1,
+        "schedule": "1f1b",
+        "recompute": "full",
+        "cross": "direct",
+        "cp_algo": "ring",
+        "overlap": true,
+        "lengths": [
+          8
+        ],
+        "offload": false,
+        "sp": false,
+        "bucket_mb": 128,
+        "collective": "ring",
+        "placement": "compact",
+        "dp": 4,
+        "edp": 1,
+        "microbatches": 8,
+        "level": "Adapter",
+        "requirements": [
+          "需要匹配分块、填充和融合策略的专家内核或通信适配。"
+        ]
+      },
+      "bound_violation": false
+    }
+  ]
+}

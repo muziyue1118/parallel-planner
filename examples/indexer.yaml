@@ -1,0 +1,46 @@
+name: 双历史层 Indexer · 16 × H200
+model:
+  name: GQA-12 / two-source indexer
+  # Only the third layer in each triple uses historical scores for sparse selection.
+  layers:
+    - {}
+    - {}
+    - {attention: sparse, index_k: 512}
+    - {}
+    - {}
+    - {attention: sparse, index_k: 512}
+    - {}
+    - {}
+    - {attention: sparse, index_k: 512}
+    - {}
+    - {}
+    - {attention: sparse, index_k: 512}
+  heads: 32
+  hidden: 4096
+  kv_heads: 8
+  ffn: 11008
+  vocab: 65536
+training: {seq: 8192, global_batch: 32, precision: bf16}
+hardware: {gpu: H200, gpus: 16, per_node: 8, nics: 8}
+cross_layer_dependencies:
+  - name: historical_attention_indexer
+    start: 2
+    stride: 3
+    consumer: {layer: i, operator: indexer}
+    sources:
+      - {layer: i-2, output: attention_probability}
+      - {layer: i-1, output: attention_probability}
+    aggregation: {type: weighted_sum, weights: [0.5, 0.5]}
+    selection: {type: topk, k: 512}
+    gradient: {scores: detached, indices: discrete}
+    allowed_implementations: [materialize, recompute, streaming_fusion, distributed_topk]
+strategy: {tp: 2, pp: 4, mbs: 1, zero: 1, schedule: 1f1b, lengths: [2, 3, 3, 4], cross: direct}
+search:
+  grid:
+    tp: [2, 4]
+    pp: [2, 4]
+    cp: [1, 2]
+    mbs: [1, 2]
+    pipeline: [[1f1b, 1], [zero_bubble, 1]]
+    partition: [even, dp]
+    cross: [local, direct, recompute, stream, relay]

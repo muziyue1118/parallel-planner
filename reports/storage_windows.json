@@ -1,0 +1,603 @@
+{
+  "scope": "post_disclosure_diagnostic_only",
+  "complete_peak": false,
+  "units": "GB=10^9 bytes, GiB=2^30 bytes",
+  "rows": [
+    {
+      "id": "qw1_8",
+      "layout": "native_adamw",
+      "parameters": 1836828672,
+      "rows": 512,
+      "options": {
+        "qkv_bias": true,
+        "foreach": false,
+        "cold": false,
+        "reserve_gb": 3.0,
+        "retain_logits": true,
+        "logsoftmax_bytes": 2,
+        "nll_copy_bytes": 4
+      },
+      "saved_per_layer_bytes": {
+        "checkpoints": 2097152
+      },
+      "windows_bytes": {
+        "loss": {
+          "weights": 3673657344,
+          "previous_grads": 3673657344,
+          "previous_moments": 7347314688,
+          "saved_blocks": 50331648,
+          "bf16_matrix_casts": 0,
+          "logits": 155582464,
+          "logsoftmax": 155582464,
+          "nll_copy": 311164928
+        },
+        "update": {
+          "weights": 3673657344,
+          "grads": 3673657344,
+          "moments": 7347314688,
+          "foreach_sqrt": 0
+        }
+      },
+      "totals_bytes": {
+        "loss": 15367290880,
+        "update": 14694629376
+      },
+      "largest_window": "loss",
+      "window_gib": 14.311904907226562,
+      "window_gb": 15.36729088,
+      "capacity_bytes": 80000000000,
+      "free_after_window_bytes": 64632709120,
+      "free_with_reserve_bytes": 61632709120,
+      "window_exceeds_capacity": false,
+      "window_plus_reserve_exceeds_capacity": false
+    },
+    {
+      "id": "qw1_8",
+      "layout": "native_adamw",
+      "parameters": 1836828672,
+      "rows": 512,
+      "options": {
+        "qkv_bias": true,
+        "foreach": true,
+        "cold": false,
+        "reserve_gb": 3.0,
+        "retain_logits": true,
+        "logsoftmax_bytes": 2,
+        "nll_copy_bytes": 4
+      },
+      "saved_per_layer_bytes": {
+        "checkpoints": 2097152
+      },
+      "windows_bytes": {
+        "loss": {
+          "weights": 3673657344,
+          "previous_grads": 3673657344,
+          "previous_moments": 7347314688,
+          "saved_blocks": 50331648,
+          "bf16_matrix_casts": 0,
+          "logits": 155582464,
+          "logsoftmax": 155582464,
+          "nll_copy": 311164928
+        },
+        "update": {
+          "weights": 3673657344,
+          "grads": 3673657344,
+          "moments": 7347314688,
+          "foreach_sqrt": 3673657344
+        }
+      },
+      "totals_bytes": {
+        "loss": 15367290880,
+        "update": 18368286720
+      },
+      "largest_window": "update",
+      "window_gib": 17.106800079345703,
+      "window_gb": 18.36828672,
+      "capacity_bytes": 80000000000,
+      "free_after_window_bytes": 61631713280,
+      "free_with_reserve_bytes": 58631713280,
+      "window_exceeds_capacity": false,
+      "window_plus_reserve_exceeds_capacity": false
+    },
+    {
+      "id": "qw7",
+      "layout": "native_adamw",
+      "parameters": 7721324544,
+      "rows": 512,
+      "options": {
+        "qkv_bias": true,
+        "foreach": false,
+        "cold": false,
+        "reserve_gb": 3.0,
+        "retain_logits": true,
+        "logsoftmax_bytes": 2,
+        "nll_copy_bytes": 4
+      },
+      "saved_per_layer_bytes": {
+        "checkpoints": 4194304
+      },
+      "windows_bytes": {
+        "loss": {
+          "weights": 15442649088,
+          "previous_grads": 15442649088,
+          "previous_moments": 30885298176,
+          "saved_blocks": 134217728,
+          "bf16_matrix_casts": 0,
+          "logits": 155582464,
+          "logsoftmax": 155582464,
+          "nll_copy": 311164928
+        },
+        "update": {
+          "weights": 15442649088,
+          "grads": 15442649088,
+          "moments": 30885298176,
+          "foreach_sqrt": 0
+        }
+      },
+      "totals_bytes": {
+        "loss": 62527143936,
+        "update": 61770596352
+      },
+      "largest_window": "loss",
+      "window_gib": 58.232940673828125,
+      "window_gb": 62.527143936,
+      "capacity_bytes": 80000000000,
+      "free_after_window_bytes": 17472856064,
+      "free_with_reserve_bytes": 14472856064,
+      "window_exceeds_capacity": false,
+      "window_plus_reserve_exceeds_capacity": false
+    },
+    {
+      "id": "qw7",
+      "layout": "native_adamw",
+      "parameters": 7721324544,
+      "rows": 512,
+      "options": {
+        "qkv_bias": true,
+        "foreach": true,
+        "cold": false,
+        "reserve_gb": 3.0,
+        "retain_logits": true,
+        "logsoftmax_bytes": 2,
+        "nll_copy_bytes": 4
+      },
+      "saved_per_layer_bytes": {
+        "checkpoints": 4194304
+      },
+      "windows_bytes": {
+        "loss": {
+          "weights": 15442649088,
+          "previous_grads": 15442649088,
+          "previous_moments": 30885298176,
+          "saved_blocks": 134217728,
+          "bf16_matrix_casts": 0,
+          "logits": 155582464,
+          "logsoftmax": 155582464,
+          "nll_copy": 311164928
+        },
+        "update": {
+          "weights": 15442649088,
+          "grads": 15442649088,
+          "moments": 30885298176,
+          "foreach_sqrt": 15442649088
+        }
+      },
+      "totals_bytes": {
+        "loss": 62527143936,
+        "update": 77213245440
+      },
+      "largest_window": "update",
+      "window_gib": 71.91043853759766,
+      "window_gb": 77.21324544,
+      "capacity_bytes": 80000000000,
+      "free_after_window_bytes": 2786754560,
+      "free_with_reserve_bytes": -213245440,
+      "window_exceeds_capacity": false,
+      "window_plus_reserve_exceeds_capacity": true
+    },
+    {
+      "id": "qw14",
+      "layout": "native_adamw",
+      "parameters": 14167290880,
+      "rows": 512,
+      "options": {
+        "qkv_bias": true,
+        "foreach": false,
+        "cold": false,
+        "reserve_gb": 3.0,
+        "retain_logits": true,
+        "logsoftmax_bytes": 2,
+        "nll_copy_bytes": 4
+      },
+      "saved_per_layer_bytes": {
+        "checkpoints": 5242880
+      },
+      "windows_bytes": {
+        "loss": {
+          "weights": 28334581760,
+          "previous_grads": 28334581760,
+          "previous_moments": 56669163520,
+          "saved_blocks": 209715200,
+          "bf16_matrix_casts": 0,
+          "logits": 155713536,
+          "logsoftmax": 155713536,
+          "nll_copy": 311427072
+        },
+        "update": {
+          "weights": 28334581760,
+          "grads": 28334581760,
+          "moments": 56669163520,
+          "foreach_sqrt": 0
+        }
+      },
+      "totals_bytes": {
+        "loss": 114170896384,
+        "update": 113338327040
+      },
+      "largest_window": "loss",
+      "window_gib": 106.3299331665039,
+      "window_gb": 114.170896384,
+      "capacity_bytes": 80000000000,
+      "free_after_window_bytes": -34170896384,
+      "free_with_reserve_bytes": -37170896384,
+      "window_exceeds_capacity": true,
+      "window_plus_reserve_exceeds_capacity": true
+    },
+    {
+      "id": "qw14",
+      "layout": "native_adamw",
+      "parameters": 14167290880,
+      "rows": 512,
+      "options": {
+        "qkv_bias": true,
+        "foreach": true,
+        "cold": false,
+        "reserve_gb": 3.0,
+        "retain_logits": true,
+        "logsoftmax_bytes": 2,
+        "nll_copy_bytes": 4
+      },
+      "saved_per_layer_bytes": {
+        "checkpoints": 5242880
+      },
+      "windows_bytes": {
+        "loss": {
+          "weights": 28334581760,
+          "previous_grads": 28334581760,
+          "previous_moments": 56669163520,
+          "saved_blocks": 209715200,
+          "bf16_matrix_casts": 0,
+          "logits": 155713536,
+          "logsoftmax": 155713536,
+          "nll_copy": 311427072
+        },
+        "update": {
+          "weights": 28334581760,
+          "grads": 28334581760,
+          "moments": 56669163520,
+          "foreach_sqrt": 28334581760
+        }
+      },
+      "totals_bytes": {
+        "loss": 114170896384,
+        "update": 141672908800
+      },
+      "largest_window": "update",
+      "window_gib": 131.94317817687988,
+      "window_gb": 141.6729088,
+      "capacity_bytes": 80000000000,
+      "free_after_window_bytes": -61672908800,
+      "free_with_reserve_bytes": -64672908800,
+      "window_exceeds_capacity": true,
+      "window_plus_reserve_exceeds_capacity": true
+    },
+    {
+      "id": "qw72",
+      "layout": "native_adamw",
+      "parameters": 72287920128,
+      "rows": 512,
+      "options": {
+        "qkv_bias": true,
+        "foreach": false,
+        "cold": false,
+        "reserve_gb": 3.0,
+        "retain_logits": true,
+        "logsoftmax_bytes": 2,
+        "nll_copy_bytes": 4
+      },
+      "saved_per_layer_bytes": {
+        "checkpoints": 8388608
+      },
+      "windows_bytes": {
+        "loss": {
+          "weights": 144575840256,
+          "previous_grads": 144575840256,
+          "previous_moments": 289151680512,
+          "saved_blocks": 671088640,
+          "bf16_matrix_casts": 0,
+          "logits": 155713536,
+          "logsoftmax": 155713536,
+          "nll_copy": 311427072
+        },
+        "update": {
+          "weights": 144575840256,
+          "grads": 144575840256,
+          "moments": 289151680512,
+          "foreach_sqrt": 0
+        }
+      },
+      "totals_bytes": {
+        "loss": 579597303808,
+        "update": 578303361024
+      },
+      "largest_window": "loss",
+      "window_gib": 539.7920532226562,
+      "window_gb": 579.597303808,
+      "capacity_bytes": 80000000000,
+      "free_after_window_bytes": -499597303808,
+      "free_with_reserve_bytes": -502597303808,
+      "window_exceeds_capacity": true,
+      "window_plus_reserve_exceeds_capacity": true
+    },
+    {
+      "id": "qw72",
+      "layout": "native_adamw",
+      "parameters": 72287920128,
+      "rows": 512,
+      "options": {
+        "qkv_bias": true,
+        "foreach": true,
+        "cold": false,
+        "reserve_gb": 3.0,
+        "retain_logits": true,
+        "logsoftmax_bytes": 2,
+        "nll_copy_bytes": 4
+      },
+      "saved_per_layer_bytes": {
+        "checkpoints": 8388608
+      },
+      "windows_bytes": {
+        "loss": {
+          "weights": 144575840256,
+          "previous_grads": 144575840256,
+          "previous_moments": 289151680512,
+          "saved_blocks": 671088640,
+          "bf16_matrix_casts": 0,
+          "logits": 155713536,
+          "logsoftmax": 155713536,
+          "nll_copy": 311427072
+        },
+        "update": {
+          "weights": 144575840256,
+          "grads": 144575840256,
+          "moments": 289151680512,
+          "foreach_sqrt": 144575840256
+        }
+      },
+      "totals_bytes": {
+        "loss": 579597303808,
+        "update": 722879201280
+      },
+      "largest_window": "update",
+      "window_gib": 673.2337188720703,
+      "window_gb": 722.87920128,
+      "capacity_bytes": 80000000000,
+      "free_after_window_bytes": -642879201280,
+      "free_with_reserve_bytes": -645879201280,
+      "window_exceeds_capacity": true,
+      "window_plus_reserve_exceeds_capacity": true
+    },
+    {
+      "id": "seis4",
+      "layout": "eager_autocast",
+      "parameters": 113271552,
+      "rows": 16384,
+      "options": {
+        "qkv_bias": false,
+        "foreach": false,
+        "cold": true,
+        "reserve_gb": 3.0,
+        "retain_logits": true,
+        "logsoftmax_bytes": 2,
+        "nll_copy_bytes": 0
+      },
+      "saved_per_layer_bytes": {
+        "rms_input_and_unscaled": 201326592,
+        "independent_input_casts": 125829120,
+        "expanded_qkvo": 100663296,
+        "swiglu": 268435456,
+        "rms_rstd": 131072,
+        "sdpa_lse": 786432
+      },
+      "windows_bytes": {
+        "loss": {
+          "weights": 453086208,
+          "previous_grads": 0,
+          "previous_moments": 0,
+          "saved_blocks": 11154751488,
+          "bf16_matrix_casts": 226492416,
+          "logits": 536870912,
+          "logsoftmax": 536870912,
+          "nll_copy": 0
+        },
+        "update": {
+          "weights": 453086208,
+          "grads": 453086208,
+          "moments": 906172416,
+          "foreach_sqrt": 0
+        }
+      },
+      "totals_bytes": {
+        "loss": 12908071936,
+        "update": 1812344832
+      },
+      "largest_window": "loss",
+      "window_gib": 12.021578788757324,
+      "window_gb": 12.908071936,
+      "capacity_bytes": 24000000000,
+      "free_after_window_bytes": 11091928064,
+      "free_with_reserve_bytes": 8091928064,
+      "window_exceeds_capacity": false,
+      "window_plus_reserve_exceeds_capacity": false
+    },
+    {
+      "id": "seis4",
+      "layout": "eager_autocast",
+      "parameters": 113271552,
+      "rows": 16384,
+      "options": {
+        "qkv_bias": false,
+        "foreach": false,
+        "cold": true,
+        "reserve_gb": 3.0,
+        "retain_logits": true,
+        "logsoftmax_bytes": 2,
+        "nll_copy_bytes": 4
+      },
+      "saved_per_layer_bytes": {
+        "rms_input_and_unscaled": 201326592,
+        "independent_input_casts": 125829120,
+        "expanded_qkvo": 100663296,
+        "swiglu": 268435456,
+        "rms_rstd": 131072,
+        "sdpa_lse": 786432
+      },
+      "windows_bytes": {
+        "loss": {
+          "weights": 453086208,
+          "previous_grads": 0,
+          "previous_moments": 0,
+          "saved_blocks": 11154751488,
+          "bf16_matrix_casts": 226492416,
+          "logits": 536870912,
+          "logsoftmax": 536870912,
+          "nll_copy": 1073741824
+        },
+        "update": {
+          "weights": 453086208,
+          "grads": 453086208,
+          "moments": 906172416,
+          "foreach_sqrt": 0
+        }
+      },
+      "totals_bytes": {
+        "loss": 13981813760,
+        "update": 1812344832
+      },
+      "largest_window": "loss",
+      "window_gib": 13.021578788757324,
+      "window_gb": 13.98181376,
+      "capacity_bytes": 24000000000,
+      "free_after_window_bytes": 10018186240,
+      "free_with_reserve_bytes": 7018186240,
+      "window_exceeds_capacity": false,
+      "window_plus_reserve_exceeds_capacity": false
+    },
+    {
+      "id": "seis8",
+      "layout": "eager_autocast",
+      "parameters": 113271552,
+      "rows": 32768,
+      "options": {
+        "qkv_bias": false,
+        "foreach": false,
+        "cold": true,
+        "reserve_gb": 3.0,
+        "retain_logits": true,
+        "logsoftmax_bytes": 2,
+        "nll_copy_bytes": 0
+      },
+      "saved_per_layer_bytes": {
+        "rms_input_and_unscaled": 402653184,
+        "independent_input_casts": 251658240,
+        "expanded_qkvo": 201326592,
+        "swiglu": 536870912,
+        "rms_rstd": 262144,
+        "sdpa_lse": 1572864
+      },
+      "windows_bytes": {
+        "loss": {
+          "weights": 453086208,
+          "previous_grads": 0,
+          "previous_moments": 0,
+          "saved_blocks": 22309502976,
+          "bf16_matrix_casts": 226492416,
+          "logits": 1073741824,
+          "logsoftmax": 1073741824,
+          "nll_copy": 0
+        },
+        "update": {
+          "weights": 453086208,
+          "grads": 453086208,
+          "moments": 906172416,
+          "foreach_sqrt": 0
+        }
+      },
+      "totals_bytes": {
+        "loss": 25136565248,
+        "update": 1812344832
+      },
+      "largest_window": "loss",
+      "window_gib": 23.410250663757324,
+      "window_gb": 25.136565248,
+      "capacity_bytes": 24000000000,
+      "free_after_window_bytes": -1136565248,
+      "free_with_reserve_bytes": -4136565248,
+      "window_exceeds_capacity": true,
+      "window_plus_reserve_exceeds_capacity": true
+    },
+    {
+      "id": "seis8",
+      "layout": "eager_autocast",
+      "parameters": 113271552,
+      "rows": 32768,
+      "options": {
+        "qkv_bias": false,
+        "foreach": false,
+        "cold": true,
+        "reserve_gb": 3.0,
+        "retain_logits": true,
+        "logsoftmax_bytes": 2,
+        "nll_copy_bytes": 4
+      },
+      "saved_per_layer_bytes": {
+        "rms_input_and_unscaled": 402653184,
+        "independent_input_casts": 251658240,
+        "expanded_qkvo": 201326592,
+        "swiglu": 536870912,
+        "rms_rstd": 262144,
+        "sdpa_lse": 1572864
+      },
+      "windows_bytes": {
+        "loss": {
+          "weights": 453086208,
+          "previous_grads": 0,
+          "previous_moments": 0,
+          "saved_blocks": 22309502976,
+          "bf16_matrix_casts": 226492416,
+          "logits": 1073741824,
+          "logsoftmax": 1073741824,
+          "nll_copy": 2147483648
+        },
+        "update": {
+          "weights": 453086208,
+          "grads": 453086208,
+          "moments": 906172416,
+          "foreach_sqrt": 0
+        }
+      },
+      "totals_bytes": {
+        "loss": 27284048896,
+        "update": 1812344832
+      },
+      "largest_window": "loss",
+      "window_gib": 25.410250663757324,
+      "window_gb": 27.284048896,
+      "capacity_bytes": 24000000000,
+      "free_after_window_bytes": -3284048896,
+      "free_with_reserve_bytes": -6284048896,
+      "window_exceeds_capacity": true,
+      "window_plus_reserve_exceeds_capacity": true
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Llama 2 13B / 8×H200",
+  "model": {
+    "name": "Llama 2 13B",
+    "hidden": 5120,
+    "heads": 40,
+    "kv_heads": 40,
+    "ffn": 13824,
+    "layers": 40,
+    "vocab": 32000,
+    "tied": false
+  },
+  "hardware": {"gpu": "H200", "gpus": 8},
+  "training": {"seq": 4096, "global_batch": 128, "precision": "fp8"},
+  "strategy": {"tp": 2, "pp": 1, "cp": 1, "ep": 1, "vp": 1, "mbs": 1, "zero": 1, "schedule": "1f1b"},
+  "evidence": {
+    "category": "scenario",
+    "unit": "tokens/s/GPU",
+    "observed": 9432,
+    "source": "https://developer.nvidia.com/blog/new-nvidia-nemo-framework-features-and-nvidia-h200-supercharge-llm-training-performance-and-versatility/",
+    "note": "NeMo 24.01-alpha 表 1。未公开完整策略和精度，假定 FP8、TP2、ZeRO-1、MBS 1。仅比较量级。"
+  }
+}

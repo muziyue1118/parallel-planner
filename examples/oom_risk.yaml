@@ -1,0 +1,32 @@
+name: Nanotron 14113494
+model:
+  name: Nanotron H2048
+  hidden: 2048
+  layers: 16
+  heads: 32
+  kv_heads: 32
+  ffn: 8192
+  vocab: 131072
+  tied: true
+training:
+  seq: 4096
+  global_batch: 256
+  precision: bf16
+  framework: nanotron
+  memory_policy: conservative
+hardware:
+  gpu: H100
+  gpus: 32
+  collective_check_us: 411.55
+  dp_check_us: 3196.95
+  host_forward_us: 287.9
+  host_backward_us: 304.65
+strategy:
+  tp: 2
+  pp: 1
+  mbs: 8
+  zero: 0
+  sp: true
+  schedule: 1f1b
+  bucket_mb: 25
+  recompute: none

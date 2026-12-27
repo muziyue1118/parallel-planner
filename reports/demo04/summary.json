@@ -1,0 +1,211 @@
+{
+  "status": "PROVEN_OPTIMAL",
+  "count": 512,
+  "cursor": 512,
+  "gap": 0.0,
+  "rejected": {
+    "TP × PP × CP must divide GPU count": 192,
+    "ETP × EP × PP must divide GPU count": 80
+  },
+  "bound": {
+    "seconds": 0.0704823460626432,
+    "ceiling": 3719285.958032839,
+    "terms": {
+      "compute": 0.0704823460626432,
+      "memory": 0.0,
+      "network": 0.0,
+      "dependency": 0.0
+    },
+    "tokens": 262144,
+    "peak_flops": 2e+16,
+    "required_flops": 1409646921252864,
+    "model_flops": 1409840194781184,
+    "params": 2673065984,
+    "layer_required": [
+      1701260034048,
+      1701260034048,
+      1701260034048,
+      1701260034048,
+      1701260034048,
+      1701260034048,
+      1701260034048,
+      1701260034048,
+      1701260034048,
+      1701260034048,
+      1701260034048,
+      3311872770048
+    ],
+    "per_sample_flops": [
+      1701511692288,
+      1701511692288,
+      1701511692288,
+      1701511692288,
+      1701511692288,
+      1701511692288,
+      1701511692288,
+      1701511692288,
+      1701511692288,
+      1701511692288,
+      1701511692288,
+      3312124428288
+    ],
+    "binding": "compute",
+    "lp": null,
+    "additional_assumptions": {},
+    "conditions": [
+      "Fixed conventional dense products, causal attention and training gradients; FMA=2.",
+      "All useful matrix work executes on the declared accelerators at no more than the specified dense peak.",
+      "No algebraic replacement, altered sparsity, skipped gradients or convergence assumptions.",
+      "Zero resource terms mean no universal positive certificate. Additional facts are conditional inputs."
+    ],
+    "omitted_custom": []
+  },
+  "scope": "Only the listed finite grid, legality rules and fixed deterministic simulator. No hardware optimality claim.",
+  "estimate": {
+    "time": 0.18083091198992374,
+    "tokens_per_second": 1449663.6505079796,
+    "tps_gpu": 181207.95631349745,
+    "mfu": 0.38982278507220686,
+    "peak_gb": 31.991102976,
+    "strategy": {
+      "tp": 1,
+      "pp": 1,
+      "cp": 1,
+      "ep": 1,
+      "etp": 1,
+      "vp": 1,
+      "mbs": 2,
+      "zero": 1,
+      "schedule": "1f1b",
+      "recompute": "none",
+      "cross": "direct",
+      "cp_algo": "ring",
+      "overlap": true,
+      "lengths": [
+        12
+      ],
+      "offload": false,
+      "sp": true,
+      "bucket_mb": 128,
+      "collective": "ring",
+      "placement": "compact",
+      "dp": 8,
+      "edp": 8,
+      "microbatches": 4,
+      "level": "Native",
+      "requirements": []
+    },
+    "feasible": true
+  },
+  "shortlist": [
+    {
+      "time": 0.18083091198992374,
+      "tokens_per_second": 1449663.6505079796,
+      "tps_gpu": 181207.95631349745,
+      "mfu": 0.38982278507220686,
+      "peak_gb": 31.991102976,
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 1,
+        "mbs": 2,
+        "zero": 1,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cross": "direct",
+        "cp_algo": "ring",
+        "overlap": true,
+        "lengths": [
+          12
+        ],
+        "offload": false,
+        "sp": true,
+        "bucket_mb": 128,
+        "collective": "ring",
+        "placement": "compact",
+        "dp": 8,
+        "edp": 8,
+        "microbatches": 4,
+        "level": "Native",
+        "requirements": []
+      },
+      "feasible": true
+    },
+    {
+      "time": 0.18185282498020036,
+      "tokens_per_second": 1441517.3370473706,
+      "tps_gpu": 180189.66713092133,
+      "mfu": 0.3876321951376569,
+      "peak_gb": 19.36291094787301,
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 8,
+        "etp": 1,
+        "vp": 1,
+        "mbs": 2,
+        "zero": 1,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cross": "direct",
+        "cp_algo": "ring",
+        "overlap": true,
+        "lengths": [
+          12
+        ],
+        "offload": false,
+        "sp": true,
+        "bucket_mb": 128,
+        "collective": "ring",
+        "placement": "compact",
+        "dp": 8,
+        "edp": 1,
+        "microbatches": 4,
+        "level": "Native",
+        "requirements": []
+      },
+      "feasible": true
+    },
+    {
+      "time": 0.1833613517555758,
+      "tokens_per_second": 1429657.8722294923,
+      "tps_gpu": 178707.23402868654,
+      "mfu": 0.38444311772431955,
+      "peak_gb": 24.759606733928216,
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 2,
+        "etp": 1,
+        "vp": 1,
+        "mbs": 2,
+        "zero": 1,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cross": "direct",
+        "cp_algo": "ring",
+        "overlap": true,
+        "lengths": [
+          12
+        ],
+        "offload": false,
+        "sp": true,
+        "bucket_mb": 128,
+        "collective": "ring",
+        "placement": "compact",
+        "dp": 8,
+        "edp": 4,
+        "microbatches": 4,
+        "level": "Native",
+        "requirements": []
+      },
+      "feasible": true
+    }
+  ],
+  "memory_scenarios": []
+}

@@ -1,0 +1,2059 @@
+{
+  "result": {
+    "time": 0.0053353088450964785,
+    "peak_bytes": 3320376832.0,
+    "stage_peaks": [
+      3320376832.0
+    ],
+    "host_peaks": [
+      0.0
+    ],
+    "serial_time": 0.0053353088450964785,
+    "zero_time": 0.0050960627650964785,
+    "fixed_order_exposure": {
+      "dp": 0.00023924607999999993
+    },
+    "fixed_layout_floors": {
+      "scheduled_path": 0.0053353088450964785,
+      "compute_lane": 0.0050960627650964785,
+      "nvlink_lane": 0.00023924608000000004,
+      "nic_lane": 0.0,
+      "pcie_lane": 0.0
+    },
+    "link_occupancy_seconds": {
+      "dp": 0.00023924608000000004
+    },
+    "traffic": {
+      "dp": 76695552.0
+    },
+    "compute_busy": [
+      0.0050960627650964785
+    ],
+    "peak_at": [
+      0.0
+    ],
+    "contention_time": [
+      5.421010862427522e-19
+    ],
+    "checks": {
+      "dependencies": true,
+      "exclusive_lanes": true,
+      "tasks": 13
+    },
+    "memory_series": [
+      [
+        [
+          0.0,
+          3320376832.0
+        ],
+        [
+          0.0003334568028185299,
+          3320376832.0
+        ],
+        [
+          0.0006669136056370598,
+          3320376832.0
+        ],
+        [
+          0.0010003704084555897,
+          3320376832.0
+        ],
+        [
+          0.0013338272112741196,
+          3320376832.0
+        ],
+        [
+          0.0016672840140926496,
+          3320376832.0
+        ],
+        [
+          0.0020007408169111793,
+          3320376832.0
+        ],
+        [
+          0.0023341976197297095,
+          3320376832.0
+        ],
+        [
+          0.0026676544225482392,
+          3320376832.0
+        ],
+        [
+          0.003001111225366769,
+          3320376832.0
+        ],
+        [
+          0.003334568028185299,
+          3320376832.0
+        ],
+        [
+          0.003668024831003829,
+          3320376832.0
+        ],
+        [
+          0.004001481633822359,
+          3320376832.0
+        ],
+        [
+          0.004334938436640888,
+          3320376832.0
+        ],
+        [
+          0.004668395239459419,
+          3320376832.0
+        ],
+        [
+          0.005001852042277949,
+          3320376832.0
+        ]
+      ]
+    ],
+    "memory_at_peak": [
+      {
+        "persistent": 3153391104.0,
+        "workspace": 47185920.0,
+        "activation": 119799808.0
+      }
+    ],
+    "host_issue_seconds_sum": 0.0,
+    "admission_bytes": 3320376832.0,
+    "feasible": true,
+    "state_bytes": [
+      3153391104.0
+    ],
+    "exposed_time": 0.00023924607999999993,
+    "overlap_saved": 0.0,
+    "strategy": {
+      "tp": 1,
+      "pp": 1,
+      "cp": 1,
+      "ep": 1,
+      "etp": 1,
+      "vp": 1,
+      "mbs": 2,
+      "zero": 1,
+      "schedule": "1f1b",
+      "recompute": "none",
+      "cross": "direct",
+      "cp_algo": "ring",
+      "overlap": true,
+      "lengths": [
+        4
+      ],
+      "offload": false,
+      "sp": true,
+      "bucket_mb": 128,
+      "collective": "ring",
+      "placement": "compact",
+      "dp": 4,
+      "edp": 4,
+      "microbatches": 2,
+      "level": "Native",
+      "requirements": []
+    },
+    "time_ms": 5.3353088450964785,
+    "tokens_per_second": 3070862.5265542106,
+    "tps_gpu": 767715.6316385526,
+    "mfu": 0.07941850383092981,
+    "bound": {
+      "seconds": 0.0004234677886835187,
+      "ceiling": 38690073.809237674,
+      "terms": {
+        "compute": 0.0004234677886835187,
+        "memory": 0.0,
+        "network": 0.0,
+        "dependency": 0.0
+      },
+      "tokens": 16384,
+      "peak_flops": 3956000000000000.0,
+      "required_flops": 1675238572032,
+      "model_flops": 1676245204992,
+      "params": 17043456,
+      "layer_required": [
+        22954377216,
+        22954377216,
+        22954377216,
+        35839279104
+      ],
+      "per_sample_flops": [
+        22970105856,
+        22970105856,
+        22970105856,
+        35855007744
+      ],
+      "binding": "compute",
+      "lp": null,
+      "additional_assumptions": {},
+      "conditions": [
+        "Fixed conventional dense products, causal attention and training gradients; FMA=2.",
+        "All useful matrix work executes on the declared accelerators at no more than the specified dense peak.",
+        "No algebraic replacement, altered sparsity, skipped gradients or convergence assumptions.",
+        "Zero resource terms mean no universal positive certificate. Additional facts are conditional inputs."
+      ],
+      "omitted_custom": []
+    },
+    "host_upper_bytes": 0.0,
+    "peak_gb": 3.320376832,
+    "physical_utilization": 0.0793708107587277,
+    "rejection": "",
+    "bound_violation": false,
+    "config": {
+      "name": "4 卡 · 穷举与断点续跑",
+      "model": {
+        "name": "model",
+        "experts": 1,
+        "topk": 1,
+        "shared_experts": 0,
+        "moe_start": 0,
+        "tied": false,
+        "mtp": 0,
+        "window": 0,
+        "index_k": 0,
+        "explicit_graph": false,
+        "ffn_kind": "swiglu",
+        "hidden": 512,
+        "heads": 8,
+        "ffn": 1408,
+        "vocab": 4096,
+        "include_embeddings": true,
+        "include_head": true,
+        "kv_heads": 8,
+        "attention": "mha",
+        "head_dim": 64,
+        "value_dim": 64,
+        "moe_ffn": 1408,
+        "q_rank": 0,
+        "kv_rank": 0,
+        "rope_dim": 0,
+        "layers": [
+          {
+            "name": "model",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": false,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 512,
+            "heads": 8,
+            "ffn": 1408,
+            "vocab": 4096,
+            "include_embeddings": true,
+            "include_head": true,
+            "kv_heads": 8,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 1408,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 0,
+            "type": "dense"
+          },
+          {
+            "name": "model",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": false,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 512,
+            "heads": 8,
+            "ffn": 1408,
+            "vocab": 4096,
+            "include_embeddings": true,
+            "include_head": true,
+            "kv_heads": 8,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 1408,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 1,
+            "type": "dense"
+          },
+          {
+            "name": "model",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": false,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 512,
+            "heads": 8,
+            "ffn": 1408,
+            "vocab": 4096,
+            "include_embeddings": true,
+            "include_head": true,
+            "kv_heads": 8,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 1408,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 2,
+            "type": "dense"
+          },
+          {
+            "name": "model",
+            "experts": 1,
+            "topk": 1,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": false,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 512,
+            "heads": 8,
+            "ffn": 1408,
+            "vocab": 4096,
+            "include_embeddings": true,
+            "include_head": true,
+            "kv_heads": 8,
+            "attention": "mha",
+            "head_dim": 64,
+            "value_dim": 64,
+            "moe_ffn": 1408,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 3,
+            "type": "dense"
+          }
+        ]
+      },
+      "hardware": {
+        "gpus": 4,
+        "per_node": 8,
+        "nic_gbps": 50,
+        "pcie_gbps": 64,
+        "intra_us": 2.0,
+        "inter_us": 6.0,
+        "oversubscription": 1,
+        "cpu_gbps": 300,
+        "cpu_gb": 1024,
+        "numa_nodes": 2,
+        "reserve_gb": 3,
+        "efficiency": 0.62,
+        "bw_efficiency": 0.75,
+        "mode": "calibrated",
+        "hbm_gb": 80,
+        "hbm_tbps": 3.35,
+        "bf16_tflops": 989,
+        "fp8_tflops": 1979,
+        "nvlink_gbps": 450,
+        "gpu": "H100",
+        "nics": 8,
+        "nvlink_domain_size": 8,
+        "sms": 132,
+        "launch_us": 2.0,
+        "host_forward_us": 0.0,
+        "host_backward_us": 0.0,
+        "collective_check_us": 0.0,
+        "dp_check_us": 0.0,
+        "issue_mode": "pipelined"
+      },
+      "training": {
+        "precision": "bf16",
+        "valid_fraction": 1.0,
+        "skew": 1.0,
+        "optimizer": "adamw",
+        "framework": "generic",
+        "seq": 1024,
+        "global_batch": 16,
+        "attention_kernel": "flash",
+        "grad_bytes": 4
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 1,
+        "mbs": 2,
+        "zero": 1,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cross": "direct",
+        "cp_algo": "ring",
+        "overlap": true,
+        "lengths": [
+          4
+        ],
+        "offload": false,
+        "sp": true,
+        "bucket_mb": 128,
+        "collective": "ring",
+        "placement": "compact",
+        "dp": 4,
+        "edp": 4,
+        "microbatches": 2,
+        "level": "Native",
+        "requirements": []
+      },
+      "search": {
+        "grid": {
+          "tp": [
+            1,
+            2
+          ],
+          "pp": [
+            1,
+            2,
+            4
+          ],
+          "mbs": [
+            1,
+            2
+          ],
+          "schedule": [
+            "gpipe",
+            "1f1b",
+            "zero_bubble"
+          ],
+          "zero": [
+            0,
+            1
+          ],
+          "overlap": [
+            true,
+            false
+          ]
+        }
+      },
+      "cross_layer_dependencies": []
+    },
+    "calibration": [
+      "ScalePlan GEMM bf16"
+    ],
+    "operator_costs": [
+      {
+        "layer": 0,
+        "operators": [
+          {
+            "name": "embedding",
+            "seconds": 1.3842811542288557e-05,
+            "kernels": 4,
+            "hbm_bytes": 14680064.0
+          },
+          {
+            "name": "qkv",
+            "seconds": 9.282017577451908e-05,
+            "kernels": 3,
+            "hbm_bytes": 34603008.0
+          },
+          {
+            "name": "out",
+            "seconds": 7.848052398718733e-05,
+            "kernels": 3,
+            "hbm_bytes": 15728640.0
+          },
+          {
+            "name": "attention",
+            "seconds": 2.32144242669363e-05,
+            "kernels": 4,
+            "hbm_bytes": 33554432.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.000165170322253285,
+            "kernels": 3,
+            "hbm_bytes": 58195968.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.000138923463144674,
+            "kernels": 3,
+            "hbm_bytes": 32243712.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 5.8379370348258704e-05,
+            "kernels": 15,
+            "hbm_bytes": 71303168.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 2.236312199004975e-05,
+            "kernels": 2,
+            "hbm_bytes": 46137344.0
+          }
+        ],
+        "forward_wire": 0.0,
+        "backward_wire": 0.0
+      },
+      {
+        "layer": 1,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 9.282017577451908e-05,
+            "kernels": 3,
+            "hbm_bytes": 34603008.0
+          },
+          {
+            "name": "out",
+            "seconds": 7.848052398718733e-05,
+            "kernels": 3,
+            "hbm_bytes": 15728640.0
+          },
+          {
+            "name": "attention",
+            "seconds": 2.32144242669363e-05,
+            "kernels": 4,
+            "hbm_bytes": 33554432.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.000165170322253285,
+            "kernels": 3,
+            "hbm_bytes": 58195968.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.000138923463144674,
+            "kernels": 3,
+            "hbm_bytes": 32243712.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 5.8379370348258704e-05,
+            "kernels": 15,
+            "hbm_bytes": 71303168.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 2.236312199004975e-05,
+            "kernels": 2,
+            "hbm_bytes": 46137344.0
+          }
+        ],
+        "forward_wire": 0.0,
+        "backward_wire": 0.0
+      },
+      {
+        "layer": 2,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 9.282017577451908e-05,
+            "kernels": 3,
+            "hbm_bytes": 34603008.0
+          },
+          {
+            "name": "out",
+            "seconds": 7.848052398718733e-05,
+            "kernels": 3,
+            "hbm_bytes": 15728640.0
+          },
+          {
+            "name": "attention",
+            "seconds": 2.32144242669363e-05,
+            "kernels": 4,
+            "hbm_bytes": 33554432.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.000165170322253285,
+            "kernels": 3,
+            "hbm_bytes": 58195968.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.000138923463144674,
+            "kernels": 3,
+            "hbm_bytes": 32243712.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 5.8379370348258704e-05,
+            "kernels": 15,
+            "hbm_bytes": 71303168.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 2.236312199004975e-05,
+            "kernels": 2,
+            "hbm_bytes": 46137344.0
+          }
+        ],
+        "forward_wire": 0.0,
+        "backward_wire": 0.0
+      },
+      {
+        "layer": 3,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 9.282017577451908e-05,
+            "kernels": 3,
+            "hbm_bytes": 34603008.0
+          },
+          {
+            "name": "out",
+            "seconds": 7.848052398718733e-05,
+            "kernels": 3,
+            "hbm_bytes": 15728640.0
+          },
+          {
+            "name": "attention",
+            "seconds": 2.32144242669363e-05,
+            "kernels": 4,
+            "hbm_bytes": 33554432.0
+          },
+          {
+            "name": "ffn_in",
+            "seconds": 0.000165170322253285,
+            "kernels": 3,
+            "hbm_bytes": 58195968.0
+          },
+          {
+            "name": "ffn_out",
+            "seconds": 0.000138923463144674,
+            "kernels": 3,
+            "hbm_bytes": 32243712.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 5.8379370348258704e-05,
+            "kernels": 15,
+            "hbm_bytes": 71303168.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 2.236312199004975e-05,
+            "kernels": 2,
+            "hbm_bytes": 46137344.0
+          },
+          {
+            "name": "lm_head",
+            "seconds": 0.00013927997648362345,
+            "kernels": 3,
+            "hbm_bytes": 81788928.0
+          },
+          {
+            "name": "vocab_cross_entropy",
+            "seconds": 5.206499343283582e-05,
+            "kernels": 6,
+            "hbm_bytes": 100663296.0
+          }
+        ],
+        "forward_wire": 0.0,
+        "backward_wire": 0.0
+      }
+    ],
+    "edges": [],
+    "hidden_fraction": 0.0,
+    "stage_idle": [
+      0.04484203013287291
+    ],
+    "evidence": "simulation"
+  },
+  "search": {
+    "key": "9208bee04afcec0bcfbc4b2abf57191a7cf8ad73af1b877105301b756fd48305",
+    "cursor": 144,
+    "top": [
+      {
+        "time": 0.0053353088450964785,
+        "tokens_per_second": 3070862.5265542106,
+        "tps_gpu": 767715.6316385526,
+        "mfu": 0.07941850383092981,
+        "peak_gb": 3.320376832,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 2,
+          "level": "Native",
+          "requirements": []
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.0053353088450964785,
+        "tokens_per_second": 3070862.5265542106,
+        "tps_gpu": 767715.6316385526,
+        "mfu": 0.07941850383092981,
+        "peak_gb": 3.320376832,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": false,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 2,
+          "level": "Native",
+          "requirements": []
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.0053353088450964785,
+        "tokens_per_second": 3070862.5265542106,
+        "tps_gpu": 767715.6316385526,
+        "mfu": 0.07941850383092981,
+        "peak_gb": 3.44017664,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "zero_bubble",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": false,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 2,
+          "level": "Research",
+          "requirements": [
+            "Custom scheduler; no stock Megatron flags",
+            "需要目标框架之外的流水线调度器。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.0053353088450964785,
+        "tokens_per_second": 3070862.5265542106,
+        "tps_gpu": 767715.6316385526,
+        "mfu": 0.07941850383092981,
+        "peak_gb": 3.44017664,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "gpipe",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": false,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 2,
+          "level": "Research",
+          "requirements": [
+            "Custom scheduler; no stock Megatron flags",
+            "需要目标框架之外的流水线调度器。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.0053353088450964785,
+        "tokens_per_second": 3070862.5265542106,
+        "tps_gpu": 767715.6316385526,
+        "mfu": 0.07941850383092981,
+        "peak_gb": 3.44017664,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "zero_bubble",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 2,
+          "level": "Research",
+          "requirements": [
+            "Custom scheduler; no stock Megatron flags",
+            "需要目标框架之外的流水线调度器。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.0053353088450964785,
+        "tokens_per_second": 3070862.5265542106,
+        "tps_gpu": 767715.6316385526,
+        "mfu": 0.07941850383092981,
+        "peak_gb": 3.44017664,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "gpipe",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 2,
+          "level": "Research",
+          "requirements": [
+            "Custom scheduler; no stock Megatron flags",
+            "需要目标框架之外的流水线调度器。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.005563685502608916,
+        "tokens_per_second": 2944810.592244518,
+        "tps_gpu": 736202.6480611295,
+        "mfu": 0.07615855456869321,
+        "peak_gb": 3.473767936,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 0,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 2,
+          "level": "Native",
+          "requirements": []
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.005563685502608916,
+        "tokens_per_second": 2944810.592244518,
+        "tps_gpu": 736202.6480611295,
+        "mfu": 0.07615855456869321,
+        "peak_gb": 3.473767936,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 0,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": false,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 2,
+          "level": "Native",
+          "requirements": []
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.005563685502608916,
+        "tokens_per_second": 2944810.592244518,
+        "tps_gpu": 736202.6480611295,
+        "mfu": 0.07615855456869321,
+        "peak_gb": 3.593567744,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 0,
+          "schedule": "zero_bubble",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": false,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 2,
+          "level": "Research",
+          "requirements": [
+            "Custom scheduler; no stock Megatron flags",
+            "需要目标框架之外的流水线调度器。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.005563685502608916,
+        "tokens_per_second": 2944810.592244518,
+        "tps_gpu": 736202.6480611295,
+        "mfu": 0.07615855456869321,
+        "peak_gb": 3.593567744,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 0,
+          "schedule": "gpipe",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": false,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 2,
+          "level": "Research",
+          "requirements": [
+            "Custom scheduler; no stock Megatron flags",
+            "需要目标框架之外的流水线调度器。"
+          ]
+        },
+        "feasible": true
+      }
+    ],
+    "native": [
+      {
+        "time": 0.0053353088450964785,
+        "tokens_per_second": 3070862.5265542106,
+        "tps_gpu": 767715.6316385526,
+        "mfu": 0.07941850383092981,
+        "peak_gb": 3.320376832,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 2,
+          "level": "Native",
+          "requirements": []
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.0053353088450964785,
+        "tokens_per_second": 3070862.5265542106,
+        "tps_gpu": 767715.6316385526,
+        "mfu": 0.07941850383092981,
+        "peak_gb": 3.320376832,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": false,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 2,
+          "level": "Native",
+          "requirements": []
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.005563685502608916,
+        "tokens_per_second": 2944810.592244518,
+        "tps_gpu": 736202.6480611295,
+        "mfu": 0.07615855456869321,
+        "peak_gb": 3.473767936,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 0,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 2,
+          "level": "Native",
+          "requirements": []
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.005563685502608916,
+        "tokens_per_second": 2944810.592244518,
+        "tps_gpu": 736202.6480611295,
+        "mfu": 0.07615855456869321,
+        "peak_gb": 3.473767936,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 1,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 2,
+          "zero": 0,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": false,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "dp": 4,
+          "edp": 4,
+          "microbatches": 2,
+          "level": "Native",
+          "requirements": []
+        },
+        "feasible": true
+      }
+    ],
+    "rejected": {
+      "TP × PP × CP must divide GPU count": 24
+    },
+    "tried": 12,
+    "pruned": 108,
+    "history": [
+      [
+        1,
+        0.005563685502608916
+      ],
+      [
+        4,
+        0.0053353088450964785
+      ]
+    ],
+    "elapsed": 0.07509250000293832,
+    "queue": [
+      [
+        0.005045186776532259,
+        6
+      ],
+      [
+        0.005045186776532259,
+        18
+      ],
+      [
+        0.005045186776532259,
+        30
+      ],
+      [
+        0.005045186776532259,
+        42
+      ],
+      [
+        0.005045186776532259,
+        54
+      ],
+      [
+        0.005045186776532259,
+        66
+      ],
+      [
+        0.005045186776532259,
+        78
+      ],
+      [
+        0.005045186776532259,
+        90
+      ],
+      [
+        0.005045186776532259,
+        102
+      ],
+      [
+        0.005045186776532259,
+        114
+      ],
+      [
+        0.005045186776532259,
+        126
+      ],
+      [
+        0.005045186776532259,
+        138
+      ],
+      [
+        0.005400191093245099,
+        4
+      ],
+      [
+        0.005400191093245099,
+        16
+      ],
+      [
+        0.005400191093245099,
+        28
+      ],
+      [
+        0.005400191093245099,
+        40
+      ],
+      [
+        0.005400191093245099,
+        52
+      ],
+      [
+        0.005400191093245099,
+        64
+      ],
+      [
+        0.005400191093245099,
+        76
+      ],
+      [
+        0.005400191093245099,
+        88
+      ],
+      [
+        0.005400191093245099,
+        100
+      ],
+      [
+        0.005400191093245099,
+        112
+      ],
+      [
+        0.005400191093245099,
+        124
+      ],
+      [
+        0.005400191093245099,
+        136
+      ],
+      [
+        0.006165570972834398,
+        2
+      ],
+      [
+        0.006165570972834398,
+        14
+      ],
+      [
+        0.006165570972834398,
+        26
+      ],
+      [
+        0.006165570972834398,
+        38
+      ],
+      [
+        0.006165570972834398,
+        50
+      ],
+      [
+        0.006165570972834398,
+        62
+      ],
+      [
+        0.006165570972834398,
+        74
+      ],
+      [
+        0.006165570972834398,
+        86
+      ],
+      [
+        0.006165570972834398,
+        98
+      ],
+      [
+        0.006165570972834398,
+        110
+      ],
+      [
+        0.006165570972834398,
+        122
+      ],
+      [
+        0.006165570972834398,
+        134
+      ],
+      [
+        0.007664154804753051,
+        11
+      ],
+      [
+        0.007664154804753051,
+        23
+      ],
+      [
+        0.007664154804753051,
+        35
+      ],
+      [
+        0.007664154804753051,
+        47
+      ],
+      [
+        0.007664154804753051,
+        59
+      ],
+      [
+        0.007664154804753051,
+        71
+      ],
+      [
+        0.007664154804753051,
+        83
+      ],
+      [
+        0.007664154804753051,
+        95
+      ],
+      [
+        0.007664154804753051,
+        107
+      ],
+      [
+        0.007664154804753051,
+        119
+      ],
+      [
+        0.007664154804753051,
+        131
+      ],
+      [
+        0.007664154804753051,
+        143
+      ],
+      [
+        0.0082356401059411,
+        9
+      ],
+      [
+        0.0082356401059411,
+        21
+      ],
+      [
+        0.0082356401059411,
+        33
+      ],
+      [
+        0.0082356401059411,
+        45
+      ],
+      [
+        0.0082356401059411,
+        57
+      ],
+      [
+        0.0082356401059411,
+        69
+      ],
+      [
+        0.0082356401059411,
+        81
+      ],
+      [
+        0.0082356401059411,
+        93
+      ],
+      [
+        0.0082356401059411,
+        105
+      ],
+      [
+        0.0082356401059411,
+        117
+      ],
+      [
+        0.0082356401059411,
+        129
+      ],
+      [
+        0.0082356401059411,
+        141
+      ],
+      [
+        0.008919097907743612,
+        0
+      ],
+      [
+        0.008919097907743612,
+        12
+      ],
+      [
+        0.008919097907743612,
+        24
+      ],
+      [
+        0.008919097907743612,
+        36
+      ],
+      [
+        0.008919097907743612,
+        48
+      ],
+      [
+        0.008919097907743612,
+        60
+      ],
+      [
+        0.008919097907743612,
+        72
+      ],
+      [
+        0.008919097907743612,
+        84
+      ],
+      [
+        0.008919097907743612,
+        96
+      ],
+      [
+        0.008919097907743612,
+        108
+      ],
+      [
+        0.008919097907743612,
+        120
+      ],
+      [
+        0.008919097907743612,
+        132
+      ],
+      [
+        0.009457302378875203,
+        10
+      ],
+      [
+        0.009457302378875203,
+        22
+      ],
+      [
+        0.009457302378875203,
+        34
+      ],
+      [
+        0.009457302378875203,
+        46
+      ],
+      [
+        0.009457302378875203,
+        58
+      ],
+      [
+        0.009457302378875203,
+        70
+      ],
+      [
+        0.009457302378875203,
+        82
+      ],
+      [
+        0.009457302378875203,
+        94
+      ],
+      [
+        0.009457302378875203,
+        106
+      ],
+      [
+        0.009457302378875203,
+        118
+      ],
+      [
+        0.009457302378875203,
+        130
+      ],
+      [
+        0.009457302378875203,
+        142
+      ],
+      [
+        0.010621082567298802,
+        8
+      ],
+      [
+        0.010621082567298802,
+        20
+      ],
+      [
+        0.010621082567298802,
+        32
+      ],
+      [
+        0.010621082567298802,
+        44
+      ],
+      [
+        0.010621082567298802,
+        56
+      ],
+      [
+        0.010621082567298802,
+        68
+      ],
+      [
+        0.010621082567298802,
+        80
+      ],
+      [
+        0.010621082567298802,
+        92
+      ],
+      [
+        0.010621082567298802,
+        104
+      ],
+      [
+        0.010621082567298802,
+        116
+      ],
+      [
+        0.010621082567298802,
+        128
+      ],
+      [
+        0.010621082567298802,
+        140
+      ],
+      [
+        0.014206572326626697,
+        5
+      ],
+      [
+        0.014206572326626697,
+        17
+      ],
+      [
+        0.014206572326626697,
+        29
+      ],
+      [
+        0.014206572326626697,
+        41
+      ],
+      [
+        0.014206572326626697,
+        53
+      ],
+      [
+        0.014206572326626697,
+        65
+      ],
+      [
+        0.014206572326626697,
+        77
+      ],
+      [
+        0.014206572326626697,
+        89
+      ],
+      [
+        0.014206572326626697,
+        101
+      ],
+      [
+        0.014206572326626697,
+        113
+      ],
+      [
+        0.014206572326626697,
+        125
+      ],
+      [
+        0.014206572326626697,
+        137
+      ],
+      [
+        0.01520327394817378,
+        3
+      ],
+      [
+        0.01520327394817378,
+        15
+      ],
+      [
+        0.01520327394817378,
+        27
+      ],
+      [
+        0.01520327394817378,
+        39
+      ],
+      [
+        0.01520327394817378,
+        51
+      ],
+      [
+        0.01520327394817378,
+        63
+      ],
+      [
+        0.01520327394817378,
+        75
+      ],
+      [
+        0.01520327394817378,
+        87
+      ],
+      [
+        0.01520327394817378,
+        99
+      ],
+      [
+        0.01520327394817378,
+        111
+      ],
+      [
+        0.01520327394817378,
+        123
+      ],
+      [
+        0.01520327394817378,
+        135
+      ],
+      [
+        null,
+        1
+      ],
+      [
+        null,
+        7
+      ],
+      [
+        null,
+        13
+      ],
+      [
+        null,
+        19
+      ],
+      [
+        null,
+        25
+      ],
+      [
+        null,
+        31
+      ],
+      [
+        null,
+        37
+      ],
+      [
+        null,
+        43
+      ],
+      [
+        null,
+        49
+      ],
+      [
+        null,
+        55
+      ],
+      [
+        null,
+        61
+      ],
+      [
+        null,
+        67
+      ],
+      [
+        null,
+        73
+      ],
+      [
+        null,
+        79
+      ],
+      [
+        null,
+        85
+      ],
+      [
+        null,
+        91
+      ],
+      [
+        null,
+        97
+      ],
+      [
+        null,
+        103
+      ],
+      [
+        null,
+        109
+      ],
+      [
+        null,
+        115
+      ],
+      [
+        null,
+        121
+      ],
+      [
+        null,
+        127
+      ],
+      [
+        null,
+        133
+      ],
+      [
+        null,
+        139
+      ]
+    ],
+    "status": "PROVEN_OPTIMAL",
+    "domain": {
+      "tp": [
+        1,
+        2
+      ],
+      "pp": [
+        1,
+        2,
+        4
+      ],
+      "mbs": [
+        1,
+        2
+      ],
+      "schedule": [
+        "gpipe",
+        "1f1b",
+        "zero_bubble"
+      ],
+      "zero": [
+        0,
+        1
+      ],
+      "overlap": [
+        true,
+        false
+      ]
+    },
+    "count": 144,
+    "backend": "both",
+    "bound": {
+      "seconds": 0.0004234677886835187,
+      "ceiling": 38690073.809237674,
+      "terms": {
+        "compute": 0.0004234677886835187,
+        "memory": 0.0,
+        "network": 0.0,
+        "dependency": 0.0
+      },
+      "tokens": 16384,
+      "peak_flops": 3956000000000000.0,
+      "required_flops": 1675238572032,
+      "model_flops": 1676245204992,
+      "params": 17043456,
+      "layer_required": [
+        22954377216,
+        22954377216,
+        22954377216,
+        35839279104
+      ],
+      "per_sample_flops": [
+        22970105856,
+        22970105856,
+        22970105856,
+        35855007744
+      ],
+      "binding": "compute",
+      "lp": null,
+      "additional_assumptions": {},
+      "conditions": [
+        "Fixed conventional dense products, causal attention and training gradients; FMA=2.",
+        "All useful matrix work executes on the declared accelerators at no more than the specified dense peak.",
+        "No algebraic replacement, altered sparsity, skipped gradients or convergence assumptions.",
+        "Zero resource terms mean no universal positive certificate. Additional facts are conditional inputs."
+      ],
+      "omitted_custom": []
+    },
+    "engineering": {
+      "time": 0.0053353088450964785,
+      "tokens_per_second": 3070862.5265542106,
+      "tps_gpu": 767715.6316385526,
+      "mfu": 0.07941850383092981,
+      "peak_gb": 3.320376832,
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "vp": 1,
+        "mbs": 2,
+        "zero": 1,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cross": "direct",
+        "cp_algo": "ring",
+        "overlap": true,
+        "lengths": [
+          4
+        ],
+        "offload": false,
+        "sp": true,
+        "bucket_mb": 128,
+        "collective": "ring",
+        "placement": "compact",
+        "dp": 4,
+        "edp": 4,
+        "microbatches": 2,
+        "level": "Native",
+        "requirements": []
+      },
+      "feasible": true
+    },
+    "lower_seconds": 0.0053353088450964785,
+    "gap": 0.0,
+    "scope": "Only the listed finite grid, legality rules and fixed deterministic simulator. No hardware optimality claim."
+  },
+  "baseline": {
+    "time": 0.010657438147683513,
+    "peak_bytes": 3170024960.0,
+    "stage_peaks": [
+      3170024960.0,
+      3157900800.0
+    ],
+    "host_peaks": [
+      0.0,
+      0.0
+    ],
+    "host_issue_seconds_sum": 0.0,
+    "admission_bytes": 3170024960.0,
+    "feasible": true,
+    "strategy": {
+      "tp": 1,
+      "pp": 2,
+      "cp": 1,
+      "ep": 1,
+      "etp": 1,
+      "vp": 1,
+      "mbs": 1,
+      "zero": 1,
+      "schedule": "1f1b",
+      "recompute": "none",
+      "cross": "direct",
+      "cp_algo": "ring",
+      "overlap": true,
+      "lengths": [
+        2,
+        2
+      ],
+      "offload": false,
+      "sp": true,
+      "bucket_mb": 128,
+      "collective": "ring",
+      "placement": "compact",
+      "dp": 2,
+      "edp": 2,
+      "microbatches": 8,
+      "level": "Native",
+      "requirements": []
+    },
+    "time_ms": 10.657438147683512,
+    "tokens_per_second": 1537330.0574642513,
+    "tps_gpu": 384332.5143660628,
+    "mfu": 0.03975835844241687,
+    "bound": {
+      "seconds": 0.0004234677886835187,
+      "ceiling": 38690073.809237674,
+      "terms": {
+        "compute": 0.0004234677886835187,
+        "memory": 0.0,
+        "network": 0.0,
+        "dependency": 0.0
+      },
+      "tokens": 16384,
+      "peak_flops": 3956000000000000.0,
+      "required_flops": 1675238572032,
+      "model_flops": 1676245204992,
+      "params": 17043456,
+      "layer_required": [
+        22954377216,
+        22954377216,
+        22954377216,
+        35839279104
+      ],
+      "per_sample_flops": [
+        22970105856,
+        22970105856,
+        22970105856,
+        35855007744
+      ],
+      "binding": "compute",
+      "lp": null,
+      "additional_assumptions": {},
+      "conditions": [
+        "Fixed conventional dense products, causal attention and training gradients; FMA=2.",
+        "All useful matrix work executes on the declared accelerators at no more than the specified dense peak.",
+        "No algebraic replacement, altered sparsity, skipped gradients or convergence assumptions.",
+        "Zero resource terms mean no universal positive certificate. Additional facts are conditional inputs."
+      ],
+      "omitted_custom": []
+    },
+    "host_upper_bytes": 0.0,
+    "peak_gb": 3.17002496,
+    "physical_utilization": 0.039734482416448565,
+    "rejection": "",
+    "bound_violation": false
+  },
+  "scenarios": {
+    "ideal": {
+      "tps_gpu": 3883362.9375384278,
+      "peak_gb": 3.320376832,
+      "feasible": true
+    },
+    "calibrated": {
+      "tps_gpu": 767715.6316385526,
+      "peak_gb": 3.320376832,
+      "feasible": true
+    },
+    "robust": {
+      "tps_gpu": 661480.789511401,
+      "peak_gb": 3.320376832,
+      "feasible": true
+    }
+  },
+  "backend": {
+    "level": "Native",
+    "requirements": [],
+    "args": [
+      "--tensor-model-parallel-size",
+      "1",
+      "--pipeline-model-parallel-size",
+      "1",
+      "--context-parallel-size",
+      "1",
+      "--micro-batch-size",
+      "2",
+      "--global-batch-size",
+      "16",
+      "--seq-length",
+      "1024",
+      "--num-layers",
+      "4",
+      "--hidden-size",
+      "512",
+      "--num-attention-heads",
+      "8",
+      "--ffn-hidden-size",
+      "1408",
+      "--swiglu",
+      "--disable-bias-linear",
+      "--untie-embeddings-and-output-weights",
+      "--kv-channels",
+      "64",
+      "--bf16",
+      "--use-distributed-optimizer",
+      "--overlap-grad-reduce",
+      "--ddp-bucket-size",
+      "32000000",
+      "--overlap-param-gather"
+    ],
+    "environment": {},
+    "target": "NVIDIA/Megatron-LM@core_v0.21.0",
+    "notes": [
+      "原生表示可用 0.21.0 的参数表达该映射。未在目标 GPU 上运行训练。",
+      "仅为参数片段，需合并相同模型配方中的分词器、词表、位置编码、归一化、数据、学习率及运行参数。",
+      "通信算法、链路分配及重叠时长为模拟假设，须在目标 NCCL、Transformer Engine 和集群上复核。",
+      "使用 Megatron 分布式优化器作为 ZeRO-1 近似映射，复核真实梯度桶和参数预取。"
+    ],
+    "fragment_only": true
+  }
+}

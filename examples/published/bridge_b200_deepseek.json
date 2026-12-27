@@ -1,0 +1,51 @@
+{
+  "name": "DeepSeek-V3 / 256×B200",
+  "model": {
+    "name": "DeepSeek-V3",
+    "hidden": 7168,
+    "heads": 128,
+    "kv_heads": 128,
+    "ffn": 18432,
+    "layers": 61,
+    "vocab": 129280,
+    "tied": false,
+    "experts": 256,
+    "topk": 8,
+    "moe_ffn": 2048,
+    "shared_experts": 1,
+    "moe_start": 3,
+    "attention": "mla",
+    "q_rank": 1536,
+    "kv_rank": 512,
+    "rope_dim": 64,
+    "head_dim": 128,
+    "value_dim": 128,
+    "mtp": 1
+  },
+  "hardware": {
+    "gpu": "B200",
+    "gpus": 256
+  },
+  "training": {
+    "seq": 4096,
+    "global_batch": 2048,
+    "precision": "fp8_mx"
+  },
+  "strategy": {
+    "tp": 1,
+    "pp": 16,
+    "cp": 1,
+    "ep": 8,
+    "vp": 1,
+    "mbs": 1,
+    "zero": 1,
+    "schedule": "1f1b"
+  },
+  "evidence": {
+    "category": "benchmark",
+    "unit": "tokens/s/GPU",
+    "observed": 2139,
+    "source": "https://docs.nvidia.com/nemo/megatron-bridge/0.5.0/performance-summary-archive.html",
+    "note": "NeMo 25.11，MXFP8，GA 128，含 MTP、无丢弃、强制均衡。假定 ZeRO-1、1F1B、无重算。"
+  }
+}

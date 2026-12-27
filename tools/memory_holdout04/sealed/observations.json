@@ -1,0 +1,125 @@
+{
+  "r4090-gpt-1": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/benchmarks-cuda.json",
+    "variant_id": "baseline",
+    "peak_allocated_bytes": 15529903616
+  },
+  "r4090-gpt-2": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/benchmarks-cuda.json",
+    "variant_id": "compile",
+    "peak_allocated_bytes": 15538030080
+  },
+  "r4090-gpt-3": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/benchmarks-cuda.json",
+    "variant_id": "grad-checkpoint",
+    "peak_allocated_bytes": 11013844480
+  },
+  "r4090-gpt-4": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/benchmarks-cuda.json",
+    "variant_id": "compile+checkpoint",
+    "peak_allocated_bytes": 10642705408
+  },
+  "r4090-gpt-5": {
+    "oom": true,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/benchmarks-cuda.json",
+    "variant_id": "micro-batch x2"
+  },
+  "r4090-gpt-6": {
+    "oom": true,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/benchmarks-cuda.json",
+    "variant_id": "checkpoint+batch x4"
+  },
+  "h100-gpt-1": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/benchmarks.json",
+    "variant_id": "baseline",
+    "peak_allocated_bytes": 15580825088
+  },
+  "h100-gpt-2": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/benchmarks.json",
+    "variant_id": "compile",
+    "peak_allocated_bytes": 15588689408
+  },
+  "h100-gpt-3": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/benchmarks.json",
+    "variant_id": "grad-checkpoint",
+    "peak_allocated_bytes": 11063913984
+  },
+  "h100-gpt-4": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/benchmarks.json",
+    "variant_id": "compile+checkpoint",
+    "peak_allocated_bytes": 10694872064
+  },
+  "h100-gpt-5": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/benchmarks.json",
+    "variant_id": "micro-batch x2",
+    "peak_allocated_bytes": 29865012736
+  },
+  "h100-gpt-6": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/benchmarks.json",
+    "variant_id": "checkpoint+batch x4",
+    "peak_allocated_bytes": 37808911360
+  },
+  "r5090-dp1": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/scaling-5090x8.json",
+    "world_size": 1
+  },
+  "r5090-dp2": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/scaling-5090x8.json",
+    "world_size": 2
+  },
+  "r5090-dp4": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/scaling-5090x8.json",
+    "world_size": 4
+  },
+  "r5090-dp8": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/Padraigobrien08/nanogpt-from-scratch/0efe7d6f133a4b155d7b1860652c8dbf2c997ba4/results/scaling-5090x8.json",
+    "world_size": 8
+  },
+  "a100-q25-14b": {
+    "oom": true,
+    "source": "https://raw.githubusercontent.com/daoyuanli2816/can-i-finetune-this/5f697fb3db26a0aef74239b35b67d36ba356942d/benchmarks/multigpu-0.5.0/a100/a100__qwen25-14b_full_s1024_b1_adamw_oomprobe.json"
+  },
+  "a100-q25-3b": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/daoyuanli2816/can-i-finetune-this/5f697fb3db26a0aef74239b35b67d36ba356942d/benchmarks/multigpu-0.5.0/a100/a100__qwen25-3b_full_s1024_b1_adamw_fused.json",
+    "peak_allocated_bytes": 26691611132
+  },
+  "a100-q25-7b": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/daoyuanli2816/can-i-finetune-this/5f697fb3db26a0aef74239b35b67d36ba356942d/benchmarks/multigpu-0.5.0/a100/a100__qwen25-7b_full_s1024_b1_adamw_fused.json",
+    "peak_allocated_bytes": 61435534325
+  },
+  "l4-q25-0.5b": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/daoyuanli2816/can-i-finetune-this/5f697fb3db26a0aef74239b35b67d36ba356942d/benchmarks/multigpu-0.5.0/l4/l4__qwen25-0.5b_full_s1024_b1_adamw_fused.json",
+    "peak_allocated_bytes": 5236746250
+  },
+  "l4-q25-1.5b": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/daoyuanli2816/can-i-finetune-this/5f697fb3db26a0aef74239b35b67d36ba356942d/benchmarks/multigpu-0.5.0/l4/l4__qwen25-1.5b_full_s1024_b1_adamw_fused.json",
+    "peak_allocated_bytes": 13619448670
+  },
+  "l4-q25-7b": {
+    "oom": true,
+    "source": "https://raw.githubusercontent.com/daoyuanli2816/can-i-finetune-this/5f697fb3db26a0aef74239b35b67d36ba356942d/benchmarks/multigpu-0.5.0/l4/l4__qwen25-7b_full_s512_b1_adamw_oomprobe.json"
+  },
+  "rtxpro-olmoe": {
+    "oom": false,
+    "source": "https://raw.githubusercontent.com/daoyuanli2816/can-i-finetune-this/5f697fb3db26a0aef74239b35b67d36ba356942d/benchmarks/v0.6.0-blackwell/moe/a100__olmoe-1b-7b_full_s1024.json",
+    "peak_allocated_bytes": 55527699435
+  }
+}

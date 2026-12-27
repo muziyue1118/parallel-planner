@@ -1,0 +1,318 @@
+{
+  "inputs_sha256": "038463928007929e41b0eee7331f278941b642545b53beef748d4afb9ab0f604",
+  "engine_sha256": "fe39a4e50433efb6175a37789fc1855a2f96865325a5775d1fc4a53d904833d8",
+  "rows": [
+    {
+      "id": "bloom-1",
+      "series": "bloom",
+      "predicted_oom": false,
+      "rejection": "",
+      "model": "BLOOM 176B",
+      "gpus": 384,
+      "gpu": "A100",
+      "stage_alloc_gib": [
+        31.6293888092041,
+        30.038524627685547,
+        29.710399627685547,
+        29.382274627685547,
+        29.054149627685547,
+        28.726024627685547,
+        28.397899627685547,
+        28.069774627685547,
+        27.741649627685547,
+        27.413524627685547,
+        27.085399627685547,
+        29.1547794342041
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 34.42335653305054,
+      "capacity_gib": 74.50580596923828,
+      "oom": false,
+      "offset": 0,
+      "log_range_sha256": "c9f8f523d72aaa5bb6acd4146a4b42138f54b7d18ca36175272a67286a8b742a",
+      "per_stage_max_mib": [
+        43869.25634765625,
+        38272.7041015625,
+        37922.70361328125,
+        37572.703125,
+        37222.70263671875,
+        37082.69921875,
+        37082.69921875,
+        37082.69921875,
+        37082.69921875,
+        37082.69921875,
+        37082.69921875,
+        41668.53857421875
+      ],
+      "observed_alloc_gib": [
+        42.84107065200806,
+        37.37568759918213,
+        37.03389024734497,
+        36.69209289550781,
+        36.350295543670654,
+        36.21357345581055,
+        36.21357345581055,
+        36.21357345581055,
+        36.21357345581055,
+        36.21357345581055,
+        36.21357345581055,
+        40.6919322013855
+      ],
+      "stage_ape": [
+        0.26170405342748915,
+        0.19630844120329005,
+        0.1977510483167363,
+        0.1992205320268663,
+        0.2007176504856648,
+        0.2067608389230532,
+        0.21582166801798897,
+        0.22488249711292463,
+        0.2339433262078604,
+        0.24300415530279607,
+        0.25206498439773184,
+        0.2835243288542728
+      ],
+      "peak_ape": 0.26170405342748915
+    },
+    {
+      "id": "bloom-21681",
+      "series": "bloom",
+      "predicted_oom": false,
+      "rejection": "",
+      "model": "BLOOM 176B",
+      "gpus": 384,
+      "gpu": "A100",
+      "stage_alloc_gib": [
+        35.44405555725098,
+        34.23600387573242,
+        33.57975387573242,
+        32.92350387573242,
+        32.26725387573242,
+        31.611003875732422,
+        30.954753875732422,
+        30.298503875732422,
+        29.642253875732422,
+        28.986003875732422,
+        28.329753875732422,
+        30.494836807250977
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 38.23802328109741,
+      "capacity_gib": 74.50580596923828,
+      "oom": false,
+      "offset": 42000000,
+      "log_range_sha256": "35ced9230aba4c75dc25b3120d79b4b4da08ca5c3407da51fa5ce07261ae960c",
+      "per_stage_max_mib": [
+        48169.19970703125,
+        43019.3603515625,
+        42319.35986328125,
+        41619.359375,
+        40919.35888671875,
+        40219.3583984375,
+        39519.35791015625,
+        38819.357421875,
+        38119.35693359375,
+        37419.3564453125,
+        37111.35546875,
+        42887.18212890625
+      ],
+      "observed_alloc_gib": [
+        47.040234088897705,
+        42.011094093322754,
+        41.327499866485596,
+        40.64390563964844,
+        39.96031141281128,
+        39.27671718597412,
+        38.59312295913696,
+        37.909528732299805,
+        37.22593450546265,
+        36.54234027862549,
+        36.24155807495117,
+        41.88201379776001
+      ],
+      "stage_ape": [
+        0.2465161739997298,
+        0.18507230971702082,
+        0.18747192585526284,
+        0.18995226079810368,
+        0.19251745707398227,
+        0.1951719456069806,
+        0.1979204712583683,
+        0.2007681211315775,
+        0.20372035599582794,
+        0.2067830452367867,
+        0.21830750716777536,
+        0.27188704548676834
+      ],
+      "peak_ape": 0.2465161739997298
+    },
+    {
+      "id": "ds-gpt2-1.5-z0",
+      "series": "deepspeed",
+      "predicted_oom": true,
+      "rejection": "HBM capacity",
+      "model": "GPT-2 1.5B",
+      "gpus": 8,
+      "gpu": "V100",
+      "stage_alloc_gib": [
+        29.633880615234375
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 32.42784833908081,
+      "capacity_gib": 32.0,
+      "oom": true
+    },
+    {
+      "id": "ds-gpt2-1.5-z1",
+      "series": "deepspeed",
+      "predicted_oom": false,
+      "rejection": "",
+      "model": "GPT-2 1.5B",
+      "gpus": 8,
+      "gpu": "V100",
+      "stage_alloc_gib": [
+        14.425755500793457
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 17.219723224639893,
+      "capacity_gib": 32.0,
+      "oom": false
+    },
+    {
+      "id": "ds-gpt2-10-z2",
+      "series": "deepspeed",
+      "predicted_oom": false,
+      "rejection": "",
+      "model": "GPT-2 10B",
+      "gpus": 32,
+      "gpu": "V100",
+      "stage_alloc_gib": [
+        25.19345235824585
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 27.987420082092285,
+      "capacity_gib": 32.0,
+      "oom": false
+    },
+    {
+      "id": "llmem-opt",
+      "series": "llmem",
+      "predicted_oom": true,
+      "rejection": "HBM capacity",
+      "model": "OPT 1.3B",
+      "gpus": 1,
+      "gpu": "V100",
+      "stage_alloc_gib": [
+        19.76824951171875
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 22.562217235565186,
+      "capacity_gib": 16.0,
+      "oom": true
+    },
+    {
+      "id": "llmem-bloom",
+      "series": "llmem",
+      "predicted_oom": true,
+      "rejection": "HBM capacity",
+      "model": "BLOOM 1.1B",
+      "gpus": 1,
+      "gpu": "V100",
+      "stage_alloc_gib": [
+        16.4395751953125
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 19.233542919158936,
+      "capacity_gib": 16.0,
+      "oom": true
+    },
+    {
+      "id": "llmem-biogpt",
+      "series": "llmem",
+      "predicted_oom": true,
+      "rejection": "HBM capacity",
+      "model": "BioGPT Large",
+      "gpus": 1,
+      "gpu": "V100",
+      "stage_alloc_gib": [
+        23.604544639587402
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 26.398512363433838,
+      "capacity_gib": 16.0,
+      "oom": true
+    },
+    {
+      "id": "llmem-neo",
+      "series": "llmem",
+      "predicted_oom": true,
+      "rejection": "HBM capacity",
+      "model": "GPT-Neo 1.3B",
+      "gpus": 1,
+      "gpu": "V100",
+      "stage_alloc_gib": [
+        19.748231887817383
+      ],
+      "reserve_gb": 3,
+      "total_peak_gib": 22.54219961166382,
+      "capacity_gib": 16.0,
+      "oom": true
+    }
+  ],
+  "forecast_sha256": "9a2ac0f2a79457b0e96c6d316159cf18426c8350d1803496acbb72b9f27fb851",
+  "labels_sha256": "1d4b8c1ee6486679351f68520e19bc8ca2460224b5e2c106ab0c31e5721aac45",
+  "summary": {
+    "bloom": {
+      "total": 2,
+      "unsupported": 0,
+      "tp": 0,
+      "tn": 2,
+      "fp": 0,
+      "fn": 0,
+      "missed_oom_rate": null,
+      "false_alarm_rate": 0.0,
+      "alloc_runs": 2,
+      "peak_median_ape": 0.2541101137136095,
+      "stage_median_ape": 0.20524059745944057
+    },
+    "deepspeed": {
+      "total": 3,
+      "unsupported": 0,
+      "tp": 1,
+      "tn": 2,
+      "fp": 0,
+      "fn": 0,
+      "missed_oom_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "alloc_runs": 0,
+      "peak_median_ape": null,
+      "stage_median_ape": null
+    },
+    "llmem": {
+      "total": 4,
+      "unsupported": 0,
+      "tp": 4,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "missed_oom_rate": 0.0,
+      "false_alarm_rate": null,
+      "alloc_runs": 0,
+      "peak_median_ape": null,
+      "stage_median_ape": null
+    },
+    "all": {
+      "total": 9,
+      "unsupported": 0,
+      "tp": 5,
+      "tn": 4,
+      "fp": 0,
+      "fn": 0,
+      "missed_oom_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "alloc_runs": 2,
+      "peak_median_ape": 0.2541101137136095,
+      "stage_median_ape": 0.20524059745944057
+    }
+  }
+}

@@ -1,0 +1,13 @@
+name: 4 卡 · 穷举与断点续跑
+model: {hidden: 512, heads: 8, ffn: 1408, layers: 4, vocab: 4096}
+hardware: {gpu: H100, gpus: 4}
+training: {seq: 1024, global_batch: 16}
+strategy: {pp: 2, tp: 1}
+search:
+  grid:
+    tp: [1, 2]
+    pp: [1, 2, 4]
+    mbs: [1, 2]
+    schedule: [gpipe, 1f1b, zero_bubble]
+    zero: [0, 1]
+    overlap: [true, false]

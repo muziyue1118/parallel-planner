@@ -1,0 +1,2470 @@
+[
+  {
+    "id": "vr200-nv-8",
+    "series": "vr",
+    "source": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "VR200",
+        "gpus": 8,
+        "hbm_gb": 288,
+        "hbm_tbps": 19.444444444444443,
+        "bf16_tflops": 4375,
+        "fp8_tflops": 17500,
+        "nvlink_gbps": 1500,
+        "sms": 224,
+        "per_node": 4,
+        "nics": 4,
+        "nvlink_domain_size": 72,
+        "nic_gbps": 100,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 24,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 3,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "vr200-nv-64",
+    "series": "vr",
+    "source": "NVIDIA/results/hecate_ngpu64_ngc26.09_nemo/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "VR200",
+        "gpus": 64,
+        "hbm_gb": 288,
+        "hbm_tbps": 19.444444444444443,
+        "bf16_tflops": 4375,
+        "fp8_tflops": 17500,
+        "nvlink_gbps": 1500,
+        "sms": 224,
+        "per_node": 4,
+        "nics": 4,
+        "nvlink_domain_size": 72,
+        "nic_gbps": 100,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 64,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 1,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "vr200-ne-64",
+    "series": "vr",
+    "source": "Nebius/results/nebius_vr200_n16/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "VR200",
+        "gpus": 64,
+        "hbm_gb": 288,
+        "hbm_tbps": 19.444444444444443,
+        "bf16_tflops": 4375,
+        "fp8_tflops": 17500,
+        "nvlink_gbps": 1500,
+        "sms": 224,
+        "per_node": 4,
+        "nics": 4,
+        "nvlink_domain_size": 72,
+        "nic_gbps": 100,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 64,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 4,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 1,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "vr200-nv-512",
+    "series": "vr",
+    "source": "NVIDIA/results/hecate_ngpu512_ngc26.09_nemo/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "VR200",
+        "gpus": 512,
+        "hbm_gb": 288,
+        "hbm_tbps": 19.444444444444443,
+        "bf16_tflops": 4375,
+        "fp8_tflops": 17500,
+        "nvlink_gbps": 1500,
+        "sms": 224,
+        "per_node": 4,
+        "nics": 4,
+        "nvlink_domain_size": 72,
+        "nic_gbps": 100,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 64,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 2,
+        "pp": 1,
+        "cp": 4,
+        "ep": 8,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 1,
+        "sp": true,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "b200-uf-16",
+    "series": "b200",
+    "source": "University-of-Florida/results/hpg.dgxb200x8.n2/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "B200",
+        "gpus": 16,
+        "hbm_gb": 180,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2250,
+        "fp8_tflops": 4500,
+        "nvlink_gbps": 900,
+        "sms": 148,
+        "per_node": 8,
+        "nics": 8,
+        "nvlink_domain_size": 8,
+        "nic_gbps": 50,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 16,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 4,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 1,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "b200-uf-32",
+    "series": "b200",
+    "source": "University-of-Florida/results/hpg.dgxb200x8.n4/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "B200",
+        "gpus": 32,
+        "hbm_gb": 180,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2250,
+        "fp8_tflops": 4500,
+        "nvlink_gbps": 900,
+        "sms": 148,
+        "per_node": 8,
+        "nics": 8,
+        "nvlink_domain_size": 8,
+        "nic_gbps": 50,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 32,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 4,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 1,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "b200-uf-64",
+    "series": "b200",
+    "source": "University-of-Florida/results/hpg.dgxb200x8.n8/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "B200",
+        "gpus": 64,
+        "hbm_gb": 180,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2250,
+        "fp8_tflops": 4500,
+        "nvlink_gbps": 900,
+        "sms": 148,
+        "per_node": 8,
+        "nics": 8,
+        "nvlink_domain_size": 8,
+        "nic_gbps": 50,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 64,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 4,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 1,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "b200-uf-128",
+    "series": "b200",
+    "source": "University-of-Florida/results/hpg.dgxb200x8.n16/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "B200",
+        "gpus": 128,
+        "hbm_gb": 180,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2250,
+        "fp8_tflops": 4500,
+        "nvlink_gbps": 900,
+        "sms": 148,
+        "per_node": 8,
+        "nics": 8,
+        "nvlink_domain_size": 8,
+        "nic_gbps": 50,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 64,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 2,
+        "ep": 4,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 1,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "b200-uf-256",
+    "series": "b200",
+    "source": "University-of-Florida/results/hpg.dgxb200x8.n32/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "B200",
+        "gpus": 256,
+        "hbm_gb": 180,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2250,
+        "fp8_tflops": 4500,
+        "nvlink_gbps": 900,
+        "sms": 148,
+        "per_node": 8,
+        "nics": 8,
+        "nvlink_domain_size": 8,
+        "nic_gbps": 50,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 64,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 4,
+        "ep": 4,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 1,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "b300-cr-64",
+    "series": "b300",
+    "source": "Crusoe/results/crusoe_b300_n8_ngc26.04_nemo/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "B300",
+        "gpus": 64,
+        "hbm_gb": 288,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2500,
+        "fp8_tflops": 5000,
+        "nvlink_gbps": 900,
+        "sms": 148,
+        "per_node": 8,
+        "nics": 8,
+        "nvlink_domain_size": 8,
+        "nic_gbps": 100,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 32,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 2,
+        "ep": 4,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 1,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "b300-cr-128",
+    "series": "b300",
+    "source": "Crusoe/results/crusoe_b300_n16_ngc26.04_nemo/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "B300",
+        "gpus": 128,
+        "hbm_gb": 288,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2500,
+        "fp8_tflops": 5000,
+        "nvlink_gbps": 900,
+        "sms": 148,
+        "per_node": 8,
+        "nics": 8,
+        "nvlink_domain_size": 8,
+        "nic_gbps": 100,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 64,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 2,
+        "ep": 4,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 1,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "gb300-nv-64",
+    "series": "gb",
+    "source": "NVIDIA/results/theia-jhb_ngpu64_ngc26.09_nemo/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "GB300",
+        "gpus": 64,
+        "hbm_gb": 288,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2500,
+        "fp8_tflops": 5000,
+        "nvlink_gbps": 900,
+        "sms": 148,
+        "per_node": 4,
+        "nics": 4,
+        "nvlink_domain_size": 72,
+        "nic_gbps": 100,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 64,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 1,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "gb200-cw-72",
+    "series": "gb",
+    "source": "CoreWeave/results/CoreWeave_GB200_18x4/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "GB200",
+        "gpus": 72,
+        "hbm_gb": 192,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2500,
+        "fp8_tflops": 5000,
+        "nvlink_gbps": 900,
+        "sms": 148,
+        "per_node": 4,
+        "nics": 4,
+        "nvlink_domain_size": 72,
+        "nic_gbps": 50,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 36,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 2,
+        "pp": 1,
+        "cp": 1,
+        "ep": 4,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 1,
+        "sp": true,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "gb300-nv-512",
+    "series": "gb",
+    "source": "NVIDIA/results/theia-jhb_ngpu512_ngc26.09_nemo/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "GB300",
+        "gpus": 512,
+        "hbm_gb": 288,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2500,
+        "fp8_tflops": 5000,
+        "nvlink_gbps": 900,
+        "sms": 148,
+        "per_node": 4,
+        "nics": 4,
+        "nvlink_domain_size": 72,
+        "nic_gbps": 100,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 64,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 2,
+        "pp": 1,
+        "cp": 4,
+        "ep": 8,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 1,
+        "sp": true,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "vr200-nv-8-plus",
+    "series": "supplement",
+    "source": "NVIDIA/results/hecate_ngpu8_ngc26.09_nemo_plus/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "VR200",
+        "gpus": 8,
+        "hbm_gb": 288,
+        "hbm_tbps": 19.444444444444443,
+        "bf16_tflops": 4375,
+        "fp8_tflops": 17500,
+        "nvlink_gbps": 1500,
+        "sms": 224,
+        "per_node": 4,
+        "nics": 4,
+        "nvlink_domain_size": 72,
+        "nic_gbps": 100,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 24,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 3,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "b300-ci-64",
+    "series": "supplement",
+    "source": "Cisco/results/Zeus_8xB300_SXM_288GB_multi_planar/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 128
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "B300",
+        "gpus": 64,
+        "hbm_gb": 288,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2500,
+        "fp8_tflops": 5000,
+        "nvlink_gbps": 900,
+        "sms": 148,
+        "per_node": 8,
+        "nics": 8,
+        "nvlink_domain_size": 8,
+        "nic_gbps": 100,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 32,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 2,
+        "ep": 4,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 1,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "gb300-ne-64",
+    "series": "supplement",
+    "source": "Nebius/results/nebius_gb300_n16/gpt_oss_20b",
+    "config": {
+      "model": {
+        "name": "MLPerf GPT-OSS 20B",
+        "hidden": 2880,
+        "heads": 64,
+        "head_dim": 64,
+        "kv_heads": 8,
+        "ffn": 2880,
+        "moe_ffn": 2880,
+        "layers": [
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          },
+          {
+            "window": 129
+          },
+          {
+            "window": 0
+          }
+        ],
+        "vocab": 128256,
+        "experts": 32,
+        "topk": 4,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "GB300",
+        "gpus": 64,
+        "hbm_gb": 288,
+        "hbm_tbps": 8,
+        "bf16_tflops": 2500,
+        "fp8_tflops": 5000,
+        "nvlink_gbps": 900,
+        "sms": 148,
+        "per_node": 4,
+        "nics": 4,
+        "nvlink_domain_size": 72,
+        "nic_gbps": 100,
+        "pcie_gbps": 64,
+        "supports_mx": true,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 64,
+        "seq": 8192,
+        "precision": "fp8_mx",
+        "grad_bytes": 2,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "fused",
+          "fused_mlp": true
+        },
+        "runtime": {
+          "execution": "graphed",
+          "clip_norm": true,
+          "data_workers": 8
+        }
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 1,
+        "zero": 1,
+        "mbs": 1,
+        "sp": false,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none",
+        "cp_algo": "a2a"
+      }
+    }
+  },
+  {
+    "id": "mint-olmoe",
+    "series": "mint",
+    "source": "https://arxiv.org/pdf/2612.29748#page=21",
+    "config": {
+      "model": {
+        "name": "OLMoE-1B-7B",
+        "hidden": 2048,
+        "heads": 16,
+        "kv_heads": 16,
+        "ffn": 1024,
+        "moe_ffn": 1024,
+        "layers": 16,
+        "vocab": 50304,
+        "experts": 64,
+        "topk": 8,
+        "tied": false
+      },
+      "hardware": {
+        "gpu": "H100",
+        "gpus": 8,
+        "per_node": 8,
+        "nics": 8,
+        "nic_gbps": 50,
+        "pcie_gbps": 64,
+        "nvlink_domain_size": 8,
+        "use_curves": false
+      },
+      "training": {
+        "global_batch": 64,
+        "seq": 4096,
+        "precision": "bf16",
+        "grad_bytes": 4,
+        "optimizer": "adamw",
+        "routing": {
+          "mode": "uniform",
+          "dispatcher": "alltoall"
+        }
+      },
+      "strategy": {
+        "tp": 2,
+        "pp": 1,
+        "cp": 1,
+        "ep": 1,
+        "etp": 2,
+        "zero": 1,
+        "mbs": 1,
+        "sp": true,
+        "overlap": true,
+        "schedule": "1f1b",
+        "recompute": "none"
+      }
+    }
+  }
+]

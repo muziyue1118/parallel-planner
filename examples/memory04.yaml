@@ -1,0 +1,23 @@
+# BF16 compute with FP32 parameters, loss and Adam moments.
+model: {hidden: 768, heads: 12, ffn: 3072, layers: 12, vocab: 50304, tied: true, ffn_kind: gelu}
+hardware: {gpu: H100, gpus: 1, reserve_gb: 3}
+training:
+  seq: 1024
+  global_batch: 16
+  precision: bf16
+  storage:
+    layout: autocast
+    position_embeddings: 1024
+    norm: layernorm
+    linear_bias: true
+    fused_qkv: true
+    activation: eager
+    update: fused
+    ce: eager
+    retain_logits: true
+    policy: conservative
+strategy: {zero: 0, mbs: 16}
+search:
+  grid:
+    mbs: [1, 2, 4, 8, 16]
+    recompute: [none, full]

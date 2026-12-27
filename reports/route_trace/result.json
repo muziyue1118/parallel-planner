@@ -1,0 +1,3711 @@
+{
+  "result": {
+    "time": 0.012124475696173151,
+    "peak_bytes": 4440718848.0,
+    "stage_peaks": [
+      4440718848.0
+    ],
+    "host_peaks": [
+      0.0
+    ],
+    "serial_time": 0.01541059344287752,
+    "zero_time": 0.007178463072507142,
+    "fixed_order_exposure": {
+      "ep_meta": 0.00019455672396417878,
+      "ep": 0.0026345677938384993,
+      "dp": 0.0013508590933333335
+    },
+    "fixed_layout_floors": {
+      "scheduled_path": 0.010684021216563078,
+      "compute_lane": 0.007178463072507142,
+      "nvlink_lane": 0.00048343533037037043,
+      "nic_lane": 0.00774869504,
+      "pcie_lane": 0.0
+    },
+    "link_occupancy_seconds": {
+      "ep_meta": 0.00022405764740740741,
+      "ep": 0.006657213629629629,
+      "dp": 0.0013508590933333333
+    },
+    "traffic": {
+      "ep_meta": 3072.0,
+      "ep": 327475200.0,
+      "dp": 122867712.0
+    },
+    "compute_busy": [
+      0.008100056321837138
+    ],
+    "peak_at": [
+      0.0014037124977308304
+    ],
+    "contention_time": [
+      0.000921593249329996
+    ],
+    "checks": {
+      "dependencies": true,
+      "exclusive_lanes": true,
+      "tasks": 103
+    },
+    "slowdown_seconds_by_kind": {
+      "": 0.0,
+      "F": 0.000401742671645882,
+      "ep_meta": 2.1904067650432686e-05,
+      "ep": 0.0009907868178815767,
+      "B": 0.0004684740383786225,
+      "W": 5.137653930549122e-05,
+      "dp": 3.2526065174565133e-19,
+      "optimizer": 0.0
+    },
+    "memory_series": [
+      [
+        [
+          0.0,
+          4182965760.0
+        ],
+        [
+          0.000378889865505411,
+          4182965760.0
+        ],
+        [
+          0.000757779731010822,
+          4182965760.0
+        ],
+        [
+          0.0014037124977308304,
+          4440718848.0
+        ],
+        [
+          0.001515559462021644,
+          4440718848.0
+        ],
+        [
+          0.0018944493275270548,
+          4440718848.0
+        ],
+        [
+          0.002273339193032466,
+          4440718848.0
+        ],
+        [
+          0.0026522290585378767,
+          4440718848.0
+        ],
+        [
+          0.003031118924043288,
+          4440718848.0
+        ],
+        [
+          0.003410008789548699,
+          4440718848.0
+        ],
+        [
+          0.0037888986550541097,
+          4440718848.0
+        ],
+        [
+          0.00416778852055952,
+          4440718848.0
+        ],
+        [
+          0.004546678386064932,
+          4440718848.0
+        ],
+        [
+          0.004925568251570343,
+          4440718848.0
+        ],
+        [
+          0.005304458117075753,
+          4440718848.0
+        ],
+        [
+          0.005683347982581165,
+          4440718848.0
+        ],
+        [
+          0.006062395606547881,
+          4440718848.0
+        ],
+        [
+          0.006441127713591986,
+          4440718848.0
+        ],
+        [
+          0.006820017579097398,
+          4440718848.0
+        ],
+        [
+          0.007198907444602809,
+          4440718848.0
+        ],
+        [
+          0.007577797310108219,
+          4440718848.0
+        ],
+        [
+          0.00795668717561363,
+          4440718848.0
+        ],
+        [
+          0.00833557704111904,
+          4182965760.0
+        ],
+        [
+          0.008714466906624453,
+          4182965760.0
+        ],
+        [
+          0.009093356772129864,
+          4182965760.0
+        ],
+        [
+          0.009472246637635275,
+          4182965760.0
+        ],
+        [
+          0.009851136503140685,
+          4182965760.0
+        ],
+        [
+          0.010230026368646096,
+          4182965760.0
+        ],
+        [
+          0.010608916234151507,
+          3925212672.0
+        ],
+        [
+          0.01098780609965692,
+          3925212672.0
+        ],
+        [
+          0.01136669596516233,
+          3925212672.0
+        ],
+        [
+          0.01174558583066774,
+          3925212672.0
+        ]
+      ]
+    ],
+    "memory_at_peak": [
+      {
+        "persistent": 3925212672.0,
+        "workspace": 139460608.0,
+        "activation": 376045568.0
+      }
+    ],
+    "host_issue_seconds_sum": 0.0,
+    "admission_bytes": 4440718848.0,
+    "feasible": true,
+    "state_bytes": [
+      3925212672.0
+    ],
+    "exposed_time": 0.004946012623666009,
+    "overlap_saved": 0.0032861177467043683,
+    "strategy": {
+      "tp": 1,
+      "pp": 1,
+      "cp": 1,
+      "ep": 4,
+      "etp": 1,
+      "vp": 1,
+      "mbs": 1,
+      "zero": 1,
+      "schedule": "combined",
+      "recompute": "none",
+      "cross": "direct",
+      "cp_algo": "ring",
+      "overlap": true,
+      "lengths": [
+        4
+      ],
+      "offload": false,
+      "sp": true,
+      "bucket_mb": 128,
+      "collective": "ring",
+      "placement": "compact",
+      "expert_order": [
+        0,
+        4,
+        1,
+        5,
+        2,
+        6,
+        3,
+        7
+      ],
+      "ep_chunks": 1,
+      "dispatcher": "fused",
+      "dp": 4,
+      "edp": 1,
+      "microbatches": 4,
+      "level": "Adapter",
+      "requirements": [
+        "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+        "须同步重排专家权重、路由 ID 及优化器状态。"
+      ]
+    },
+    "time_ms": 12.124475696173151,
+    "tokens_per_second": 1351316.1649679649,
+    "tps_gpu": 337829.0412419912,
+    "mfu": 0.12476395816382602,
+    "bound": {
+      "seconds": 0.0015121886639757331,
+      "ceiling": 10834626.915483162,
+      "terms": {
+        "compute": 0.0015121886639757331,
+        "memory": 0.0,
+        "network": 0.0,
+        "dependency": 0.0
+      },
+      "tokens": 16384,
+      "peak_flops": 3956000000000000.0,
+      "required_flops": 5982218354688,
+      "model_flops": 5984231620608,
+      "params": 178298880,
+      "layer_required": [
+        80587259904,
+        80587259904,
+        80587259904,
+        132126867456
+      ],
+      "per_sample_flops": [
+        80618717184,
+        80618717184,
+        80618717184,
+        132158324736
+      ],
+      "binding": "compute",
+      "lp": null,
+      "additional_assumptions": {},
+      "conditions": [
+        "Fixed conventional dense products, causal attention and training gradients; FMA=2.",
+        "All useful matrix work executes on the declared accelerators at no more than the specified dense peak.",
+        "No algebraic replacement, altered sparsity, skipped gradients or convergence assumptions.",
+        "Zero resource terms mean no universal positive certificate. Additional facts are conditional inputs."
+      ],
+      "omitted_custom": []
+    },
+    "host_upper_bytes": 0.0,
+    "peak_gb": 4.440718848,
+    "physical_utilization": 0.12472198401560781,
+    "rejection": "",
+    "bound_violation": false,
+    "config": {
+      "name": "4 × H100 · 两个域的热点专家",
+      "model": {
+        "name": "hotspot",
+        "experts": 8,
+        "topk": 2,
+        "shared_experts": 0,
+        "moe_start": 0,
+        "tied": false,
+        "mtp": 0,
+        "window": 0,
+        "index_k": 0,
+        "explicit_graph": false,
+        "ffn_kind": "swiglu",
+        "hidden": 1024,
+        "heads": 16,
+        "kv_heads": 4,
+        "ffn": 4096,
+        "moe_ffn": 1536,
+        "vocab": 8192,
+        "include_embeddings": true,
+        "include_head": true,
+        "attention": "gqa",
+        "head_dim": 64,
+        "value_dim": 64,
+        "q_rank": 0,
+        "kv_rank": 0,
+        "rope_dim": 0,
+        "layers": [
+          {
+            "name": "hotspot",
+            "experts": 8,
+            "topk": 2,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": false,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 1024,
+            "heads": 16,
+            "kv_heads": 4,
+            "ffn": 4096,
+            "moe_ffn": 1536,
+            "vocab": 8192,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "gqa",
+            "head_dim": 64,
+            "value_dim": 64,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 0,
+            "type": "moe"
+          },
+          {
+            "name": "hotspot",
+            "experts": 8,
+            "topk": 2,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": false,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 1024,
+            "heads": 16,
+            "kv_heads": 4,
+            "ffn": 4096,
+            "moe_ffn": 1536,
+            "vocab": 8192,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "gqa",
+            "head_dim": 64,
+            "value_dim": 64,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 1,
+            "type": "moe"
+          },
+          {
+            "name": "hotspot",
+            "experts": 8,
+            "topk": 2,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": false,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 1024,
+            "heads": 16,
+            "kv_heads": 4,
+            "ffn": 4096,
+            "moe_ffn": 1536,
+            "vocab": 8192,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "gqa",
+            "head_dim": 64,
+            "value_dim": 64,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 2,
+            "type": "moe"
+          },
+          {
+            "name": "hotspot",
+            "experts": 8,
+            "topk": 2,
+            "shared_experts": 0,
+            "moe_start": 0,
+            "tied": false,
+            "mtp": 0,
+            "window": 0,
+            "index_k": 0,
+            "explicit_graph": false,
+            "ffn_kind": "swiglu",
+            "hidden": 1024,
+            "heads": 16,
+            "kv_heads": 4,
+            "ffn": 4096,
+            "moe_ffn": 1536,
+            "vocab": 8192,
+            "include_embeddings": true,
+            "include_head": true,
+            "attention": "gqa",
+            "head_dim": 64,
+            "value_dim": 64,
+            "q_rank": 0,
+            "kv_rank": 0,
+            "rope_dim": 0,
+            "index": 3,
+            "type": "moe"
+          }
+        ]
+      },
+      "training": {
+        "precision": "bf16",
+        "valid_fraction": 1.0,
+        "skew": 1.0,
+        "optimizer": "adamw",
+        "framework": "generic",
+        "seq": 1024,
+        "global_batch": 16,
+        "routing": {
+          "mode": "trace",
+          "assignment_counts": [
+            [
+              768,
+              768,
+              128,
+              128,
+              64,
+              64,
+              64,
+              64
+            ],
+            [
+              768,
+              768,
+              128,
+              128,
+              64,
+              64,
+              64,
+              64
+            ],
+            [
+              768,
+              768,
+              128,
+              128,
+              64,
+              64,
+              64,
+              64
+            ],
+            [
+              768,
+              768,
+              128,
+              128,
+              64,
+              64,
+              64,
+              64
+            ]
+          ],
+          "quantile": 0.5,
+          "correlated_tokens": 1,
+          "pad_multiple": 1,
+          "dispatcher": "alltoall",
+          "chunks": 1,
+          "sort_problems": false,
+          "dispatch_bytes": 2,
+          "combine_bytes": 2,
+          "count_exchange": "allgather_int64",
+          "pad_before_dispatch": false,
+          "fused_mlp": false,
+          "metadata": true,
+          "recompute_activation": false,
+          "expert_precision": "inherit"
+        },
+        "attention_kernel": "flash",
+        "grad_bytes": 4,
+        "master_bytes": 4
+      },
+      "hardware": {
+        "gpus": 4,
+        "per_node": 2,
+        "nic_gbps": 50,
+        "pcie_gbps": 64,
+        "intra_us": 2.0,
+        "inter_us": 6.0,
+        "oversubscription": 1,
+        "cpu_gbps": 300,
+        "cpu_gb": 1024,
+        "numa_nodes": 2,
+        "reserve_gb": 3,
+        "efficiency": 0.62,
+        "bw_efficiency": 0.75,
+        "mode": "calibrated",
+        "hbm_gb": 80,
+        "hbm_tbps": 3.35,
+        "bf16_tflops": 989,
+        "fp8_tflops": 1979,
+        "nvlink_gbps": 450,
+        "gpu": "H100",
+        "nics": 2,
+        "use_curves": false,
+        "nvlink_domain_size": 2,
+        "sms": 132,
+        "launch_us": 2.0,
+        "host_forward_us": 0.0,
+        "host_backward_us": 0.0,
+        "collective_check_us": 0.0,
+        "dp_check_us": 0.0,
+        "issue_mode": "pipelined",
+        "ep_channels": 32,
+        "ep_sms": 32,
+        "ep_window_kib": 256,
+        "ep_host_us": 0,
+        "l2_tbps": 0,
+        "operand_tbps": 30.90625,
+        "sharing": "joint"
+      },
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 4,
+        "etp": 1,
+        "vp": 1,
+        "mbs": 1,
+        "zero": 1,
+        "schedule": "combined",
+        "recompute": "none",
+        "cross": "direct",
+        "cp_algo": "ring",
+        "overlap": true,
+        "lengths": [
+          4
+        ],
+        "offload": false,
+        "sp": true,
+        "bucket_mb": 128,
+        "collective": "ring",
+        "placement": "compact",
+        "expert_order": [
+          0,
+          4,
+          1,
+          5,
+          2,
+          6,
+          3,
+          7
+        ],
+        "ep_chunks": 1,
+        "dispatcher": "fused",
+        "dp": 4,
+        "edp": 1,
+        "microbatches": 4,
+        "level": "Adapter",
+        "requirements": [
+          "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+          "须同步重排专家权重、路由 ID 及优化器状态。"
+        ]
+      },
+      "search": {
+        "grid": {
+          "expert_order": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            [
+              0,
+              4,
+              1,
+              5,
+              2,
+              6,
+              3,
+              7
+            ],
+            [
+              0,
+              4,
+              2,
+              6,
+              1,
+              5,
+              3,
+              7
+            ]
+          ],
+          "ep_chunks": [
+            1,
+            2,
+            4
+          ],
+          "dispatcher": [
+            "alltoall",
+            "fused"
+          ],
+          "schedule": [
+            "1f1b",
+            "combined"
+          ]
+        }
+      },
+      "cross_layer_dependencies": []
+    },
+    "calibration": [
+      "analytic tiles + per-expert analytic"
+    ],
+    "expert_routing": [
+      {
+        "layers": [
+          0
+        ],
+        "mode": "trace",
+        "wire_matrix": [
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ]
+        ],
+        "send_max": 2048,
+        "recv_max": 3328,
+        "tokens": 1024.0,
+        "topk": 2,
+        "issued": 2048.0,
+        "group": 2,
+        "matrix": [
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ]
+        ],
+        "counts": [
+          [
+            3072,
+            256
+          ],
+          [
+            3072,
+            256
+          ],
+          [
+            512,
+            256
+          ],
+          [
+            512,
+            256
+          ]
+        ],
+        "loads": [
+          3328,
+          3328,
+          768,
+          768
+        ],
+        "expert_ids": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "padded": [
+          [
+            3072,
+            256
+          ],
+          [
+            3072,
+            256
+          ],
+          [
+            512,
+            256
+          ],
+          [
+            512,
+            256
+          ]
+        ],
+        "max_rank": 3328.0,
+        "rank_variance": 0,
+        "peak_ratio": 1.625,
+        "padding": 0.0,
+        "legs": [
+          {
+            "link": "nvlink",
+            "records": 832.0,
+            "peers": 1,
+            "domain_records": 1664.0,
+            "gbps": 337.5,
+            "waves": 1,
+            "setup": 2.0001896296296296e-06,
+            "meta_bytes": 64,
+            "dispatch": {
+              "bytes": 1707264.0,
+              "seconds": 7.058559999999999e-06,
+              "payload_seconds": 5.05856e-06
+            },
+            "combine": {
+              "bytes": 1703936.0,
+              "seconds": 7.04869925925926e-06,
+              "payload_seconds": 5.0486992592592594e-06
+            }
+          },
+          {
+            "link": "nic",
+            "records": 1664.0,
+            "peers": 2,
+            "domain_records": 3328.0,
+            "gbps": 37.5,
+            "waves": 1,
+            "setup": 1.2003413333333333e-05,
+            "meta_bytes": 128,
+            "dispatch": {
+              "bytes": 3414528.0,
+              "seconds": 9.705408e-05,
+              "payload_seconds": 9.105408e-05
+            },
+            "combine": {
+              "bytes": 3407872.0,
+              "seconds": 9.687658666666666e-05,
+              "payload_seconds": 9.087658666666666e-05
+            }
+          }
+        ],
+        "domains": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "wire_seconds": 0.00039986474666666664,
+        "chunks": 1
+      },
+      {
+        "layers": [
+          1,
+          2
+        ],
+        "mode": "trace",
+        "wire_matrix": [
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ]
+        ],
+        "send_max": 2048,
+        "recv_max": 3328,
+        "tokens": 1024.0,
+        "topk": 2,
+        "issued": 2048.0,
+        "group": 2,
+        "matrix": [
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ]
+        ],
+        "counts": [
+          [
+            3072,
+            256
+          ],
+          [
+            3072,
+            256
+          ],
+          [
+            512,
+            256
+          ],
+          [
+            512,
+            256
+          ]
+        ],
+        "loads": [
+          3328,
+          3328,
+          768,
+          768
+        ],
+        "expert_ids": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "padded": [
+          [
+            3072,
+            256
+          ],
+          [
+            3072,
+            256
+          ],
+          [
+            512,
+            256
+          ],
+          [
+            512,
+            256
+          ]
+        ],
+        "max_rank": 3328.0,
+        "rank_variance": 0,
+        "peak_ratio": 1.625,
+        "padding": 0.0,
+        "legs": [
+          {
+            "link": "nvlink",
+            "records": 832.0,
+            "peers": 1,
+            "domain_records": 1664.0,
+            "gbps": 337.5,
+            "waves": 1,
+            "setup": 2.0001896296296296e-06,
+            "meta_bytes": 64,
+            "dispatch": {
+              "bytes": 1707264.0,
+              "seconds": 7.058559999999999e-06,
+              "payload_seconds": 5.05856e-06
+            },
+            "combine": {
+              "bytes": 1703936.0,
+              "seconds": 7.04869925925926e-06,
+              "payload_seconds": 5.0486992592592594e-06
+            }
+          },
+          {
+            "link": "nic",
+            "records": 1664.0,
+            "peers": 2,
+            "domain_records": 3328.0,
+            "gbps": 37.5,
+            "waves": 1,
+            "setup": 1.2003413333333333e-05,
+            "meta_bytes": 128,
+            "dispatch": {
+              "bytes": 3414528.0,
+              "seconds": 9.705408e-05,
+              "payload_seconds": 9.105408e-05
+            },
+            "combine": {
+              "bytes": 3407872.0,
+              "seconds": 9.687658666666666e-05,
+              "payload_seconds": 9.087658666666666e-05
+            }
+          }
+        ],
+        "domains": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "wire_seconds": 0.00039986474666666664,
+        "chunks": 1
+      },
+      {
+        "layers": [
+          3
+        ],
+        "mode": "trace",
+        "wire_matrix": [
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ]
+        ],
+        "send_max": 2048,
+        "recv_max": 3328,
+        "tokens": 1024.0,
+        "topk": 2,
+        "issued": 2048.0,
+        "group": 2,
+        "matrix": [
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ],
+          [
+            832,
+            832,
+            192,
+            192
+          ]
+        ],
+        "counts": [
+          [
+            3072,
+            256
+          ],
+          [
+            3072,
+            256
+          ],
+          [
+            512,
+            256
+          ],
+          [
+            512,
+            256
+          ]
+        ],
+        "loads": [
+          3328,
+          3328,
+          768,
+          768
+        ],
+        "expert_ids": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "padded": [
+          [
+            3072,
+            256
+          ],
+          [
+            3072,
+            256
+          ],
+          [
+            512,
+            256
+          ],
+          [
+            512,
+            256
+          ]
+        ],
+        "max_rank": 3328.0,
+        "rank_variance": 0,
+        "peak_ratio": 1.625,
+        "padding": 0.0,
+        "legs": [
+          {
+            "link": "nvlink",
+            "records": 832.0,
+            "peers": 1,
+            "domain_records": 1664.0,
+            "gbps": 337.5,
+            "waves": 1,
+            "setup": 2.0001896296296296e-06,
+            "meta_bytes": 64,
+            "dispatch": {
+              "bytes": 1707264.0,
+              "seconds": 7.058559999999999e-06,
+              "payload_seconds": 5.05856e-06
+            },
+            "combine": {
+              "bytes": 1703936.0,
+              "seconds": 7.04869925925926e-06,
+              "payload_seconds": 5.0486992592592594e-06
+            }
+          },
+          {
+            "link": "nic",
+            "records": 1664.0,
+            "peers": 2,
+            "domain_records": 3328.0,
+            "gbps": 37.5,
+            "waves": 1,
+            "setup": 1.2003413333333333e-05,
+            "meta_bytes": 128,
+            "dispatch": {
+              "bytes": 3414528.0,
+              "seconds": 9.705408e-05,
+              "payload_seconds": 9.105408e-05
+            },
+            "combine": {
+              "bytes": 3407872.0,
+              "seconds": 9.687658666666666e-05,
+              "payload_seconds": 9.087658666666666e-05
+            }
+          }
+        ],
+        "domains": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "wire_seconds": 0.00039986474666666664,
+        "chunks": 1
+      }
+    ],
+    "operator_costs": [
+      {
+        "layer": 0,
+        "operators": [
+          {
+            "name": "embedding",
+            "seconds": 1.3842811542288557e-05,
+            "phase_seconds": [
+              5.669374726368159e-06,
+              8.173436815920398e-06,
+              0.0
+            ],
+            "kernels": 4,
+            "hbm_bytes": 14680064.0
+          },
+          {
+            "name": "qkv",
+            "seconds": 2.7081633908381425e-05,
+            "phase_seconds": [
+              9.22330314752601e-06,
+              8.635027613329403e-06,
+              9.22330314752601e-06
+            ],
+            "kernels": 3,
+            "hbm_bytes": 34603008.0
+          },
+          {
+            "name": "out",
+            "seconds": 1.9854827663543682e-05,
+            "phase_seconds": [
+              6.4233517422196025e-06,
+              6.4233517422196025e-06,
+              7.008124179104477e-06
+            ],
+            "kernels": 3,
+            "hbm_bytes": 25165824.0
+          },
+          {
+            "name": "attention",
+            "seconds": 2.32144242669363e-05,
+            "phase_seconds": [
+              6.3469783619818e-06,
+              1.68674459049545e-05,
+              0.0
+            ],
+            "kernels": 4,
+            "hbm_bytes": 20971520.0
+          },
+          {
+            "name": "router",
+            "seconds": 9.975511365730642e-06,
+            "phase_seconds": [
+              3.5638910062484056e-06,
+              2.847729353233831e-06,
+              3.5638910062484056e-06
+            ],
+            "kernels": 3,
+            "hbm_bytes": 6438912.0
+          },
+          {
+            "name": "experts_in",
+            "seconds": 0.00011451884338041031,
+            "phase_seconds": [
+              3.6846794481229e-05,
+              4.011985371995173e-05,
+              3.755219517922959e-05
+            ],
+            "kernels": 3,
+            "hbm_bytes": 157286400.0,
+            "grouped": [
+              {
+                "rank": 0,
+                "seconds": 3.4846794481229e-05,
+                "component_seconds": {
+                  "matrix": 3.4846794481229e-05,
+                  "hbm": 1.585905990049751e-05,
+                  "l2": 0,
+                  "operand": 2.8227793148634985e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 20937965568.0,
+                "padded_flops": 20937965568.0,
+                "issued_equivalent": 21367357440,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.9799043062200957,
+                "hbm_bytes": 39845888.0,
+                "l2_operand_bytes": 674758656.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 3.8119853719951726e-05,
+                "component_seconds": {
+                  "matrix": 3.8119853719951726e-05,
+                  "hbm": 1.585905990049751e-05,
+                  "l2": 0,
+                  "operand": 2.8227793148634985e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 20937965568.0,
+                "padded_flops": 20937965568.0,
+                "issued_equivalent": 23374331904,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.895767444990243,
+                "hbm_bytes": 39845888.0,
+                "l2_operand_bytes": 661127168.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 3.555219517922959e-05,
+                "component_seconds": {
+                  "matrix": 3.555219517922959e-05,
+                  "hbm": 3.0883432437810945e-05,
+                  "l2": 0,
+                  "operand": 2.117084486147624e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 20937965568.0,
+                "padded_flops": 20937965568.0,
+                "issued_equivalent": 21799895040,
+                "tile": [
+                  128,
+                  64
+                ],
+                "occupancy": 0.9604617604617605,
+                "hbm_bytes": 77594624.0,
+                "l2_operand_bytes": 541065216.0,
+                "active_experts": 2
+              }
+            ]
+          },
+          {
+            "name": "experts_out",
+            "seconds": 6.1275198695326e-05,
+            "phase_seconds": [
+              2.1158682957695947e-05,
+              2.0340418148015266e-05,
+              1.9776097589614797e-05
+            ],
+            "kernels": 3,
+            "hbm_bytes": 88866816.0,
+            "grouped": [
+              {
+                "rank": 0,
+                "seconds": 1.9158682957695946e-05,
+                "component_seconds": {
+                  "matrix": 1.9158682957695946e-05,
+                  "hbm": 9.285896915422885e-06,
+                  "l2": 0,
+                  "operand": 1.4113896574317493e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 10468982784.0,
+                "padded_flops": 10468982784.0,
+                "issued_equivalent": 11747721216,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.8911500870263757,
+                "hbm_bytes": 23330816.0,
+                "l2_operand_bytes": 333971456.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 1.8340418148015264e-05,
+                "component_seconds": {
+                  "matrix": 1.8340418148015264e-05,
+                  "hbm": 9.285896915422885e-06,
+                  "l2": 0,
+                  "operand": 1.058542243073812e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 10468982784.0,
+                "padded_flops": 10468982784.0,
+                "issued_equivalent": 11245977600,
+                "tile": [
+                  128,
+                  64
+                ],
+                "occupancy": 0.9309090909090909,
+                "hbm_bytes": 23330816.0,
+                "l2_operand_bytes": 255590400.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 1.7776097589614796e-05,
+                "component_seconds": {
+                  "matrix": 1.7776097589614796e-05,
+                  "hbm": 1.6798083184079603e-05,
+                  "l2": 0,
+                  "operand": 1.4113896574317493e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 10468982784.0,
+                "padded_flops": 10468982784.0,
+                "issued_equivalent": 10899947520,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.9604617604617605,
+                "hbm_bytes": 42205184.0,
+                "l2_operand_bytes": 352321536.0,
+                "active_experts": 2
+              }
+            ]
+          },
+          {
+            "name": "gate and selection",
+            "seconds": 1.0078251940298507e-05,
+            "phase_seconds": [
+              6.04564696517413e-06,
+              4.0326049751243776e-06,
+              0.0
+            ],
+            "kernels": 5,
+            "hbm_bytes": 196608.0
+          },
+          {
+            "name": "route & permute",
+            "seconds": 1.4359915621890547e-05,
+            "phase_seconds": [
+              4.5105830845771146e-06,
+              9.849332537313432e-06,
+              0.0
+            ],
+            "kernels": 3,
+            "hbm_bytes": 21004288.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 5.5875308258706466e-05,
+            "phase_seconds": [
+              2.2433592039800994e-05,
+              3.344171621890547e-05,
+              0.0
+            ],
+            "kernels": 15,
+            "hbm_bytes": 65011712.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 3.655280716417911e-05,
+            "phase_seconds": [
+              1.4207302686567164e-05,
+              2.234550447761194e-05,
+              0.0
+            ],
+            "kernels": 2,
+            "hbm_bytes": 81788928.0
+          }
+        ],
+        "forward_wire": 0.0,
+        "backward_wire": 0.0
+      },
+      {
+        "layer": 1,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 2.7081633908381425e-05,
+            "phase_seconds": [
+              9.22330314752601e-06,
+              8.635027613329403e-06,
+              9.22330314752601e-06
+            ],
+            "kernels": 3,
+            "hbm_bytes": 34603008.0
+          },
+          {
+            "name": "out",
+            "seconds": 1.9854827663543682e-05,
+            "phase_seconds": [
+              6.4233517422196025e-06,
+              6.4233517422196025e-06,
+              7.008124179104477e-06
+            ],
+            "kernels": 3,
+            "hbm_bytes": 25165824.0
+          },
+          {
+            "name": "attention",
+            "seconds": 2.32144242669363e-05,
+            "phase_seconds": [
+              6.3469783619818e-06,
+              1.68674459049545e-05,
+              0.0
+            ],
+            "kernels": 4,
+            "hbm_bytes": 20971520.0
+          },
+          {
+            "name": "router",
+            "seconds": 9.975511365730642e-06,
+            "phase_seconds": [
+              3.5638910062484056e-06,
+              2.847729353233831e-06,
+              3.5638910062484056e-06
+            ],
+            "kernels": 3,
+            "hbm_bytes": 6438912.0
+          },
+          {
+            "name": "experts_in",
+            "seconds": 0.00011451884338041031,
+            "phase_seconds": [
+              3.6846794481229e-05,
+              4.011985371995173e-05,
+              3.755219517922959e-05
+            ],
+            "kernels": 3,
+            "hbm_bytes": 157286400.0,
+            "grouped": [
+              {
+                "rank": 0,
+                "seconds": 3.4846794481229e-05,
+                "component_seconds": {
+                  "matrix": 3.4846794481229e-05,
+                  "hbm": 1.585905990049751e-05,
+                  "l2": 0,
+                  "operand": 2.8227793148634985e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 20937965568.0,
+                "padded_flops": 20937965568.0,
+                "issued_equivalent": 21367357440,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.9799043062200957,
+                "hbm_bytes": 39845888.0,
+                "l2_operand_bytes": 674758656.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 3.8119853719951726e-05,
+                "component_seconds": {
+                  "matrix": 3.8119853719951726e-05,
+                  "hbm": 1.585905990049751e-05,
+                  "l2": 0,
+                  "operand": 2.8227793148634985e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 20937965568.0,
+                "padded_flops": 20937965568.0,
+                "issued_equivalent": 23374331904,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.895767444990243,
+                "hbm_bytes": 39845888.0,
+                "l2_operand_bytes": 661127168.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 3.555219517922959e-05,
+                "component_seconds": {
+                  "matrix": 3.555219517922959e-05,
+                  "hbm": 3.0883432437810945e-05,
+                  "l2": 0,
+                  "operand": 2.117084486147624e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 20937965568.0,
+                "padded_flops": 20937965568.0,
+                "issued_equivalent": 21799895040,
+                "tile": [
+                  128,
+                  64
+                ],
+                "occupancy": 0.9604617604617605,
+                "hbm_bytes": 77594624.0,
+                "l2_operand_bytes": 541065216.0,
+                "active_experts": 2
+              }
+            ]
+          },
+          {
+            "name": "experts_out",
+            "seconds": 6.1275198695326e-05,
+            "phase_seconds": [
+              2.1158682957695947e-05,
+              2.0340418148015266e-05,
+              1.9776097589614797e-05
+            ],
+            "kernels": 3,
+            "hbm_bytes": 88866816.0,
+            "grouped": [
+              {
+                "rank": 0,
+                "seconds": 1.9158682957695946e-05,
+                "component_seconds": {
+                  "matrix": 1.9158682957695946e-05,
+                  "hbm": 9.285896915422885e-06,
+                  "l2": 0,
+                  "operand": 1.4113896574317493e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 10468982784.0,
+                "padded_flops": 10468982784.0,
+                "issued_equivalent": 11747721216,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.8911500870263757,
+                "hbm_bytes": 23330816.0,
+                "l2_operand_bytes": 333971456.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 1.8340418148015264e-05,
+                "component_seconds": {
+                  "matrix": 1.8340418148015264e-05,
+                  "hbm": 9.285896915422885e-06,
+                  "l2": 0,
+                  "operand": 1.058542243073812e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 10468982784.0,
+                "padded_flops": 10468982784.0,
+                "issued_equivalent": 11245977600,
+                "tile": [
+                  128,
+                  64
+                ],
+                "occupancy": 0.9309090909090909,
+                "hbm_bytes": 23330816.0,
+                "l2_operand_bytes": 255590400.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 1.7776097589614796e-05,
+                "component_seconds": {
+                  "matrix": 1.7776097589614796e-05,
+                  "hbm": 1.6798083184079603e-05,
+                  "l2": 0,
+                  "operand": 1.4113896574317493e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 10468982784.0,
+                "padded_flops": 10468982784.0,
+                "issued_equivalent": 10899947520,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.9604617604617605,
+                "hbm_bytes": 42205184.0,
+                "l2_operand_bytes": 352321536.0,
+                "active_experts": 2
+              }
+            ]
+          },
+          {
+            "name": "gate and selection",
+            "seconds": 1.0078251940298507e-05,
+            "phase_seconds": [
+              6.04564696517413e-06,
+              4.0326049751243776e-06,
+              0.0
+            ],
+            "kernels": 5,
+            "hbm_bytes": 196608.0
+          },
+          {
+            "name": "route & permute",
+            "seconds": 1.4359915621890547e-05,
+            "phase_seconds": [
+              4.5105830845771146e-06,
+              9.849332537313432e-06,
+              0.0
+            ],
+            "kernels": 3,
+            "hbm_bytes": 21004288.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 5.5875308258706466e-05,
+            "phase_seconds": [
+              2.2433592039800994e-05,
+              3.344171621890547e-05,
+              0.0
+            ],
+            "kernels": 15,
+            "hbm_bytes": 65011712.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 3.655280716417911e-05,
+            "phase_seconds": [
+              1.4207302686567164e-05,
+              2.234550447761194e-05,
+              0.0
+            ],
+            "kernels": 2,
+            "hbm_bytes": 81788928.0
+          }
+        ],
+        "forward_wire": 0.0,
+        "backward_wire": 0.0
+      },
+      {
+        "layer": 2,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 2.7081633908381425e-05,
+            "phase_seconds": [
+              9.22330314752601e-06,
+              8.635027613329403e-06,
+              9.22330314752601e-06
+            ],
+            "kernels": 3,
+            "hbm_bytes": 34603008.0
+          },
+          {
+            "name": "out",
+            "seconds": 1.9854827663543682e-05,
+            "phase_seconds": [
+              6.4233517422196025e-06,
+              6.4233517422196025e-06,
+              7.008124179104477e-06
+            ],
+            "kernels": 3,
+            "hbm_bytes": 25165824.0
+          },
+          {
+            "name": "attention",
+            "seconds": 2.32144242669363e-05,
+            "phase_seconds": [
+              6.3469783619818e-06,
+              1.68674459049545e-05,
+              0.0
+            ],
+            "kernels": 4,
+            "hbm_bytes": 20971520.0
+          },
+          {
+            "name": "router",
+            "seconds": 9.975511365730642e-06,
+            "phase_seconds": [
+              3.5638910062484056e-06,
+              2.847729353233831e-06,
+              3.5638910062484056e-06
+            ],
+            "kernels": 3,
+            "hbm_bytes": 6438912.0
+          },
+          {
+            "name": "experts_in",
+            "seconds": 0.00011451884338041031,
+            "phase_seconds": [
+              3.6846794481229e-05,
+              4.011985371995173e-05,
+              3.755219517922959e-05
+            ],
+            "kernels": 3,
+            "hbm_bytes": 157286400.0,
+            "grouped": [
+              {
+                "rank": 0,
+                "seconds": 3.4846794481229e-05,
+                "component_seconds": {
+                  "matrix": 3.4846794481229e-05,
+                  "hbm": 1.585905990049751e-05,
+                  "l2": 0,
+                  "operand": 2.8227793148634985e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 20937965568.0,
+                "padded_flops": 20937965568.0,
+                "issued_equivalent": 21367357440,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.9799043062200957,
+                "hbm_bytes": 39845888.0,
+                "l2_operand_bytes": 674758656.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 3.8119853719951726e-05,
+                "component_seconds": {
+                  "matrix": 3.8119853719951726e-05,
+                  "hbm": 1.585905990049751e-05,
+                  "l2": 0,
+                  "operand": 2.8227793148634985e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 20937965568.0,
+                "padded_flops": 20937965568.0,
+                "issued_equivalent": 23374331904,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.895767444990243,
+                "hbm_bytes": 39845888.0,
+                "l2_operand_bytes": 661127168.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 3.555219517922959e-05,
+                "component_seconds": {
+                  "matrix": 3.555219517922959e-05,
+                  "hbm": 3.0883432437810945e-05,
+                  "l2": 0,
+                  "operand": 2.117084486147624e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 20937965568.0,
+                "padded_flops": 20937965568.0,
+                "issued_equivalent": 21799895040,
+                "tile": [
+                  128,
+                  64
+                ],
+                "occupancy": 0.9604617604617605,
+                "hbm_bytes": 77594624.0,
+                "l2_operand_bytes": 541065216.0,
+                "active_experts": 2
+              }
+            ]
+          },
+          {
+            "name": "experts_out",
+            "seconds": 6.1275198695326e-05,
+            "phase_seconds": [
+              2.1158682957695947e-05,
+              2.0340418148015266e-05,
+              1.9776097589614797e-05
+            ],
+            "kernels": 3,
+            "hbm_bytes": 88866816.0,
+            "grouped": [
+              {
+                "rank": 0,
+                "seconds": 1.9158682957695946e-05,
+                "component_seconds": {
+                  "matrix": 1.9158682957695946e-05,
+                  "hbm": 9.285896915422885e-06,
+                  "l2": 0,
+                  "operand": 1.4113896574317493e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 10468982784.0,
+                "padded_flops": 10468982784.0,
+                "issued_equivalent": 11747721216,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.8911500870263757,
+                "hbm_bytes": 23330816.0,
+                "l2_operand_bytes": 333971456.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 1.8340418148015264e-05,
+                "component_seconds": {
+                  "matrix": 1.8340418148015264e-05,
+                  "hbm": 9.285896915422885e-06,
+                  "l2": 0,
+                  "operand": 1.058542243073812e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 10468982784.0,
+                "padded_flops": 10468982784.0,
+                "issued_equivalent": 11245977600,
+                "tile": [
+                  128,
+                  64
+                ],
+                "occupancy": 0.9309090909090909,
+                "hbm_bytes": 23330816.0,
+                "l2_operand_bytes": 255590400.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 1.7776097589614796e-05,
+                "component_seconds": {
+                  "matrix": 1.7776097589614796e-05,
+                  "hbm": 1.6798083184079603e-05,
+                  "l2": 0,
+                  "operand": 1.4113896574317493e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 10468982784.0,
+                "padded_flops": 10468982784.0,
+                "issued_equivalent": 10899947520,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.9604617604617605,
+                "hbm_bytes": 42205184.0,
+                "l2_operand_bytes": 352321536.0,
+                "active_experts": 2
+              }
+            ]
+          },
+          {
+            "name": "gate and selection",
+            "seconds": 1.0078251940298507e-05,
+            "phase_seconds": [
+              6.04564696517413e-06,
+              4.0326049751243776e-06,
+              0.0
+            ],
+            "kernels": 5,
+            "hbm_bytes": 196608.0
+          },
+          {
+            "name": "route & permute",
+            "seconds": 1.4359915621890547e-05,
+            "phase_seconds": [
+              4.5105830845771146e-06,
+              9.849332537313432e-06,
+              0.0
+            ],
+            "kernels": 3,
+            "hbm_bytes": 21004288.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 5.5875308258706466e-05,
+            "phase_seconds": [
+              2.2433592039800994e-05,
+              3.344171621890547e-05,
+              0.0
+            ],
+            "kernels": 15,
+            "hbm_bytes": 65011712.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 3.655280716417911e-05,
+            "phase_seconds": [
+              1.4207302686567164e-05,
+              2.234550447761194e-05,
+              0.0
+            ],
+            "kernels": 2,
+            "hbm_bytes": 81788928.0
+          }
+        ],
+        "forward_wire": 0.0,
+        "backward_wire": 0.0
+      },
+      {
+        "layer": 3,
+        "operators": [
+          {
+            "name": "qkv",
+            "seconds": 2.7081633908381425e-05,
+            "phase_seconds": [
+              9.22330314752601e-06,
+              8.635027613329403e-06,
+              9.22330314752601e-06
+            ],
+            "kernels": 3,
+            "hbm_bytes": 34603008.0
+          },
+          {
+            "name": "out",
+            "seconds": 1.9854827663543682e-05,
+            "phase_seconds": [
+              6.4233517422196025e-06,
+              6.4233517422196025e-06,
+              7.008124179104477e-06
+            ],
+            "kernels": 3,
+            "hbm_bytes": 25165824.0
+          },
+          {
+            "name": "attention",
+            "seconds": 2.32144242669363e-05,
+            "phase_seconds": [
+              6.3469783619818e-06,
+              1.68674459049545e-05,
+              0.0
+            ],
+            "kernels": 4,
+            "hbm_bytes": 20971520.0
+          },
+          {
+            "name": "router",
+            "seconds": 9.975511365730642e-06,
+            "phase_seconds": [
+              3.5638910062484056e-06,
+              2.847729353233831e-06,
+              3.5638910062484056e-06
+            ],
+            "kernels": 3,
+            "hbm_bytes": 6438912.0
+          },
+          {
+            "name": "experts_in",
+            "seconds": 0.00011451884338041031,
+            "phase_seconds": [
+              3.6846794481229e-05,
+              4.011985371995173e-05,
+              3.755219517922959e-05
+            ],
+            "kernels": 3,
+            "hbm_bytes": 157286400.0,
+            "grouped": [
+              {
+                "rank": 0,
+                "seconds": 3.4846794481229e-05,
+                "component_seconds": {
+                  "matrix": 3.4846794481229e-05,
+                  "hbm": 1.585905990049751e-05,
+                  "l2": 0,
+                  "operand": 2.8227793148634985e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 20937965568.0,
+                "padded_flops": 20937965568.0,
+                "issued_equivalent": 21367357440,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.9799043062200957,
+                "hbm_bytes": 39845888.0,
+                "l2_operand_bytes": 674758656.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 3.8119853719951726e-05,
+                "component_seconds": {
+                  "matrix": 3.8119853719951726e-05,
+                  "hbm": 1.585905990049751e-05,
+                  "l2": 0,
+                  "operand": 2.8227793148634985e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 20937965568.0,
+                "padded_flops": 20937965568.0,
+                "issued_equivalent": 23374331904,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.895767444990243,
+                "hbm_bytes": 39845888.0,
+                "l2_operand_bytes": 661127168.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 3.555219517922959e-05,
+                "component_seconds": {
+                  "matrix": 3.555219517922959e-05,
+                  "hbm": 3.0883432437810945e-05,
+                  "l2": 0,
+                  "operand": 2.117084486147624e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 20937965568.0,
+                "padded_flops": 20937965568.0,
+                "issued_equivalent": 21799895040,
+                "tile": [
+                  128,
+                  64
+                ],
+                "occupancy": 0.9604617604617605,
+                "hbm_bytes": 77594624.0,
+                "l2_operand_bytes": 541065216.0,
+                "active_experts": 2
+              }
+            ]
+          },
+          {
+            "name": "experts_out",
+            "seconds": 6.1275198695326e-05,
+            "phase_seconds": [
+              2.1158682957695947e-05,
+              2.0340418148015266e-05,
+              1.9776097589614797e-05
+            ],
+            "kernels": 3,
+            "hbm_bytes": 88866816.0,
+            "grouped": [
+              {
+                "rank": 0,
+                "seconds": 1.9158682957695946e-05,
+                "component_seconds": {
+                  "matrix": 1.9158682957695946e-05,
+                  "hbm": 9.285896915422885e-06,
+                  "l2": 0,
+                  "operand": 1.4113896574317493e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 10468982784.0,
+                "padded_flops": 10468982784.0,
+                "issued_equivalent": 11747721216,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.8911500870263757,
+                "hbm_bytes": 23330816.0,
+                "l2_operand_bytes": 333971456.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 1.8340418148015264e-05,
+                "component_seconds": {
+                  "matrix": 1.8340418148015264e-05,
+                  "hbm": 9.285896915422885e-06,
+                  "l2": 0,
+                  "operand": 1.058542243073812e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 10468982784.0,
+                "padded_flops": 10468982784.0,
+                "issued_equivalent": 11245977600,
+                "tile": [
+                  128,
+                  64
+                ],
+                "occupancy": 0.9309090909090909,
+                "hbm_bytes": 23330816.0,
+                "l2_operand_bytes": 255590400.0,
+                "active_experts": 2
+              },
+              {
+                "rank": 0,
+                "seconds": 1.7776097589614796e-05,
+                "component_seconds": {
+                  "matrix": 1.7776097589614796e-05,
+                  "hbm": 1.6798083184079603e-05,
+                  "l2": 0,
+                  "operand": 1.4113896574317493e-05
+                },
+                "source": "analytic",
+                "bottleneck": "matrix",
+                "logical_flops": 10468982784.0,
+                "padded_flops": 10468982784.0,
+                "issued_equivalent": 10899947520,
+                "tile": [
+                  64,
+                  64
+                ],
+                "occupancy": 0.9604617604617605,
+                "hbm_bytes": 42205184.0,
+                "l2_operand_bytes": 352321536.0,
+                "active_experts": 2
+              }
+            ]
+          },
+          {
+            "name": "gate and selection",
+            "seconds": 1.0078251940298507e-05,
+            "phase_seconds": [
+              6.04564696517413e-06,
+              4.0326049751243776e-06,
+              0.0
+            ],
+            "kernels": 5,
+            "hbm_bytes": 196608.0
+          },
+          {
+            "name": "route & permute",
+            "seconds": 1.4359915621890547e-05,
+            "phase_seconds": [
+              4.5105830845771146e-06,
+              9.849332537313432e-06,
+              0.0
+            ],
+            "kernels": 3,
+            "hbm_bytes": 21004288.0
+          },
+          {
+            "name": "norm, residual & position",
+            "seconds": 5.5875308258706466e-05,
+            "phase_seconds": [
+              2.2433592039800994e-05,
+              3.344171621890547e-05,
+              0.0
+            ],
+            "kernels": 15,
+            "hbm_bytes": 65011712.0
+          },
+          {
+            "name": "swiglu",
+            "seconds": 3.655280716417911e-05,
+            "phase_seconds": [
+              1.4207302686567164e-05,
+              2.234550447761194e-05,
+              0.0
+            ],
+            "kernels": 2,
+            "hbm_bytes": 81788928.0
+          },
+          {
+            "name": "lm_head",
+            "seconds": 0.00010450220841840814,
+            "phase_seconds": [
+              3.0893212590104046e-05,
+              3.7386813937756825e-05,
+              3.622218189054727e-05
+            ],
+            "kernels": 3,
+            "hbm_bytes": 157286400.0
+          },
+          {
+            "name": "vocab_cross_entropy",
+            "seconds": 5.206499343283582e-05,
+            "phase_seconds": [
+              2.8032496716417907e-05,
+              2.403249671641791e-05,
+              0.0
+            ],
+            "kernels": 6,
+            "hbm_bytes": 100663296.0
+          }
+        ],
+        "forward_wire": 0.0,
+        "backward_wire": 0.0
+      }
+    ],
+    "edges": [],
+    "hidden_fraction": 0.3991819369785467,
+    "stage_idle": [
+      0.3319252291961986
+    ],
+    "evidence": "simulation"
+  },
+  "search": {
+    "key": "d2a13e65b3f6681ab264fd9a12d4f92ddb7fc7a53356d6993ab6a7bfd6e5e3ab",
+    "cursor": 36,
+    "top": [
+      {
+        "time": 0.012124475696173151,
+        "tokens_per_second": 1351316.1649679649,
+        "tps_gpu": 337829.0412419912,
+        "mfu": 0.12476395816382602,
+        "peak_gb": 4.440718848,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            1,
+            5,
+            2,
+            6,
+            3,
+            7
+          ],
+          "ep_chunks": 1,
+          "dispatcher": "fused",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.012124475696173151,
+        "tokens_per_second": 1351316.1649679649,
+        "tps_gpu": 337829.0412419912,
+        "mfu": 0.12476395816382602,
+        "peak_gb": 4.440718848,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            2,
+            6,
+            1,
+            5,
+            3,
+            7
+          ],
+          "ep_chunks": 1,
+          "dispatcher": "fused",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.01233127723347132,
+        "tokens_per_second": 1328653.93339209,
+        "tps_gpu": 332163.4833480225,
+        "mfu": 0.12267160569626087,
+        "peak_gb": 4.454350336,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            1,
+            5,
+            2,
+            6,
+            3,
+            7
+          ],
+          "ep_chunks": 2,
+          "dispatcher": "fused",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.01233127723347132,
+        "tokens_per_second": 1328653.93339209,
+        "tps_gpu": 332163.4833480225,
+        "mfu": 0.12267160569626087,
+        "peak_gb": 4.454350336,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            2,
+            6,
+            1,
+            5,
+            3,
+            7
+          ],
+          "ep_chunks": 2,
+          "dispatcher": "fused",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.012840719419126382,
+        "tokens_per_second": 1275940.970690152,
+        "tps_gpu": 318985.242672538,
+        "mfu": 0.11780473734691951,
+        "peak_gb": 4.440718848,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            2,
+            6,
+            1,
+            5,
+            3,
+            7
+          ],
+          "ep_chunks": 1,
+          "dispatcher": "alltoall",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.012840719419126382,
+        "tokens_per_second": 1275940.970690152,
+        "tps_gpu": 318985.242672538,
+        "mfu": 0.11780473734691951,
+        "peak_gb": 4.440718848,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            1,
+            5,
+            2,
+            6,
+            3,
+            7
+          ],
+          "ep_chunks": 1,
+          "dispatcher": "alltoall",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.013399064435900518,
+        "tokens_per_second": 1222771.9389199931,
+        "tps_gpu": 305692.9847299983,
+        "mfu": 0.11289576117438888,
+        "peak_gb": 4.454350336,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            2,
+            6,
+            1,
+            5,
+            3,
+            7
+          ],
+          "ep_chunks": 2,
+          "dispatcher": "alltoall",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.013399064435900518,
+        "tokens_per_second": 1222771.9389199931,
+        "tps_gpu": 305692.9847299983,
+        "mfu": 0.11289576117438888,
+        "peak_gb": 4.454350336,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            1,
+            5,
+            2,
+            6,
+            3,
+            7
+          ],
+          "ep_chunks": 2,
+          "dispatcher": "alltoall",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.014007102063308418,
+        "tokens_per_second": 1169692.3407817427,
+        "tps_gpu": 292423.0851954357,
+        "mfu": 0.10799504220635196,
+        "peak_gb": 4.189781504,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            2,
+            6,
+            1,
+            5,
+            3,
+            7
+          ],
+          "ep_chunks": 2,
+          "dispatcher": "fused",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.014007102063308418,
+        "tokens_per_second": 1169692.3407817427,
+        "tps_gpu": 292423.0851954357,
+        "mfu": 0.10799504220635196,
+        "peak_gb": 4.189781504,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            1,
+            5,
+            2,
+            6,
+            3,
+            7
+          ],
+          "ep_chunks": 2,
+          "dispatcher": "fused",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      }
+    ],
+    "native": [
+      {
+        "time": 0.012124475696173151,
+        "tokens_per_second": 1351316.1649679649,
+        "tps_gpu": 337829.0412419912,
+        "mfu": 0.12476395816382602,
+        "peak_gb": 4.440718848,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            1,
+            5,
+            2,
+            6,
+            3,
+            7
+          ],
+          "ep_chunks": 1,
+          "dispatcher": "fused",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.012124475696173151,
+        "tokens_per_second": 1351316.1649679649,
+        "tps_gpu": 337829.0412419912,
+        "mfu": 0.12476395816382602,
+        "peak_gb": 4.440718848,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            2,
+            6,
+            1,
+            5,
+            3,
+            7
+          ],
+          "ep_chunks": 1,
+          "dispatcher": "fused",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.01233127723347132,
+        "tokens_per_second": 1328653.93339209,
+        "tps_gpu": 332163.4833480225,
+        "mfu": 0.12267160569626087,
+        "peak_gb": 4.454350336,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            1,
+            5,
+            2,
+            6,
+            3,
+            7
+          ],
+          "ep_chunks": 2,
+          "dispatcher": "fused",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.01233127723347132,
+        "tokens_per_second": 1328653.93339209,
+        "tps_gpu": 332163.4833480225,
+        "mfu": 0.12267160569626087,
+        "peak_gb": 4.454350336,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            2,
+            6,
+            1,
+            5,
+            3,
+            7
+          ],
+          "ep_chunks": 2,
+          "dispatcher": "fused",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.012840719419126382,
+        "tokens_per_second": 1275940.970690152,
+        "tps_gpu": 318985.242672538,
+        "mfu": 0.11780473734691951,
+        "peak_gb": 4.440718848,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            2,
+            6,
+            1,
+            5,
+            3,
+            7
+          ],
+          "ep_chunks": 1,
+          "dispatcher": "alltoall",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.012840719419126382,
+        "tokens_per_second": 1275940.970690152,
+        "tps_gpu": 318985.242672538,
+        "mfu": 0.11780473734691951,
+        "peak_gb": 4.440718848,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            1,
+            5,
+            2,
+            6,
+            3,
+            7
+          ],
+          "ep_chunks": 1,
+          "dispatcher": "alltoall",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.013399064435900518,
+        "tokens_per_second": 1222771.9389199931,
+        "tps_gpu": 305692.9847299983,
+        "mfu": 0.11289576117438888,
+        "peak_gb": 4.454350336,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            2,
+            6,
+            1,
+            5,
+            3,
+            7
+          ],
+          "ep_chunks": 2,
+          "dispatcher": "alltoall",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.013399064435900518,
+        "tokens_per_second": 1222771.9389199931,
+        "tps_gpu": 305692.9847299983,
+        "mfu": 0.11289576117438888,
+        "peak_gb": 4.454350336,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "combined",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            1,
+            5,
+            2,
+            6,
+            3,
+            7
+          ],
+          "ep_chunks": 2,
+          "dispatcher": "alltoall",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.014007102063308418,
+        "tokens_per_second": 1169692.3407817427,
+        "tps_gpu": 292423.0851954357,
+        "mfu": 0.10799504220635196,
+        "peak_gb": 4.189781504,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            2,
+            6,
+            1,
+            5,
+            3,
+            7
+          ],
+          "ep_chunks": 2,
+          "dispatcher": "fused",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      },
+      {
+        "time": 0.014007102063308418,
+        "tokens_per_second": 1169692.3407817427,
+        "tps_gpu": 292423.0851954357,
+        "mfu": 0.10799504220635196,
+        "peak_gb": 4.189781504,
+        "strategy": {
+          "tp": 1,
+          "pp": 1,
+          "cp": 1,
+          "ep": 4,
+          "etp": 1,
+          "vp": 1,
+          "mbs": 1,
+          "zero": 1,
+          "schedule": "1f1b",
+          "recompute": "none",
+          "cross": "direct",
+          "cp_algo": "ring",
+          "overlap": true,
+          "lengths": [
+            4
+          ],
+          "offload": false,
+          "sp": true,
+          "bucket_mb": 128,
+          "collective": "ring",
+          "placement": "compact",
+          "expert_order": [
+            0,
+            4,
+            1,
+            5,
+            2,
+            6,
+            3,
+            7
+          ],
+          "ep_chunks": 2,
+          "dispatcher": "fused",
+          "dp": 4,
+          "edp": 1,
+          "microbatches": 4,
+          "level": "Adapter",
+          "requirements": [
+            "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+            "须同步重排专家权重、路由 ID 及优化器状态。"
+          ]
+        },
+        "feasible": true
+      }
+    ],
+    "rejected": {},
+    "tried": 34,
+    "pruned": 2,
+    "history": [
+      [
+        1,
+        0.014896520463730589
+      ],
+      [
+        3,
+        0.012124475696173151
+      ]
+    ],
+    "elapsed": 0.15473860000201967,
+    "queue": [
+      [
+        0.006646227609155956,
+        2
+      ],
+      [
+        0.006646227609155956,
+        13
+      ],
+      [
+        0.006646227609155956,
+        20
+      ],
+      [
+        0.006646227609155956,
+        31
+      ],
+      [
+        0.007292297534663488,
+        4
+      ],
+      [
+        0.007292297534663488,
+        11
+      ],
+      [
+        0.007292297534663488,
+        22
+      ],
+      [
+        0.007292297534663488,
+        29
+      ],
+      [
+        0.007484926134500587,
+        10
+      ],
+      [
+        0.007484926134500587,
+        17
+      ],
+      [
+        0.007484926134500587,
+        28
+      ],
+      [
+        0.007484926134500587,
+        35
+      ],
+      [
+        0.00832299605998892,
+        1
+      ],
+      [
+        0.00832299605998892,
+        8
+      ],
+      [
+        0.00832299605998892,
+        19
+      ],
+      [
+        0.00832299605998892,
+        26
+      ],
+      [
+        0.00908117531480267,
+        7
+      ],
+      [
+        0.00908117531480267,
+        14
+      ],
+      [
+        0.00908117531480267,
+        25
+      ],
+      [
+        0.00908117531480267,
+        32
+      ],
+      [
+        0.009160933452899084,
+        9
+      ],
+      [
+        0.009160933452899084,
+        27
+      ],
+      [
+        0.00948640433794433,
+        6
+      ],
+      [
+        0.00948640433794433,
+        24
+      ],
+      [
+        0.010100813330218032,
+        0
+      ],
+      [
+        0.010100813330218032,
+        18
+      ],
+      [
+        0.010303245240252602,
+        5
+      ],
+      [
+        0.010303245240252602,
+        16
+      ],
+      [
+        0.010303245240252602,
+        23
+      ],
+      [
+        0.010303245240252602,
+        34
+      ],
+      [
+        0.010618284215244078,
+        15
+      ],
+      [
+        0.010618284215244078,
+        33
+      ],
+      [
+        0.010988572363323195,
+        3
+      ],
+      [
+        0.010988572363323195,
+        21
+      ],
+      [
+        0.012504452240584541,
+        12
+      ],
+      [
+        0.012504452240584541,
+        30
+      ]
+    ],
+    "status": "PROVEN_OPTIMAL",
+    "domain": {
+      "expert_order": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          4,
+          1,
+          5,
+          2,
+          6,
+          3,
+          7
+        ],
+        [
+          0,
+          4,
+          2,
+          6,
+          1,
+          5,
+          3,
+          7
+        ]
+      ],
+      "ep_chunks": [
+        1,
+        2,
+        4
+      ],
+      "dispatcher": [
+        "alltoall",
+        "fused"
+      ],
+      "schedule": [
+        "1f1b",
+        "combined"
+      ]
+    },
+    "count": 36,
+    "backend": "both",
+    "bound": {
+      "seconds": 0.0015121886639757331,
+      "ceiling": 10834626.915483162,
+      "terms": {
+        "compute": 0.0015121886639757331,
+        "memory": 0.0,
+        "network": 0.0,
+        "dependency": 0.0
+      },
+      "tokens": 16384,
+      "peak_flops": 3956000000000000.0,
+      "required_flops": 5982218354688,
+      "model_flops": 5984231620608,
+      "params": 178298880,
+      "layer_required": [
+        80587259904,
+        80587259904,
+        80587259904,
+        132126867456
+      ],
+      "per_sample_flops": [
+        80618717184,
+        80618717184,
+        80618717184,
+        132158324736
+      ],
+      "binding": "compute",
+      "lp": null,
+      "additional_assumptions": {},
+      "conditions": [
+        "Fixed conventional dense products, causal attention and training gradients; FMA=2.",
+        "All useful matrix work executes on the declared accelerators at no more than the specified dense peak.",
+        "No algebraic replacement, altered sparsity, skipped gradients or convergence assumptions.",
+        "Zero resource terms mean no universal positive certificate. Additional facts are conditional inputs."
+      ],
+      "omitted_custom": []
+    },
+    "engineering": {
+      "time": 0.012124475696173151,
+      "tokens_per_second": 1351316.1649679649,
+      "tps_gpu": 337829.0412419912,
+      "mfu": 0.12476395816382602,
+      "peak_gb": 4.440718848,
+      "strategy": {
+        "tp": 1,
+        "pp": 1,
+        "cp": 1,
+        "ep": 4,
+        "etp": 1,
+        "vp": 1,
+        "mbs": 1,
+        "zero": 1,
+        "schedule": "combined",
+        "recompute": "none",
+        "cross": "direct",
+        "cp_algo": "ring",
+        "overlap": true,
+        "lengths": [
+          4
+        ],
+        "offload": false,
+        "sp": true,
+        "bucket_mb": 128,
+        "collective": "ring",
+        "placement": "compact",
+        "expert_order": [
+          0,
+          4,
+          1,
+          5,
+          2,
+          6,
+          3,
+          7
+        ],
+        "ep_chunks": 1,
+        "dispatcher": "fused",
+        "dp": 4,
+        "edp": 1,
+        "microbatches": 4,
+        "level": "Adapter",
+        "requirements": [
+          "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+          "须同步重排专家权重、路由 ID 及优化器状态。"
+        ]
+      },
+      "feasible": true
+    },
+    "lower_seconds": 0.012124475696173151,
+    "gap": 0.0,
+    "scope": "Only the listed finite grid, legality rules and fixed deterministic simulator. No hardware optimality claim."
+  },
+  "baseline": {
+    "time": 0.02332573649904061,
+    "peak_bytes": 4338679296.0,
+    "stage_peaks": [
+      4338679296.0
+    ],
+    "host_peaks": [
+      0.0
+    ],
+    "host_issue_seconds_sum": 0.0,
+    "admission_bytes": 4338679296.0,
+    "feasible": true,
+    "strategy": {
+      "tp": 1,
+      "pp": 1,
+      "cp": 1,
+      "ep": 4,
+      "etp": 1,
+      "vp": 1,
+      "mbs": 1,
+      "zero": 1,
+      "schedule": "1f1b",
+      "recompute": "none",
+      "cross": "direct",
+      "cp_algo": "ring",
+      "overlap": true,
+      "lengths": [
+        4
+      ],
+      "offload": false,
+      "sp": true,
+      "bucket_mb": 128,
+      "collective": "ring",
+      "placement": "compact",
+      "dp": 4,
+      "edp": 1,
+      "microbatches": 4,
+      "level": "Native",
+      "requirements": []
+    },
+    "time_ms": 23.32573649904061,
+    "tokens_per_second": 702400.1150263305,
+    "tps_gpu": 175600.02875658261,
+    "mfu": 0.06485101032406371,
+    "bound": {
+      "seconds": 0.0015121886639757331,
+      "ceiling": 10834626.915483162,
+      "terms": {
+        "compute": 0.0015121886639757331,
+        "memory": 0.0,
+        "network": 0.0,
+        "dependency": 0.0
+      },
+      "tokens": 16384,
+      "peak_flops": 3956000000000000.0,
+      "required_flops": 5982218354688,
+      "model_flops": 5984231620608,
+      "params": 178298880,
+      "layer_required": [
+        80587259904,
+        80587259904,
+        80587259904,
+        132126867456
+      ],
+      "per_sample_flops": [
+        80618717184,
+        80618717184,
+        80618717184,
+        132158324736
+      ],
+      "binding": "compute",
+      "lp": null,
+      "additional_assumptions": {},
+      "conditions": [
+        "Fixed conventional dense products, causal attention and training gradients; FMA=2.",
+        "All useful matrix work executes on the declared accelerators at no more than the specified dense peak.",
+        "No algebraic replacement, altered sparsity, skipped gradients or convergence assumptions.",
+        "Zero resource terms mean no universal positive certificate. Additional facts are conditional inputs."
+      ],
+      "omitted_custom": []
+    },
+    "host_upper_bytes": 0.0,
+    "peak_gb": 4.338679296,
+    "physical_utilization": 0.06482919259753833,
+    "rejection": "",
+    "bound_violation": false
+  },
+  "scenarios": {
+    "ideal": {
+      "tps_gpu": 591309.496118,
+      "peak_gb": 4.440718848,
+      "feasible": true
+    },
+    "calibrated": {
+      "tps_gpu": 337829.0412419912,
+      "peak_gb": 4.440718848,
+      "feasible": true
+    },
+    "robust": {
+      "tps_gpu": 277118.3104879773,
+      "peak_gb": 4.440718848,
+      "feasible": true
+    }
+  },
+  "backend": {
+    "level": "Adapter",
+    "requirements": [
+      "需要匹配分块、填充和融合策略的专家内核或通信适配。",
+      "须同步重排专家权重、路由 ID 及优化器状态。"
+    ],
+    "args": [],
+    "environment": {},
+    "target": "NVIDIA/Megatron-LM@core_v0.21.0",
+    "notes": [
+      "原生表示可用 0.21.0 的参数表达该映射。未在目标 GPU 上运行训练。",
+      "仅为参数片段，需合并相同模型配方中的分词器、词表、位置编码、归一化、数据、学习率及运行参数。",
+      "通信算法、链路分配及重叠时长为模拟假设，须在目标 NCCL、Transformer Engine 和集群上复核。",
+      "Combined 使用 alltoall 和延后权重梯度。需 PyTorch ≥ 2.6 及支持该组合的 Transformer Engine。",
+      "使用 Megatron 分布式优化器作为 ZeRO-1 近似映射，复核真实梯度桶和参数预取。"
+    ],
+    "fragment_only": true
+  }
+}
